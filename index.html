@@ -1400,6 +1400,421 @@
       }
     };
 
+    const MARKETPLACE_STORES = [
+  {
+    id: "leons-bits-and-bytes",
+    name: "Leon's Bits and Bytes",
+    merchantId: "LB-MERCH-01",
+    team: [
+      {
+        name: "Chris",
+        role: "Managing Director & Marketplace Lead",
+        bio: "Oversees Leon's Bits & Bytes platform strategy, partner storefronts, and competition readiness. Coordinates cross-team execution and high-priority accounts.",
+        emoji: "💻",
+      },
+      {
+        name: "Noah",
+        role: "Enterprise Sales & VEI Partnerships Lead",
+        bio: "Drives high-value B2B and VEI trade-show deals across participating firms. Helps buyers select flagship tech/digital solutions and custom packages.",
+        emoji: "🤝",
+      },
+      {
+        name: "Salvador",
+        role: "Solutions & Product Specialist",
+        bio: "Configures and presents core products, bundles, and technical offerings. Translates features into clear business value for prospective buyers.",
+        emoji: "🛠️",
+      },
+      {
+        name: "Nestor",
+        role: "Digital Media & Showcase Producer",
+        bio: "Manages storefront media reels, visual presentation, and promotional assets. Keeps digital displays polished and engaging across the site.",
+        emoji: "🎥",
+      },
+      {
+        name: "Ramon",
+        role: "Operations, Checkout & Finance Lead",
+        bio: "Manages payment routing, order fulfillment, and customer support workflows. Ensures reliable transactions and responsive service for every buyer.",
+        emoji: "🔐",
+      },
+    ],
+    offerings: [
+      {
+        name: "Turnkey Platform / Marketplace: High-value platform license/package",
+        category: "Platform & Digital Solutions",
+        description: "Launch a complete, multi-store digital marketplace ready for immediate VEI trade-show and online sales.",
+        price: 8000,
+        priceFormatted: "$8,000",
+        veiBuyUrl: "https://portal.veinternational.org/buybuttons/us0111244/btn/turnkey-online-marketplace-6-store-package-lbmkt6store/",
+        emoji: null,
+      },
+      {
+        name: "Marketing Services Package",
+        category: "Platform & Digital Solutions",
+        description: "Turnkey promotional campaigns, showcase assets, and buyer-facing messaging built to drive storefront traffic and conversions.",
+        price: 3000,
+        priceFormatted: "$3,000",
+        veiBuyUrl: "https://portal.veinternational.org/buybuttons/us0111244/btn/marketing-services-package-lbmktgpkg/",
+        emoji: null,
+      },
+      {
+        name: "Educational Games Package",
+        category: "Platform & Digital Solutions",
+        description: "Engaging, curriculum-friendly educational games designed to make complex concepts hands-on and memorable.",
+        price: 4000,
+        priceFormatted: "$4,000",
+        veiBuyUrl: "https://portal.veinternational.org/buybuttons/us0111244/btn/educational-games-package-lbedupkg/",
+        emoji: null,
+      },
+    ],
+  },
+  {
+    id: "the-lions-mane-salon",
+    name: "The Lion's Mane Salon",
+    merchantId: "LB-MERCH-02",
+    team: [
+      {
+        name: "Camila",
+        role: "Cosmetology Instructor & Salon Supervisor",
+        bio: "Leads salon standards, quality control, and client care across every service. Oversees student stylists so every guest leaves confident and satisfied.",
+        emoji: "✂️",
+      },
+      {
+        name: "Florence",
+        role: "Receptionist, Consultation & POS Rep",
+        bio: "Greets guests, books appointments, and processes checkout smoothly at the front desk. Helps match first-time visitors with the right service package.",
+        emoji: "💼",
+      },
+      {
+        name: "Mia",
+        role: "Student Stylist — Braiding, Twists & Wig Care",
+        bio: "Specializes in protective styles, neat braiding, twists, and custom wig maintenance. Focuses on healthy hair prep and long-lasting, polished finishes.",
+        emoji: "💇🏾‍♀️",
+      },
+      {
+        name: "Kayla",
+        role: "Student Nail Technician — Nail Services",
+        bio: "Delivers clean prep, shaping, and custom nail finishes with attention to detail. Prioritizes hygiene, comfort, and durable results for every appointment.",
+        emoji: "💅🏾",
+      },
+      {
+        name: "Adrian",
+        role: "Student Aesthetician — Wash Bay & Beauty Suite",
+        bio: "Runs relaxing wash-bay treatments and facial/beauty suite prep with a calm touch. Keeps stations sanitized and clients comfortable from start to finish.",
+        emoji: "✨",
+      },
+    ],
+    offerings: [
+      {
+        name: "Complete Prom Package",
+        category: "Event & Styling Package",
+        description: "Complete prom beauty package",
+        price: 8000,
+        priceFormatted: "$8,000",
+        veiBuyUrl: "https://portal.veinternational.org/buybuttons/us0111242/btn/complete-prom-package-lmsprom100/",
+        emoji: "✨",
+      },
+      {
+        name: "Photoshoot Package",
+        category: "Event & Styling Package",
+        description: "Camera-ready hair styling, touch-up support, and finishing details crafted to hold up under studio lights and look sharp in every frame.",
+        price: 4000,
+        priceFormatted: "$4,000",
+        veiBuyUrl: "https://portal.veinternational.org/buybuttons/us0111242/btn/photoshoot-package-lmsphotopkg/",
+        emoji: null,
+      },
+      {
+        name: "Makeup Package",
+        category: "Event & Styling Package",
+        description: "Custom-blended complexion prep, sculpted features, and long-wear finishing tailored to your look, lighting, and occasion.",
+        price: 4000,
+        priceFormatted: "$4,000",
+        veiBuyUrl: "https://portal.veinternational.org/buybuttons/us0111242/btn/makeup-package-lmsmkuppkg/",
+        emoji: null,
+      },
+      {
+        name: "Nail Design Package",
+        category: "Event & Styling Package",
+        description: "Precision nail shaping, clean cuticle prep, and custom polish or nail art designs finished for lasting shine and detail.",
+        price: 4000,
+        priceFormatted: "$4,000",
+        veiBuyUrl: "https://portal.veinternational.org/buybuttons/us0111242/btn/nail-design-package-lmsnailpkg/",
+        emoji: null,
+      },
+      {
+        name: "Skin Care Package",
+        category: "Event & Styling Package",
+        description: "Restorative cleansing, hydration, and soothing prep designed to leave skin refreshed, balanced, and glowing.",
+        price: 4000,
+        priceFormatted: "$4,000",
+        veiBuyUrl: "https://portal.veinternational.org/buybuttons/us0111242/btn/skin-care-package-lmsskinpkg/",
+        emoji: null,
+      },
+    ],
+  },
+  {
+    id: "leons-cub-copters",
+    name: "Leon's Cub Copters",
+    merchantId: "LB-MERCH-03",
+    team: [
+      {
+        name: "Noah",
+        role: "Flight Operations & Safety Lead",
+        bio: "Oversees flight procedures, pre-flight checklists, and safe testing/demonstration standards. Ensures every copter build and demo runs smoothly and responsibly.",
+        emoji: "🛸",
+      },
+      {
+        name: "Abdulaye",
+        role: "Lead Drone Engineer & Builder",
+        bio: "Handles airframe assembly, propulsion setup, calibration, and mechanical troubleshooting. Focuses on flight stability, durability, and clean build craftsmanship.",
+        emoji: "🔧",
+      },
+      {
+        name: "Carlos",
+        role: "Flight Tester & Demo Pilot",
+        bio: "Pilots copters during test flights and live/recorded demonstrations to showcase handling and features. Gives practical feedback on tuning and performance.",
+        emoji: "🎮",
+      },
+      {
+        name: "Ernesto",
+        role: "Sales & Technical Solutions Lead",
+        bio: "Explains copter specs, use cases, and add-on packages in clear, practical terms. Helps buyers choose the right configuration or kit for their needs.",
+        emoji: "🤝",
+      },
+      {
+        name: "Ramon",
+        role: "Parts, Inventory & Logistics Lead",
+        bio: "Manages spare parts, batteries, tools, and order fulfillment/shipping readiness. Keeps inventory tracked so popular builds and accessories stay in stock.",
+        emoji: "🔋",
+      },
+    ],
+    offerings: [
+      {
+        name: "School Convocation Package",
+        category: "Aerial & Demo Package",
+        description: "Dedicated school convocation and campus flight showcase package featuring aerial capture and highlight media.",
+        price: 2500,
+        priceFormatted: "$2,500",
+        veiBuyUrl: "https://portal.veinternational.org/buybuttons/us0111244/btn/school-convocation-package-lccconvpkg/",
+        emoji: "🛸",
+      },
+      {
+        name: "Drone Flying Course Package",
+        category: "Aerial & Demo Package",
+        description: "Hands-on flight training sessions teaching safe piloting, controls, and practical flight maneuvers for students or groups.",
+        price: 5000,
+        priceFormatted: "$5,000",
+        veiBuyUrl: "https://portal.veinternational.org/buybuttons/us0111244/btn/drone-flying-course-package-lccflytcrs/",
+        emoji: null,
+      },
+      {
+        name: "Flight Simulator Lab Package",
+        category: "Aerial & Demo Package",
+        description: "Interactive flight simulator training building muscle memory, spatial awareness, and mission skills in a controlled setup.",
+        price: 5000,
+        priceFormatted: "$5,000",
+        veiBuyUrl: "https://portal.veinternational.org/buybuttons/us0111244/btn/flight-simulator-lab-package-lccsimlab/",
+        emoji: null,
+      },
+    ],
+  },
+  {
+    id: "leons-creative-co",
+    name: "Leon's Creative Co.",
+    merchantId: "LB-MERCH-04",
+    team: [
+      {
+        name: "Nathan",
+        role: "Creative Director & Studio Lead",
+        bio: "Guides visual identity, design standards, and project direction across client commissions. Keeps creative output cohesive, original, and on schedule.",
+        emoji: "🎨",
+      },
+      {
+        name: "Ethan",
+        role: "Brand & Graphic Designer",
+        bio: "Creates custom logos, packaging concepts, merchandise graphics, and promotional layouts. Turns rough ideas into clean, market-ready visuals.",
+        emoji: "✏️",
+      },
+      {
+        name: "Nylah",
+        role: "Product & Merchandising Specialist",
+        bio: "Develops signature goods, bundles, and display presentation for VEI buyers. Balances aesthetic appeal with clear pricing and buyer value.",
+        emoji: "🛍️",
+      },
+      {
+        name: "Chris",
+        role: "Client Relations & Sales Lead",
+        bio: "Communicates with buyers, scopes custom orders, and manages proposals from pitch to delivery. Builds strong repeat partnerships across the marketplace.",
+        emoji: "🤝",
+      },
+      {
+        name: "Caitlin",
+        role: "Production & Fulfillment Coordinator",
+        bio: "Tracks print/production timelines, supply stock, and order handoffs. Ensures every deliverable meets quality specs before going out.",
+        emoji: "📦",
+      },
+    ],
+    offerings: [
+      {
+        name: "Apparel Package",
+        category: "Branded School Tees Package",
+        description: "Custom school apparel design and production for up to 500 students",
+        price: 10000,
+        priceFormatted: "$10,000",
+        veiBuyUrl: "https://portal.veinternational.org/buybuttons/us0111244/btn/branded-school-tees-package-lcrtees500/",
+        emoji: "👕",
+      },
+      {
+        name: "Apparel Package",
+        category: "School Spirit & Custom Apparel Bundle",
+        description: "Cohesive spirit wear and custom-printed apparel sets designed to unite clubs, teams, and school events.",
+        price: 6500,
+        priceFormatted: "$6,500",
+        veiBuyUrl: "https://portal.veinternational.org/buybuttons/us0111244/btn/school-spirit-custom-apparel-bundle-lcrsprtbdl/",
+        emoji: null,
+      },
+      {
+        name: "Apparel Package",
+        category: "Brand Identity & Logo Design Package",
+        description: "Custom logo concepts, visual styling, and brand graphics giving organizations a sharp, recognizable identity.",
+        price: 4000,
+        priceFormatted: "$4,000",
+        veiBuyUrl: null,
+        emoji: null,
+      },
+    ],
+  },
+  {
+    id: "leons-media-makers",
+    name: "Leon's Media Makers",
+    merchantId: "LB-MERCH-05",
+    team: [
+      {
+        name: "Zaire",
+        role: "Executive Producer & Media Lead",
+        bio: "Oversees media production pipelines, project schedules, and quality control across shoots and edits. Aligns creative storytelling with client and trade-show goals.",
+        emoji: "🎬",
+      },
+      {
+        name: "Jayden",
+        role: "Videographer & Camera Operator",
+        bio: "Captures crisp video footage, product reels, and event coverage on location or in studio. Focuses on framing, lighting, and steady camera movement.",
+        emoji: "📹",
+      },
+      {
+        name: "Linaielyz",
+        role: "Video & Content Editor",
+        bio: "Assembles cuts, pacing, audio balance, captions, and transitions into polished final media. Delivers formats tailored for showcases, promos, and social channels.",
+        emoji: "✂️",
+      },
+      {
+        name: "Mikai",
+        role: "Creative & Social Media Strategist",
+        bio: "Develops campaign concepts, hooks, and showcase messaging that grab buyer attention. Helps position media packages for maximum storefront impact.",
+        emoji: "📣",
+      },
+      {
+        name: "Jahadiya",
+        role: "Client Producer & Delivery Lead",
+        bio: "Manages client briefs, revision rounds, file organization, and on-time asset delivery. Keeps communication clear from initial inquiry to final sign-off.",
+        emoji: "🗂️",
+      },
+    ],
+    offerings: [
+      {
+        name: "Full-Season Media & Content Retainer",
+        category: "Media & Event Production",
+        description: "Ongoing video, audio, and promotional asset production supporting recurring school or brand events across the term.",
+        price: 7500,
+        priceFormatted: "$7,500",
+        veiBuyUrl: "https://portal.veinternational.org/buybuttons/us0111244/btn/full-season-media-content-retainer-lmmseasret/",
+        emoji: null,
+      },
+      {
+        name: "School Event Coverage Package",
+        category: "Media & Event Production",
+        description: "Full event media coverage package including capture and polished highlight deliverables for school events and showcases.",
+        price: 5000,
+        priceFormatted: "$5,000",
+        veiBuyUrl: "https://portal.veinternational.org/buybuttons/us0111244/btn/school-event-coverage-package-lmmevntpkg/",
+        emoji: "🎬",
+      },
+      {
+        name: "Multi-Camera Event & Highlight Reel Package",
+        category: "Media & Event Production",
+        description: "Complete event filming, audio capture, and edited highlight reels built for school ceremonies, showcases, and milestones.",
+        price: 5000,
+        priceFormatted: "$5,000",
+        veiBuyUrl: "https://portal.veinternational.org/buybuttons/us0111244/btn/multi-camera-event-highlight-reel-package-lmmreelpkg/",
+        emoji: null,
+      },
+    ],
+  },
+  {
+    id: "leons-petite-bites",
+    name: "Leon's Petite Bites",
+    merchantId: "LB-MERCH-06",
+    team: [
+      {
+        name: "Isaac",
+        role: "Bakery Operations & Kitchen Lead",
+        bio: "Coordinates daily baking schedules, batch quality, and kitchen workflow from open to close. Keeps prep timed so fresh items are ready for peak rushes.",
+        emoji: "🥐",
+      },
+      {
+        name: "Flavio",
+        role: "Front Counter & Order Coordinator",
+        bio: "Welcomes customers, manages custom/pickup orders, and keeps counter service moving briskly. Guides shoppers through daily specials and gift box options.",
+        emoji: "🧁",
+      },
+      {
+        name: "Clarissa",
+        role: "Pastry & Decorating Specialist",
+        bio: "Focuses on signature pastries, cupcakes, and neat finishing touches. Brings consistency and visual appeal to every display tray and box.",
+        emoji: "🎂",
+      },
+      {
+        name: "Aileen",
+        role: "Inventory & Prep Specialist",
+        bio: "Tracks ingredient stock, prep checklists, and packaging supplies. Ensures high-demand items stay stocked without waste or last-minute shortages.",
+        emoji: "📋",
+      },
+      {
+        name: "Carlos",
+        role: "Guest Experience & Quality Lead",
+        bio: "Checks order accuracy, presentation, and customer feedback during busy hours. Helps turn first-time tasters into repeat buyers across the VEI marketplace.",
+        emoji: "🌟",
+      },
+    ],
+    offerings: [
+      {
+        name: "Cupcake Box Package",
+        category: "Catering & Event Bundle",
+        description: "Bulk assortments of signature cupcakes packaged for meetings, assemblies, and celebration tables.",
+        price: 5000,
+        priceFormatted: "$5,000",
+        veiBuyUrl: "https://portal.veinternational.org/buybuttons/us0111244/btn/cupcake-box-package-lpbcupcro/",
+        emoji: null,
+      },
+      {
+        name: "All-Day Hospitality & Sweet Bar Package",
+        category: "Catering & Event Bundle",
+        description: "Full-service pastry, croissant, cupcake, and specialty drink setup delivering seamless refreshments for a 100 people",
+        price: 8000,
+        priceFormatted: "$8,000",
+        veiBuyUrl: "https://portal.veinternational.org/buybuttons/us0111244/btn/all-day-hospitality-sweet-bar-package-lpbcate100/",
+        emoji: null,
+      },
+    ],
+  },
+];
+
+function renderBuyButton(offering) {
+  if (!offering.veiBuyUrl) {
+    return `<button type="button" class="btn-inquiry" data-item="${offering.name}">Request Quote (${offering.priceFormatted})</button>`;
+  }
+  return `<a href="${offering.veiBuyUrl}" target="_blank" rel="noopener noreferrer" class="btn-buy">Buy Now — ${offering.priceFormatted}</a>`;
+}
+
     /* =========================================================================
        COMPLETE CATALOGS FOR ALL 6 STORES
        ========================================================================= */
