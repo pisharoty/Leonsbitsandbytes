@@ -1108,39 +1108,289 @@
        ========================================================================= */
     const STORE_DEFAULT_ROSTER = {
       1: [
-        { id: 's1_1', roleKey: 'manager', title: 'Cosmetology Instructor & Salon Supervisor', employeeName: 'Maya Lin', emoji: '👩🏽‍💼', hourlyRate: 22.00, shiftHours: 6, stallId: 'reception', desc: 'Supervises Bronx student stylists, salon hygiene, P&L financials & BOM supplies.' },
-        { id: 's1_2', roleKey: 'salesperson', title: 'Receptionist, Consultation & POS Rep', employeeName: 'Jordan Taylor', emoji: '🧑🏾‍💻', hourlyRate: 16.00, shiftHours: 5, stallId: 'reception', desc: 'Greets clients at Reception, logs Beauty Consultations, answers chat & runs POS checkout.' },
-        { id: 's1_3', roleKey: 'staff', title: 'Student Stylist — Braiding, Twists & Wig Care', employeeName: 'Nia Brooks', emoji: '👩🏿‍🦱', hourlyRate: 19.50, shiftHours: 6, stallId: 'styling', desc: 'Specializes in Braiding, Two-Strand Twists, Roller Sets, Blow-Dries & Wig Care.' },
-        { id: 's1_4', roleKey: 'staff', title: 'Student Nail Technician — Nail Services', employeeName: 'Sofia Reyes', emoji: '👩🏽‍🎨', hourlyRate: 18.00, shiftHours: 5, stallId: 'nail', desc: 'Delivers Basic Manicures, Polish Changes, and custom Nail Art designs.' },
-        { id: 's1_5', roleKey: 'marketing', title: 'Student Esthetician — Wash Bay & Beauty Suite', employeeName: 'Priya Patel', emoji: '🧕🏽', hourlyRate: 17.50, shiftHours: 5, stallId: 'vanity', desc: 'Performs Shampoo & Condition scalp care, Skin Care Mini Services & Basic Makeup.' }
+        {
+          id: 's1_1',
+          roleKey: 'manager',
+          title: 'Cosmetology Instructor & Salon Supervisor',
+          employeeName: 'Isaac',
+          emoji: '✂️',
+          hourlyRate: 22.00,
+          shiftHours: 6,
+          stallId: 'reception',
+          desc: 'Leads salon standards, quality control, and client care across every service. Oversees student stylists so every guest leaves confident and satisfied.'
+        },
+        {
+          id: 's1_2',
+          roleKey: 'salesperson',
+          title: 'Receptionist, Consultation & POS Rep',
+          employeeName: 'Noah',
+          emoji: '💼',
+          hourlyRate: 16.00,
+          shiftHours: 5,
+          stallId: 'reception',
+          desc: 'Greets guests, books appointments, and processes checkout smoothly at the front desk. Helps match first-time visitors with the right service package.'
+        },
+        {
+          id: 's1_3',
+          roleKey: 'staff',
+          title: 'Student Stylist — Braiding, Twists & Wig Care',
+          employeeName: 'Florence',
+          emoji: '💇🏾‍♀️',
+          hourlyRate: 19.50,
+          shiftHours: 6,
+          stallId: 'styling',
+          desc: 'Specializes in protective styles, neat braiding, twists, and custom wig maintenance. Focuses on healthy hair prep and long-lasting, polished finishes.'
+        },
+        {
+          id: 's1_4',
+          roleKey: 'staff',
+          title: 'Student Nail Technician — Nail Services',
+          employeeName: 'Nylah',
+          emoji: '💅🏾',
+          hourlyRate: 18.00,
+          shiftHours: 5,
+          stallId: 'nail',
+          desc: 'Delivers clean prep, shaping, and custom nail finishes with attention to detail. Prioritizes hygiene, comfort, and durable results for every appointment.'
+        },
+        {
+          id: 's1_5',
+          roleKey: 'marketing',
+          title: 'Student Aesthetician — Wash Bay & Beauty Suite',
+          employeeName: 'Simon',
+          emoji: '✨',
+          hourlyRate: 17.50,
+          shiftHours: 5,
+          stallId: 'shampoo',
+          desc: 'Runs relaxing wash-bay treatments and facial/beauty suite prep with a calm touch. Keeps stations sanitized and clients comfortable from start to finish.'
+        }
       ],
       2: [
-        { id: 's2_1', roleKey: 'manager', title: 'Flight Operations Manager', employeeName: 'Marcus Vance', emoji: '👨🏿‍💼', hourlyRate: 22.50, shiftHours: 6, stallId: 'reception', desc: 'Manages flight safety, drone kit catalog, P&L margins & STEM scheduling.' },
-        { id: 's2_2', roleKey: 'salesperson', title: 'Customer Service & Avionics Rep', employeeName: 'Chloe Chen', emoji: '👩🏻‍💼', hourlyRate: 16.50, shiftHours: 5, stallId: 'drones', desc: 'Answers customer chat questions, demos indoor flyers & runs Leon\'s Bank POS.' },
-        { id: 's2_3', roleKey: 'staff', title: 'Drone & STEM Assembly Technician', employeeName: 'Mateo Silva', emoji: '👨🏽‍🔧', hourlyRate: 19.50, shiftHours: 6, stallId: 'stem', desc: 'Builds SkyScout STEM kits, balances rotor blades & tests LiPo battery packs.' },
-        { id: 's2_4', roleKey: 'staff', title: 'Flight Simulator Instructor', employeeName: 'Samira Patel', emoji: '🧕🏽', hourlyRate: 18.00, shiftHours: 5, stallId: 'sim', desc: 'Coaches student pilots through VR Sunset Skyline & FPV obstacle courses.' },
-        { id: 's2_5', roleKey: 'marketing', title: 'Aerial Cinema & Promo Lead', employeeName: 'Leo Kim', emoji: '🧑🏻‍🚀', hourlyRate: 17.00, shiftHours: 4, stallId: 'parts', desc: 'Directs wedding & graduation aerial cinema packages and hangar displays.' }
+        {
+          id: 's2_1',
+          roleKey: 'manager',
+          title: 'Flight Operations & Safety Lead',
+          employeeName: 'Noah',
+          emoji: '🛸',
+          hourlyRate: 22.50,
+          shiftHours: 6,
+          stallId: 'reception',
+          desc: 'Oversees flight procedures, pre-flight checklists, and safe testing/demonstration standards. Ensures every copter build and demo runs smoothly and responsibly.'
+        },
+        {
+          id: 's2_2',
+          roleKey: 'staff',
+          title: 'Lead Drone Engineer & Builder',
+          employeeName: 'Abdulaye',
+          emoji: '🔧',
+          hourlyRate: 19.50,
+          shiftHours: 6,
+          stallId: 'stem',
+          desc: 'Handles airframe assembly, propulsion setup, calibration, and mechanical troubleshooting. Focuses on flight stability, durability, and clean build craftsmanship.'
+        },
+        {
+          id: 's2_3',
+          roleKey: 'staff',
+          title: 'Flight Tester & Demo Pilot',
+          employeeName: 'Carlos',
+          emoji: '🎮',
+          hourlyRate: 18.00,
+          shiftHours: 5,
+          stallId: 'sim',
+          desc: 'Pilots copters during test flights and live/recorded demonstrations to showcase handling and features. Gives practical feedback on tuning and performance.'
+        },
+        {
+          id: 's2_4',
+          roleKey: 'salesperson',
+          title: 'Sales & Technical Solutions Lead',
+          employeeName: 'Ernesto',
+          emoji: '🤝',
+          hourlyRate: 16.50,
+          shiftHours: 5,
+          stallId: 'drones',
+          desc: 'Explains copter specs, use cases, and add-on packages in clear, practical terms. Helps buyers choose the right configuration or kit for their needs.'
+        },
+        {
+          id: 's2_5',
+          roleKey: 'marketing',
+          title: 'Parts, Inventory & Logistics Lead',
+          employeeName: 'Ramon',
+          emoji: '🔋',
+          hourlyRate: 17.00,
+          shiftHours: 4,
+          stallId: 'parts',
+          desc: 'Manages spare parts, batteries, tools, and order fulfillment/shipping readiness. Keeps inventory tracked so popular builds and accessories stay in stock.'
+        }
       ],
       3: [
-        { id: 's3_1', roleKey: 'manager', title: 'Creative Studio Manager', employeeName: 'Hannah Goldstein', emoji: '👩🏼‍💼', hourlyRate: 21.50, shiftHours: 6, stallId: 'reception', desc: 'Leads studio operations, custom order pricing, BOM art supplies & P&L.' },
-        { id: 's3_2', roleKey: 'salesperson', title: 'Customer Service & Commissions Rep', employeeName: 'Devin Morales', emoji: '🧑🏽‍💼', hourlyRate: 16.00, shiftHours: 5, stallId: 'reception', desc: 'Answers customer chat requests on custom merch & operates the POS Cash Register.' },
-        { id: 's3_3', roleKey: 'staff', title: 'Screen-Print & Apparel Maker', employeeName: 'Amara Okafor', emoji: '👩🏿‍🎨', hourlyRate: 18.50, shiftHours: 6, stallId: 'apparel', desc: 'Screen-prints custom spirit tees, varsity hoodies & holographic vinyl packs.' },
-        { id: 's3_4', roleKey: 'staff', title: 'Lead Graphic & Logo Designer', employeeName: 'Kai Nakamura', emoji: '👨🏻‍🎨', hourlyRate: 19.50, shiftHours: 5, stallId: 'design', desc: 'Designs custom club logos, badges, and limited-edition student posters.' },
-        { id: 's3_5', roleKey: 'marketing', title: 'Gallery & Textile Craft Lead', employeeName: 'Tessa Novak', emoji: '👩🏻‍🎤', hourlyRate: 16.50, shiftHours: 4, stallId: 'crafts', desc: 'Crafts hand-tufted rugs and curates seasonal student art drops.' }
+        {
+          id: 's3_1',
+          roleKey: 'manager',
+          title: 'Creative Director & Studio Lead',
+          employeeName: 'Nathan',
+          emoji: '🎨',
+          hourlyRate: 21.50,
+          shiftHours: 6,
+          stallId: 'reception',
+          desc: 'Guides visual identity, design standards, and project direction across client commissions. Keeps creative output cohesive, original, and on schedule.'
+        },
+        {
+          id: 's3_2',
+          roleKey: 'staff',
+          title: 'Brand & Graphic Designer',
+          employeeName: 'Ethan',
+          emoji: '✏️',
+          hourlyRate: 19.50,
+          shiftHours: 5,
+          stallId: 'design',
+          desc: 'Creates custom logos, packaging concepts, merchandise graphics, and promotional layouts. Turns rough ideas into clean, market-ready visuals.'
+        },
+        {
+          id: 's3_3',
+          roleKey: 'marketing',
+          title: 'Product & Merchandising Specialist',
+          employeeName: 'Nylah',
+          emoji: '🛍️',
+          hourlyRate: 16.50,
+          shiftHours: 4,
+          stallId: 'crafts',
+          desc: 'Develops signature goods, bundles, and display presentation for VEI buyers. Balances aesthetic appeal with clear pricing and buyer value.'
+        },
+        {
+          id: 's3_4',
+          roleKey: 'salesperson',
+          title: 'Client Relations & Sales Lead',
+          employeeName: 'Chris',
+          emoji: '🤝',
+          hourlyRate: 16.00,
+          shiftHours: 5,
+          stallId: 'reception',
+          desc: 'Communicates with buyers, scopes custom orders, and manages proposals from pitch to delivery. Builds strong repeat partnerships across the marketplace.'
+        },
+        {
+          id: 's3_5',
+          roleKey: 'staff',
+          title: 'Production & Fulfillment Coordinator',
+          employeeName: 'Caitlin',
+          emoji: '📦',
+          hourlyRate: 18.50,
+          shiftHours: 6,
+          stallId: 'apparel',
+          desc: 'Tracks print/production timelines, supply stock, and order handoffs. Ensures every deliverable meets quality specs before going out.'
+        }
       ],
       4: [
-        { id: 's4_1', roleKey: 'manager', title: 'Executive Studio Producer', employeeName: 'Tariq Hassan', emoji: '🧔🏽‍♂️', hourlyRate: 23.00, shiftHours: 6, stallId: 'reception', desc: 'Oversees studio bookings, production budgets, gear BOM & P&L performance.' },
-        { id: 's4_2', roleKey: 'salesperson', title: 'Customer Service & Studio Rep', employeeName: 'Grace Miller', emoji: '👩🏼‍💻', hourlyRate: 16.50, shiftHours: 5, stallId: 'reception', desc: 'Answers customer chat questions, schedules sessions & handles POS payments.' },
-        { id: 's4_3', roleKey: 'staff', title: 'Audio & Dolby Atmos Sound Engineer', employeeName: 'Andre Washington', emoji: '👨🏿‍🎤', hourlyRate: 19.50, shiftHours: 6, stallId: 'podcast', desc: 'Mixes spatial audio tracks, tests condenser mics & calibrates studio monitors.' },
-        { id: 's4_4', roleKey: 'staff', title: 'Cinematographer & 4K Video Editor', employeeName: 'Priya Nair', emoji: '👩🏽‍💻', hourlyRate: 20.00, shiftHours: 5, stallId: 'video', desc: 'Films and edits 30-second commercial promo spots for marketplace stores.' },
-        { id: 's4_5', roleKey: 'marketing', title: 'Campaign & Showreel Director', employeeName: 'Noah Becker', emoji: '🧑🏼‍🎨', hourlyRate: 17.50, shiftHours: 4, stallId: 'editing', desc: 'Directs marketplace-wide media campaigns and neon studio wall displays.' }
+        {
+          id: 's4_1',
+          roleKey: 'manager',
+          title: 'Executive Producer & Media Lead',
+          employeeName: 'Zaire',
+          emoji: '🎬',
+          hourlyRate: 23.00,
+          shiftHours: 6,
+          stallId: 'reception',
+          desc: 'Oversees media production pipelines, project schedules, and quality control across shoots and edits. Aligns creative storytelling with client and trade-show goals.'
+        },
+        {
+          id: 's4_2',
+          roleKey: 'staff',
+          title: 'Videographer & Camera Operator',
+          employeeName: 'Jayden',
+          emoji: '📹',
+          hourlyRate: 20.00,
+          shiftHours: 5,
+          stallId: 'video',
+          desc: 'Captures crisp video footage, product reels, and event coverage on location or in studio. Focuses on framing, lighting, and steady camera movement.'
+        },
+        {
+          id: 's4_3',
+          roleKey: 'staff',
+          title: 'Video & Content Editor',
+          employeeName: 'Linaielyz',
+          emoji: '✂️',
+          hourlyRate: 19.50,
+          shiftHours: 6,
+          stallId: 'editing',
+          desc: 'Assembles cuts, pacing, audio balance, captions, and transitions into polished final media. Delivers formats tailored for showcases, promos, and social channels.'
+        },
+        {
+          id: 's4_4',
+          roleKey: 'marketing',
+          title: 'Creative & Social Media Strategist',
+          employeeName: 'Mikai',
+          emoji: '📣',
+          hourlyRate: 17.50,
+          shiftHours: 4,
+          stallId: 'podcast',
+          desc: 'Develops campaign concepts, hooks, and showcase messaging that grab buyer attention. Helps position media packages for maximum storefront impact.'
+        },
+        {
+          id: 's4_5',
+          roleKey: 'salesperson',
+          title: 'Client Producer & Delivery Lead',
+          employeeName: 'Jahadiya',
+          emoji: '🗂️',
+          hourlyRate: 16.50,
+          shiftHours: 5,
+          stallId: 'reception',
+          desc: 'Manages client briefs, revision rounds, file organization, and on-time asset delivery. Keeps communication clear from initial inquiry to final sign-off.'
+        }
       ],
       5: [
-        { id: 's5_1', roleKey: 'manager', title: 'Patisserie General Manager', employeeName: 'Camille Laurent', emoji: '👩🏽‍🍳', hourlyRate: 21.50, shiftHours: 6, stallId: 'reception', desc: 'Manages patisserie operations, ingredient BOM food costs, health standards & P&L.' },
-        { id: 's5_2', roleKey: 'salesperson', title: 'Customer Service & Head Barista', employeeName: 'Lucas Bennett', emoji: '👨🏼‍🍳', hourlyRate: 16.00, shiftHours: 6, stallId: 'espresso', desc: 'Answers customer chat questions, whisks ceremonial matcha & rings up POS orders.' },
-        { id: 's5_3', roleKey: 'staff', title: 'Executive Pastry & Cupcake Chef', employeeName: 'Mei-Ling Zhou', emoji: '👩🏻‍🍳', hourlyRate: 19.50, shiftHours: 6, stallId: 'pastry', desc: 'Crafts Banana Pudding cups, Rosewater buttercream cupcakes & laminated croissants.' },
-        { id: 's5_4', roleKey: 'staff', title: 'Smoothie & Savory Tartine Chef', employeeName: 'Jamal Carter', emoji: '👨🏿‍🍳', hourlyRate: 16.50, shiftHours: 5, stallId: 'smoothie', desc: 'Blends mango-berry smoothies and prepares warm Brie & Fig brioche tartines.' },
-        { id: 's5_5', roleKey: 'marketing', title: 'Celebration Cake & Display Designer', employeeName: 'Elena Ortiz', emoji: '👩🏽‍🎨', hourlyRate: 16.00, shiftHours: 4, stallId: 'snacks', desc: 'Designs pastel patisserie cases and hosts custom celebration cake tastings.' }
+        {
+          id: 's5_1',
+          roleKey: 'manager',
+          title: 'Bakery Operations & Kitchen Lead',
+          employeeName: 'Isaac',
+          emoji: '🥐',
+          hourlyRate: 21.50,
+          shiftHours: 6,
+          stallId: 'reception',
+          desc: 'Coordinates daily baking schedules, batch quality, and kitchen workflow from open to close. Keeps prep timed so fresh items are ready for peak rushes.'
+        },
+        {
+          id: 's5_2',
+          roleKey: 'salesperson',
+          title: 'Front Counter & Order Coordinator',
+          employeeName: 'Flavio',
+          emoji: '🧁',
+          hourlyRate: 16.00,
+          shiftHours: 6,
+          stallId: 'espresso',
+          desc: 'Welcomes customers, manages custom/pickup orders, and keeps counter service moving briskly. Guides shoppers through daily specials and gift box options.'
+        },
+        {
+          id: 's5_3',
+          roleKey: 'staff',
+          title: 'Pastry & Decorating Specialist',
+          employeeName: 'Clarissa',
+          emoji: '🎂',
+          hourlyRate: 19.50,
+          shiftHours: 6,
+          stallId: 'pastry',
+          desc: 'Focuses on signature pastries, cupcakes, and neat finishing touches. Brings consistency and visual appeal to every display tray and box.'
+        },
+        {
+          id: 's5_4',
+          roleKey: 'staff',
+          title: 'Inventory & Prep Specialist',
+          employeeName: 'Aileen',
+          emoji: '📋',
+          hourlyRate: 16.50,
+          shiftHours: 5,
+          stallId: 'smoothie',
+          desc: 'Tracks ingredient stock, prep checklists, and packaging supplies. Ensures high-demand items stay stocked without waste or last-minute shortages.'
+        },
+        {
+          id: 's5_5',
+          roleKey: 'marketing',
+          title: 'Guest Experience & Quality Lead',
+          employeeName: 'Carlos',
+          emoji: '🌟',
+          hourlyRate: 16.00,
+          shiftHours: 4,
+          stallId: 'snacks',
+          desc: 'Checks order accuracy, presentation, and customer feedback during busy hours. Helps turn first-time tasters into repeat buyers across the VEI marketplace.'
+        }
       ],
       6: [
         {
@@ -1200,6 +1450,7 @@
         }
       ]
     };
+
 
     const STORE_CATEGORIES = [
       {
@@ -1400,430 +1651,80 @@
       }
     };
 
-    const MARKETPLACE_STORES = [
-  {
-    id: "leons-bits-and-bytes",
-    name: "Leon's Bits and Bytes",
-    merchantId: "LB-MERCH-01",
-    team: [
-      {
-        name: "Chris",
-        role: "Managing Director & Marketplace Lead",
-        bio: "Oversees Leon's Bits & Bytes platform strategy, partner storefronts, and competition readiness. Coordinates cross-team execution and high-priority accounts.",
-        emoji: "💻",
-      },
-      {
-        name: "Noah",
-        role: "Enterprise Sales & VEI Partnerships Lead",
-        bio: "Drives high-value B2B and VEI trade-show deals across participating firms. Helps buyers select flagship tech/digital solutions and custom packages.",
-        emoji: "🤝",
-      },
-      {
-        name: "Salvador",
-        role: "Solutions & Product Specialist",
-        bio: "Configures and presents core products, bundles, and technical offerings. Translates features into clear business value for prospective buyers.",
-        emoji: "🛠️",
-      },
-      {
-        name: "Nestor",
-        role: "Digital Media & Showcase Producer",
-        bio: "Manages storefront media reels, visual presentation, and promotional assets. Keeps digital displays polished and engaging across the site.",
-        emoji: "🎥",
-      },
-      {
-        name: "Ramon",
-        role: "Operations, Checkout & Finance Lead",
-        bio: "Manages payment routing, order fulfillment, and customer support workflows. Ensures reliable transactions and responsive service for every buyer.",
-        emoji: "🔐",
-      },
-    ],
-    offerings: [
-      {
-        name: "Turnkey Platform / Marketplace: High-value platform license/package",
-        category: "Platform & Digital Solutions",
-        description: "Launch a complete, multi-store digital marketplace ready for immediate VEI trade-show and online sales.",
-        price: 8000,
-        priceFormatted: "$8,000",
-        veiBuyUrl: "https://portal.veinternational.org/buybuttons/us0111244/btn/turnkey-online-marketplace-6-store-package-lbmkt6store/",
-        emoji: null,
-      },
-      {
-        name: "Marketing Services Package",
-        category: "Platform & Digital Solutions",
-        description: "Turnkey promotional campaigns, showcase assets, and buyer-facing messaging built to drive storefront traffic and conversions.",
-        price: 3000,
-        priceFormatted: "$3,000",
-        veiBuyUrl: "https://portal.veinternational.org/buybuttons/us0111244/btn/marketing-services-package-lbmktgpkg/",
-        emoji: null,
-      },
-      {
-        name: "Educational Games Package",
-        category: "Platform & Digital Solutions",
-        description: "Engaging, curriculum-friendly educational games designed to make complex concepts hands-on and memorable.",
-        price: 4000,
-        priceFormatted: "$4,000",
-        veiBuyUrl: "https://portal.veinternational.org/buybuttons/us0111244/btn/educational-games-package-lbedupkg/",
-        emoji: null,
-      },
-    ],
-  },
-  {
-    id: "the-lions-mane-salon",
-    name: "The Lion's Mane Salon",
-    merchantId: "LB-MERCH-02",
-    team: [
-      {
-        name: "Camila",
-        role: "Cosmetology Instructor & Salon Supervisor",
-        bio: "Leads salon standards, quality control, and client care across every service. Oversees student stylists so every guest leaves confident and satisfied.",
-        emoji: "✂️",
-      },
-      {
-        name: "Florence",
-        role: "Receptionist, Consultation & POS Rep",
-        bio: "Greets guests, books appointments, and processes checkout smoothly at the front desk. Helps match first-time visitors with the right service package.",
-        emoji: "💼",
-      },
-      {
-        name: "Mia",
-        role: "Student Stylist — Braiding, Twists & Wig Care",
-        bio: "Specializes in protective styles, neat braiding, twists, and custom wig maintenance. Focuses on healthy hair prep and long-lasting, polished finishes.",
-        emoji: "💇🏾‍♀️",
-      },
-      {
-        name: "Kayla",
-        role: "Student Nail Technician — Nail Services",
-        bio: "Delivers clean prep, shaping, and custom nail finishes with attention to detail. Prioritizes hygiene, comfort, and durable results for every appointment.",
-        emoji: "💅🏾",
-      },
-      {
-        name: "Adrian",
-        role: "Student Aesthetician — Wash Bay & Beauty Suite",
-        bio: "Runs relaxing wash-bay treatments and facial/beauty suite prep with a calm touch. Keeps stations sanitized and clients comfortable from start to finish.",
-        emoji: "✨",
-      },
-    ],
-    offerings: [
-      {
-        name: "Complete Prom Package",
-        category: "Event & Styling Package",
-        description: "Complete prom beauty package",
-        price: 8000,
-        priceFormatted: "$8,000",
-        veiBuyUrl: "https://portal.veinternational.org/buybuttons/us0111242/btn/complete-prom-package-lmsprom100/",
-        emoji: "✨",
-      },
-      {
-        name: "Photoshoot Package",
-        category: "Event & Styling Package",
-        description: "Camera-ready hair styling, touch-up support, and finishing details crafted to hold up under studio lights and look sharp in every frame.",
-        price: 4000,
-        priceFormatted: "$4,000",
-        veiBuyUrl: "https://portal.veinternational.org/buybuttons/us0111242/btn/photoshoot-package-lmsphotopkg/",
-        emoji: null,
-      },
-      {
-        name: "Makeup Package",
-        category: "Event & Styling Package",
-        description: "Custom-blended complexion prep, sculpted features, and long-wear finishing tailored to your look, lighting, and occasion.",
-        price: 4000,
-        priceFormatted: "$4,000",
-        veiBuyUrl: "https://portal.veinternational.org/buybuttons/us0111242/btn/makeup-package-lmsmkuppkg/",
-        emoji: null,
-      },
-      {
-        name: "Nail Design Package",
-        category: "Event & Styling Package",
-        description: "Precision nail shaping, clean cuticle prep, and custom polish or nail art designs finished for lasting shine and detail.",
-        price: 4000,
-        priceFormatted: "$4,000",
-        veiBuyUrl: "https://portal.veinternational.org/buybuttons/us0111242/btn/nail-design-package-lmsnailpkg/",
-        emoji: null,
-      },
-      {
-        name: "Skin Care Package",
-        category: "Event & Styling Package",
-        description: "Restorative cleansing, hydration, and soothing prep designed to leave skin refreshed, balanced, and glowing.",
-        price: 4000,
-        priceFormatted: "$4,000",
-        veiBuyUrl: "https://portal.veinternational.org/buybuttons/us0111242/btn/skin-care-package-lmsskinpkg/",
-        emoji: null,
-      },
-    ],
-  },
-  {
-    id: "leons-cub-copters",
-    name: "Leon's Cub Copters",
-    merchantId: "LB-MERCH-03",
-    team: [
-      {
-        name: "Noah",
-        role: "Flight Operations & Safety Lead",
-        bio: "Oversees flight procedures, pre-flight checklists, and safe testing/demonstration standards. Ensures every copter build and demo runs smoothly and responsibly.",
-        emoji: "🛸",
-      },
-      {
-        name: "Abdulaye",
-        role: "Lead Drone Engineer & Builder",
-        bio: "Handles airframe assembly, propulsion setup, calibration, and mechanical troubleshooting. Focuses on flight stability, durability, and clean build craftsmanship.",
-        emoji: "🔧",
-      },
-      {
-        name: "Carlos",
-        role: "Flight Tester & Demo Pilot",
-        bio: "Pilots copters during test flights and live/recorded demonstrations to showcase handling and features. Gives practical feedback on tuning and performance.",
-        emoji: "🎮",
-      },
-      {
-        name: "Ernesto",
-        role: "Sales & Technical Solutions Lead",
-        bio: "Explains copter specs, use cases, and add-on packages in clear, practical terms. Helps buyers choose the right configuration or kit for their needs.",
-        emoji: "🤝",
-      },
-      {
-        name: "Ramon",
-        role: "Parts, Inventory & Logistics Lead",
-        bio: "Manages spare parts, batteries, tools, and order fulfillment/shipping readiness. Keeps inventory tracked so popular builds and accessories stay in stock.",
-        emoji: "🔋",
-      },
-    ],
-    offerings: [
-      {
-        name: "School Convocation Package",
-        category: "Aerial & Demo Package",
-        description: "Dedicated school convocation and campus flight showcase package featuring aerial capture and highlight media.",
-        price: 2500,
-        priceFormatted: "$2,500",
-        veiBuyUrl: "https://portal.veinternational.org/buybuttons/us0111244/btn/school-convocation-package-lccconvpkg/",
-        emoji: "🛸",
-      },
-      {
-        name: "Drone Flying Course Package",
-        category: "Aerial & Demo Package",
-        description: "Hands-on flight training sessions teaching safe piloting, controls, and practical flight maneuvers for students or groups.",
-        price: 5000,
-        priceFormatted: "$5,000",
-        veiBuyUrl: "https://portal.veinternational.org/buybuttons/us0111244/btn/drone-flying-course-package-lccflytcrs/",
-        emoji: null,
-      },
-      {
-        name: "Flight Simulator Lab Package",
-        category: "Aerial & Demo Package",
-        description: "Interactive flight simulator training building muscle memory, spatial awareness, and mission skills in a controlled setup.",
-        price: 5000,
-        priceFormatted: "$5,000",
-        veiBuyUrl: "https://portal.veinternational.org/buybuttons/us0111244/btn/flight-simulator-lab-package-lccsimlab/",
-        emoji: null,
-      },
-    ],
-  },
-  {
-    id: "leons-creative-co",
-    name: "Leon's Creative Co.",
-    merchantId: "LB-MERCH-04",
-    team: [
-      {
-        name: "Nathan",
-        role: "Creative Director & Studio Lead",
-        bio: "Guides visual identity, design standards, and project direction across client commissions. Keeps creative output cohesive, original, and on schedule.",
-        emoji: "🎨",
-      },
-      {
-        name: "Ethan",
-        role: "Brand & Graphic Designer",
-        bio: "Creates custom logos, packaging concepts, merchandise graphics, and promotional layouts. Turns rough ideas into clean, market-ready visuals.",
-        emoji: "✏️",
-      },
-      {
-        name: "Nylah",
-        role: "Product & Merchandising Specialist",
-        bio: "Develops signature goods, bundles, and display presentation for VEI buyers. Balances aesthetic appeal with clear pricing and buyer value.",
-        emoji: "🛍️",
-      },
-      {
-        name: "Chris",
-        role: "Client Relations & Sales Lead",
-        bio: "Communicates with buyers, scopes custom orders, and manages proposals from pitch to delivery. Builds strong repeat partnerships across the marketplace.",
-        emoji: "🤝",
-      },
-      {
-        name: "Caitlin",
-        role: "Production & Fulfillment Coordinator",
-        bio: "Tracks print/production timelines, supply stock, and order handoffs. Ensures every deliverable meets quality specs before going out.",
-        emoji: "📦",
-      },
-    ],
-    offerings: [
-      {
-        name: "Apparel Package",
-        category: "Branded School Tees Package",
-        description: "Custom school apparel design and production for up to 500 students",
-        price: 10000,
-        priceFormatted: "$10,000",
-        veiBuyUrl: "https://portal.veinternational.org/buybuttons/us0111244/btn/branded-school-tees-package-lcrtees500/",
-        emoji: "👕",
-      },
-      {
-        name: "Apparel Package",
-        category: "School Spirit & Custom Apparel Bundle",
-        description: "Cohesive spirit wear and custom-printed apparel sets designed to unite clubs, teams, and school events.",
-        price: 6500,
-        priceFormatted: "$6,500",
-        veiBuyUrl: "https://portal.veinternational.org/buybuttons/us0111244/btn/school-spirit-custom-apparel-bundle-lcrsprtbdl/",
-        emoji: null,
-      },
-      {
-        name: "Apparel Package",
-        category: "Brand Identity & Logo Design Package",
-        description: "Custom logo concepts, visual styling, and brand graphics giving organizations a sharp, recognizable identity.",
-        price: 4000,
-        priceFormatted: "$4,000",
-        veiBuyUrl: null,
-        emoji: null,
-      },
-    ],
-  },
-  {
-    id: "leons-media-makers",
-    name: "Leon's Media Makers",
-    merchantId: "LB-MERCH-05",
-    team: [
-      {
-        name: "Zaire",
-        role: "Executive Producer & Media Lead",
-        bio: "Oversees media production pipelines, project schedules, and quality control across shoots and edits. Aligns creative storytelling with client and trade-show goals.",
-        emoji: "🎬",
-      },
-      {
-        name: "Jayden",
-        role: "Videographer & Camera Operator",
-        bio: "Captures crisp video footage, product reels, and event coverage on location or in studio. Focuses on framing, lighting, and steady camera movement.",
-        emoji: "📹",
-      },
-      {
-        name: "Linaielyz",
-        role: "Video & Content Editor",
-        bio: "Assembles cuts, pacing, audio balance, captions, and transitions into polished final media. Delivers formats tailored for showcases, promos, and social channels.",
-        emoji: "✂️",
-      },
-      {
-        name: "Mikai",
-        role: "Creative & Social Media Strategist",
-        bio: "Develops campaign concepts, hooks, and showcase messaging that grab buyer attention. Helps position media packages for maximum storefront impact.",
-        emoji: "📣",
-      },
-      {
-        name: "Jahadiya",
-        role: "Client Producer & Delivery Lead",
-        bio: "Manages client briefs, revision rounds, file organization, and on-time asset delivery. Keeps communication clear from initial inquiry to final sign-off.",
-        emoji: "🗂️",
-      },
-    ],
-    offerings: [
-      {
-        name: "Full-Season Media & Content Retainer",
-        category: "Media & Event Production",
-        description: "Ongoing video, audio, and promotional asset production supporting recurring school or brand events across the term.",
-        price: 7500,
-        priceFormatted: "$7,500",
-        veiBuyUrl: "https://portal.veinternational.org/buybuttons/us0111244/btn/full-season-media-content-retainer-lmmseasret/",
-        emoji: null,
-      },
-      {
-        name: "School Event Coverage Package",
-        category: "Media & Event Production",
-        description: "Full event media coverage package including capture and polished highlight deliverables for school events and showcases.",
-        price: 5000,
-        priceFormatted: "$5,000",
-        veiBuyUrl: "https://portal.veinternational.org/buybuttons/us0111244/btn/school-event-coverage-package-lmmevntpkg/",
-        emoji: "🎬",
-      },
-      {
-        name: "Multi-Camera Event & Highlight Reel Package",
-        category: "Media & Event Production",
-        description: "Complete event filming, audio capture, and edited highlight reels built for school ceremonies, showcases, and milestones.",
-        price: 5000,
-        priceFormatted: "$5,000",
-        veiBuyUrl: "https://portal.veinternational.org/buybuttons/us0111244/btn/multi-camera-event-highlight-reel-package-lmmreelpkg/",
-        emoji: null,
-      },
-    ],
-  },
-  {
-    id: "leons-petite-bites",
-    name: "Leon's Petite Bites",
-    merchantId: "LB-MERCH-06",
-    team: [
-      {
-        name: "Isaac",
-        role: "Bakery Operations & Kitchen Lead",
-        bio: "Coordinates daily baking schedules, batch quality, and kitchen workflow from open to close. Keeps prep timed so fresh items are ready for peak rushes.",
-        emoji: "🥐",
-      },
-      {
-        name: "Flavio",
-        role: "Front Counter & Order Coordinator",
-        bio: "Welcomes customers, manages custom/pickup orders, and keeps counter service moving briskly. Guides shoppers through daily specials and gift box options.",
-        emoji: "🧁",
-      },
-      {
-        name: "Clarissa",
-        role: "Pastry & Decorating Specialist",
-        bio: "Focuses on signature pastries, cupcakes, and neat finishing touches. Brings consistency and visual appeal to every display tray and box.",
-        emoji: "🎂",
-      },
-      {
-        name: "Aileen",
-        role: "Inventory & Prep Specialist",
-        bio: "Tracks ingredient stock, prep checklists, and packaging supplies. Ensures high-demand items stay stocked without waste or last-minute shortages.",
-        emoji: "📋",
-      },
-      {
-        name: "Carlos",
-        role: "Guest Experience & Quality Lead",
-        bio: "Checks order accuracy, presentation, and customer feedback during busy hours. Helps turn first-time tasters into repeat buyers across the VEI marketplace.",
-        emoji: "🌟",
-      },
-    ],
-    offerings: [
-      {
-        name: "Cupcake Box Package",
-        category: "Catering & Event Bundle",
-        description: "Bulk assortments of signature cupcakes packaged for meetings, assemblies, and celebration tables.",
-        price: 5000,
-        priceFormatted: "$5,000",
-        veiBuyUrl: "https://portal.veinternational.org/buybuttons/us0111244/btn/cupcake-box-package-lpbcupcro/",
-        emoji: null,
-      },
-      {
-        name: "All-Day Hospitality & Sweet Bar Package",
-        category: "Catering & Event Bundle",
-        description: "Full-service pastry, croissant, cupcake, and specialty drink setup delivering seamless refreshments for a 100 people",
-        price: 8000,
-        priceFormatted: "$8,000",
-        veiBuyUrl: "https://portal.veinternational.org/buybuttons/us0111244/btn/all-day-hospitality-sweet-bar-package-lpbcate100/",
-        emoji: null,
-      },
-    ],
-  },
-];
-
-function renderBuyButton(offering) {
-  if (!offering.veiBuyUrl) {
-    return `<button type="button" class="btn-inquiry" data-item="${offering.name}">Request Quote (${offering.priceFormatted})</button>`;
-  }
-  return `<a href="${offering.veiBuyUrl}" target="_blank" rel="noopener noreferrer" class="btn-buy">Buy Now — ${offering.priceFormatted}</a>`;
-}
-
-    /* =========================================================================
+/* =========================================================================
        COMPLETE CATALOGS FOR ALL 6 STORES
        ========================================================================= */
     const STARTER_PRODUCTS = {
       1: [
         {
+          name: 'Complete Prom Package',
+          desc: 'Complete prom beauty package.',
+          cost: 45.00, price: 8000, priceDisplay: '$8,000',
+          veiBuyUrl: 'https://portal.veinternational.org/buybuttons/us0111242/btn/complete-prom-package-lmsprom100/',
+          categoryGroup: 'Beauty Services',
+          image: 'https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=700&q=70',
+          offeringType: 'service', stallId: 'vanity', station: 'Beauty & Skincare Suite',
+          bom: [
+            { material: 'Full Hair, Makeup & Prep Supply Kit', qty: 1, unitCost: 25.00 },
+            { material: 'Finishing Serums, Lashes & Touch-Up Kit', qty: 1, unitCost: 20.00 }
+          ]
+        },
+        {
+          name: 'Photoshoot Package',
+          desc: 'Camera-ready hair styling, touch-up support, and finishing details crafted to hold up under studio lights and look sharp in every frame.',
+          cost: 22.00, price: 4000, priceDisplay: '$4,000',
+          veiBuyUrl: 'https://portal.veinternational.org/buybuttons/us0111242/btn/photoshoot-package-lmsphotopkg/',
+          categoryGroup: 'Beauty Services',
+          image: 'https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?auto=format&fit=crop&w=700&q=70',
+          offeringType: 'service', stallId: 'styling', station: 'Hair Styling Floor',
+          bom: [
+            { material: 'High-Hold Shine & Anti-Frizz Styling Kit', qty: 1, unitCost: 12.00 },
+            { material: 'Studio Touch-Up Pins, Mist & Blotting Pack', qty: 1, unitCost: 10.00 }
+          ]
+        },
+        {
+          name: 'Makeup Package',
+          desc: 'Custom-blended complexion prep, sculpted features, and long-wear finishing tailored to your look, lighting, and occasion.',
+          cost: 20.00, price: 4000, priceDisplay: '$4,000',
+          veiBuyUrl: 'https://portal.veinternational.org/buybuttons/us0111242/btn/makeup-package-lmsmkuppkg/',
+          categoryGroup: 'Beauty Services',
+          image: 'https://images.unsplash.com/photo-1487412912498-0447578fcca8?auto=format&fit=crop&w=700&q=70',
+          offeringType: 'service', stallId: 'vanity', station: 'Beauty & Skincare Suite',
+          bom: [
+            { material: 'Complexion Prep, Sculpting & Setting Kit', qty: 1, unitCost: 12.00 },
+            { material: 'Sanitized Applicators & Lip Finishing Kit', qty: 1, unitCost: 8.00 }
+          ]
+        },
+        {
+          name: 'Nail Design Package',
+          desc: 'Precision nail shaping, clean cuticle prep, and custom polish or nail art designs finished for lasting shine and detail.',
+          cost: 18.00, price: 4000, priceDisplay: '$4,000',
+          veiBuyUrl: 'https://portal.veinternational.org/buybuttons/us0111242/btn/nail-design-package-lmsnailpkg/',
+          categoryGroup: 'Nail Services',
+          image: 'https://images.unsplash.com/photo-1632345031435-8727f6897d53?auto=format&fit=crop&w=700&q=70',
+          offeringType: 'service', stallId: 'nail', station: 'Nail Services Studio',
+          bom: [
+            { material: 'Precision Shaping, Cuticle & Base/Top Coat Kit', qty: 1, unitCost: 10.00 },
+            { material: 'Custom Nail Art Gels, Gems & Foil Set', qty: 1, unitCost: 8.00 }
+          ]
+        },
+        {
+          name: 'Skin Care Package',
+          desc: 'Restorative cleansing, hydration, and soothing prep designed to leave skin refreshed, balanced, and glowing.',
+          cost: 19.00, price: 4000, priceDisplay: '$4,000',
+          veiBuyUrl: 'https://portal.veinternational.org/buybuttons/us0111242/btn/skin-care-package-lmsskinpkg/',
+          categoryGroup: 'Beauty Services',
+          image: 'https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=700&q=70',
+          offeringType: 'service', stallId: 'vanity', station: 'Beauty & Skincare Suite',
+          bom: [
+            { material: 'Botanical Cleanser, Exfoliant & Hydration Mask', qty: 1, unitCost: 12.00 },
+            { material: 'Barrier Recovery Serum & Glow Moisturizer', qty: 1, unitCost: 7.00 }
+          ]
+        },
+        {
           name: 'Shampoo & Condition',
           desc: 'Hair cleansing, conditioning, and basic scalp care.',
-          cost: 3.50, price: 10, priceDisplay: '$10',
+          cost: 3.50, price: 100, priceDisplay: '$100',
           categoryGroup: 'Hair Services',
           image: 'https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=700&q=70',
           offeringType: 'service', stallId: 'shampoo', station: 'Shampoo & Wash Bay',
@@ -1836,7 +1737,7 @@ function renderBuyButton(offering) {
         {
           name: 'Blow-Dry Service',
           desc: 'Professional blow-drying and basic styling.',
-          cost: 4.25, price: 15, priceDisplay: '$15',
+          cost: 4.25, price: 150, priceDisplay: '$150',
           categoryGroup: 'Hair Services',
           image: 'https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?auto=format&fit=crop&w=700&q=70',
           offeringType: 'service', stallId: 'styling', station: 'Hair Styling Floor',
@@ -1849,7 +1750,7 @@ function renderBuyButton(offering) {
         {
           name: 'Braiding',
           desc: 'Basic braids, cornrows, and protective-style practice (styles vary).',
-          cost: 6.00, price: 20, priceDisplay: '$20',
+          cost: 6.00, price: 200, priceDisplay: '$200',
           categoryGroup: 'Hair Services',
           image: 'https://images.unsplash.com/photo-1605497788044-5a32c7078486?auto=format&fit=crop&w=700&q=70',
           offeringType: 'service', stallId: 'styling', station: 'Hair Styling Floor',
@@ -1862,7 +1763,7 @@ function renderBuyButton(offering) {
         {
           name: 'Twists',
           desc: 'Two-strand twists and basic twist styling (styles vary).',
-          cost: 5.50, price: 20, priceDisplay: '$20',
+          cost: 5.50, price: 200, priceDisplay: '$200',
           categoryGroup: 'Hair Services',
           image: 'https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=700&q=70',
           offeringType: 'service', stallId: 'styling', station: 'Hair Styling Floor',
@@ -1875,7 +1776,7 @@ function renderBuyButton(offering) {
         {
           name: 'Roller Set',
           desc: 'Roller placement, drying, and finished styling.',
-          cost: 4.75, price: 20, priceDisplay: '$20',
+          cost: 4.75, price: 200, priceDisplay: '$200',
           categoryGroup: 'Hair Services',
           image: 'https://images.unsplash.com/photo-1562322140-8baeececf3df?auto=format&fit=crop&w=700&q=70',
           offeringType: 'service', stallId: 'styling', station: 'Hair Styling Floor',
@@ -1888,7 +1789,7 @@ function renderBuyButton(offering) {
         {
           name: 'Basic Hairstyling',
           desc: 'Ponytails, buns, curls, and simple finished styles.',
-          cost: 4.00, price: 15, priceDisplay: '$15',
+          cost: 4.00, price: 150, priceDisplay: '$150',
           categoryGroup: 'Hair Services',
           image: 'https://images.unsplash.com/photo-1519699047748-de8e457a634e?auto=format&fit=crop&w=700&q=70',
           offeringType: 'service', stallId: 'styling', station: 'Hair Styling Floor',
@@ -1901,7 +1802,7 @@ function renderBuyButton(offering) {
         {
           name: 'Wig Care & Styling',
           desc: 'Wig cleaning, conditioning, and basic styling (bring your own wig).',
-          cost: 7.00, price: 25, priceDisplay: '$25',
+          cost: 7.00, price: 250, priceDisplay: '$250',
           categoryGroup: 'Hair Services',
           image: 'https://images.unsplash.com/photo-1599351431202-1e0f0137899a?auto=format&fit=crop&w=700&q=70',
           offeringType: 'service', stallId: 'styling', station: 'Hair Styling Floor',
@@ -1914,7 +1815,7 @@ function renderBuyButton(offering) {
         {
           name: 'Basic Manicure',
           desc: 'Nail shaping, cuticle care, and polish.',
-          cost: 3.00, price: 10, priceDisplay: '$10',
+          cost: 3.00, price: 100, priceDisplay: '$100',
           categoryGroup: 'Nail Services',
           image: 'https://images.unsplash.com/photo-1610992015732-2449b76344bc?auto=format&fit=crop&w=700&q=70',
           offeringType: 'service', stallId: 'nail', station: 'Nail Services Studio',
@@ -1927,7 +1828,7 @@ function renderBuyButton(offering) {
         {
           name: 'Polish Change',
           desc: 'Removal of old polish and application of a new color.',
-          cost: 2.20, price: 8, priceDisplay: '$8',
+          cost: 2.20, price: 80, priceDisplay: '$80',
           categoryGroup: 'Nail Services',
           image: 'https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&fit=crop&w=700&q=70',
           offeringType: 'service', stallId: 'nail', station: 'Nail Services Studio',
@@ -1939,7 +1840,7 @@ function renderBuyButton(offering) {
         {
           name: 'Nail Art',
           desc: 'Simple decorative designs (price varies by design).',
-          cost: 3.60, price: 12, priceDisplay: '$12+',
+          cost: 3.60, price: 120, priceDisplay: '$120',
           categoryGroup: 'Nail Services',
           image: 'https://images.unsplash.com/photo-1632345031435-8727f6897d53?auto=format&fit=crop&w=700&q=70',
           offeringType: 'service', stallId: 'nail', station: 'Nail Services Studio',
@@ -1951,7 +1852,7 @@ function renderBuyButton(offering) {
         {
           name: 'Basic Makeup Application',
           desc: 'Simple, age-appropriate makeup application.',
-          cost: 4.50, price: 15, priceDisplay: '$15',
+          cost: 4.50, price: 150, priceDisplay: '$150',
           categoryGroup: 'Beauty Services',
           image: 'https://images.unsplash.com/photo-1487412912498-0447578fcca8?auto=format&fit=crop&w=700&q=70',
           offeringType: 'service', stallId: 'vanity', station: 'Beauty & Skincare Suite',
@@ -1964,7 +1865,7 @@ function renderBuyButton(offering) {
         {
           name: 'Skin Care Mini Service',
           desc: 'Cleansing, basic exfoliation, and moisturizing.',
-          cost: 4.20, price: 15, priceDisplay: '$15',
+          cost: 4.20, price: 150, priceDisplay: '$150',
           categoryGroup: 'Beauty Services',
           image: 'https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=700&q=70',
           offeringType: 'service', stallId: 'vanity', station: 'Beauty & Skincare Suite',
@@ -1977,7 +1878,7 @@ function renderBuyButton(offering) {
         {
           name: 'Beauty Consultation',
           desc: 'Discuss hair, nail, skin-care, and beauty goals.',
-          cost: 1.80, price: 10, priceDisplay: '$10',
+          cost: 1.80, price: 100, priceDisplay: '$100',
           categoryGroup: 'Beauty Services',
           image: BEAUTY_CONSULTATION_PHOTO_URL,
           offeringType: 'service', stallId: 'vanity', station: 'Reception & Beauty Suite',
@@ -1989,7 +1890,43 @@ function renderBuyButton(offering) {
       ],
       2: [
         {
-          name: 'Mini Indoor Cub Copter', desc: 'Agile gyro-stabilized mini flyer with LED navigation beacons for indoor arenas.', cost: 14.0, price: 29,
+          name: 'School Convocation Package',
+          desc: 'Dedicated school convocation and campus flight showcase package featuring aerial capture and highlight media.',
+          cost: 320, price: 2500,
+          veiBuyUrl: 'https://portal.veinternational.org/buybuttons/us0111244/btn/school-convocation-package-lccconvpkg/',
+          image: 'https://images.unsplash.com/photo-1508614589041-895b88991e3e?auto=format&fit=crop&w=600&q=80',
+          offeringType: 'service', stallId: 'reception', station: 'Flight Desk & POS',
+          bom: [
+            { material: 'Flight Safety Perimeter & Battery Pack Set', qty: 1, unitCost: 180.00 },
+            { material: 'Convocation Aerial Highlight Reel & Delivery', qty: 1, unitCost: 140.00 }
+          ]
+        },
+        {
+          name: 'Drone Flying Course Package',
+          desc: 'Hands-on flight training sessions teaching safe piloting, controls, and practical flight maneuvers for students or groups.',
+          cost: 540, price: 5000,
+          veiBuyUrl: 'https://portal.veinternational.org/buybuttons/us0111244/btn/drone-flying-course-package-lccflytcrs/',
+          image: 'https://images.unsplash.com/photo-1527977966376-1c8408f9f108?auto=format&fit=crop&w=600&q=80',
+          offeringType: 'service', stallId: 'drones', station: 'Indoor Flyers Arena',
+          bom: [
+            { material: 'Trainer Copters, Prop Guards & LiPo Packs', qty: 1, unitCost: 340.00 },
+            { material: 'Student Pilot Checklists & Course Manuals', qty: 1, unitCost: 200.00 }
+          ]
+        },
+        {
+          name: 'Flight Simulator Lab Package',
+          desc: 'Interactive flight simulator training building muscle memory, spatial awareness, and mission skills in a controlled setup.',
+          cost: 520, price: 5000,
+          veiBuyUrl: 'https://portal.veinternational.org/buybuttons/us0111244/btn/flight-simulator-lab-package-lccsimlab/',
+          image: 'https://images.unsplash.com/photo-1473968512647-3e447244af8f?auto=format&fit=crop&w=600&q=80',
+          offeringType: 'service', stallId: 'sim', station: 'Flight Simulator Deck',
+          bom: [
+            { material: 'Simulator Stations, Controllers & Telemetry Setup', qty: 1, unitCost: 360.00 },
+            { material: 'Flight Mission Scenarios & Progress Logs', qty: 1, unitCost: 160.00 }
+          ]
+        },
+        {
+          name: 'Mini Indoor Cub Copter', desc: 'Agile gyro-stabilized mini flyer with LED navigation beacons for indoor arenas.', cost: 140.0, price: 1900,
           image: 'https://images.unsplash.com/photo-1508614589041-895b88991e3e?auto=format&fit=crop&w=600&q=80',
           offeringType: 'product', stallId: 'drones', station: 'Indoor Flyers Arena',
           bom: [
@@ -1999,7 +1936,7 @@ function renderBuyButton(offering) {
           ]
         },
         {
-          name: 'FPV Drone Racing Heat', desc: '15-minute high-speed LED gate racing heat with live telemetry goggles.', cost: 4.5, price: 18,
+          name: 'FPV Drone Racing Heat', desc: '15-minute high-speed LED gate racing heat with live telemetry goggles.', cost: 450, price: 1800,
           image: 'https://images.unsplash.com/photo-1527977966376-1c8408f9f108?auto=format&fit=crop&w=600&q=80',
           offeringType: 'service', stallId: 'drones', station: 'Indoor Flyers Arena',
           bom: [
@@ -2008,7 +1945,7 @@ function renderBuyButton(offering) {
           ]
         },
         {
-          name: 'VR Sunset Skyline Simulation', desc: 'Immersive 4K VR coastal & city skyline flight simulation session.', cost: 3.5, price: 15,
+          name: 'VR Sunset Skyline Simulation', desc: 'Immersive 4K VR coastal & city skyline flight simulation session.', cost: 350, price: 1500,
           image: 'https://images.unsplash.com/photo-1473968512647-3e447244af8f?auto=format&fit=crop&w=600&q=80',
           offeringType: 'service', stallId: 'sim', station: 'Flight Simulator Deck',
           bom: [
@@ -2017,7 +1954,7 @@ function renderBuyButton(offering) {
           ]
         },
         {
-          name: 'Wedding & Engagement Aerial Cinema Package', desc: '4K stabilized drone videography & edited highlight reel for special celebrations.', cost: 28.0, price: 95,
+          name: 'Wedding & Engagement Aerial Cinema Package', desc: '4K stabilized drone videography & edited highlight reel for special celebrations.', cost: 560, price: 5000,
           image: 'https://images.unsplash.com/photo-1508614589041-895b88991e3e?auto=format&fit=crop&w=600&q=80',
           offeringType: 'service', stallId: 'reception', station: 'Flight Desk & POS',
           bom: [
@@ -2026,7 +1963,7 @@ function renderBuyButton(offering) {
           ]
         },
         {
-          name: 'School Graduation & Pep Rally Aerial Coverage', desc: 'Campus courtyard aerial flyover & stadium spirit footage package.', cost: 22.0, price: 75,
+          name: 'School Graduation & Pep Rally Aerial Coverage', desc: 'Campus courtyard aerial flyover & stadium spirit footage package.', cost: 800, price: 5000,
           image: 'https://images.unsplash.com/photo-1473968512647-3e447244af8f?auto=format&fit=crop&w=600&q=80',
           offeringType: 'service', stallId: 'sim', station: 'Flight Simulator Deck',
           bom: [
@@ -2035,7 +1972,7 @@ function renderBuyButton(offering) {
           ]
         },
         {
-          name: 'SkyScout STEM Drone Kit', desc: 'Build-and-fly snap-fit carbon quadcopter kit with spare rotors.', cost: 22.0, price: 45,
+          name: 'SkyScout STEM Drone Kit', desc: 'Build-and-fly snap-fit carbon quadcopter kit with spare rotors.', cost: 800, price: 4500,
           image: 'https://images.unsplash.com/photo-1527977966376-1c8408f9f108?auto=format&fit=crop&w=600&q=80',
           offeringType: 'product', stallId: 'stem', station: 'STEM Drone Kits Lab',
           bom: [
@@ -2045,27 +1982,54 @@ function renderBuyButton(offering) {
           ]
         },
         {
-          name: 'Autonomous Swarm & Python Coding Lab', desc: 'Hands-on workshop coding synchronized 3-drone light choreography in Python.', cost: 8.0, price: 32,
+          name: 'Autonomous Swarm & Python Coding Lab', desc: 'Hands-on workshop coding synchronized 3-drone light choreography in Python.', cost: 500, price: 3200,
           image: 'https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=600&q=80',
           offeringType: 'service', stallId: 'stem', station: 'STEM Drone Kits Lab',
           bom: [
             { material: 'Python Swarm SDK Workstation & Telemetry Dongle', qty: 1, unitCost: 5.00 },
             { material: 'Printed Flight Waypoint Workbook', qty: 1, unitCost: 3.00 }
           ]
-        },
-        {
-          name: 'Spare Propeller & Battery Pack', desc: '4-blade balanced replacement pack + high-discharge USB LiPo battery.', cost: 6.5, price: 18,
-          image: 'https://images.unsplash.com/photo-1508614589041-895b88991e3e?auto=format&fit=crop&w=600&q=80',
-          offeringType: 'product', stallId: 'parts', station: 'Batteries & Propellers',
-          bom: [
-            { material: 'High-Discharge 500mAh Cell', qty: 1, unitCost: 4.20 },
-            { material: 'Balanced Rotor Blades (Set of 4)', qty: 1, unitCost: 2.30 }
-          ]
         }
       ],
       3: [
         {
-          name: 'Custom School Spirit Tee', desc: 'Screen-printed 100% ring-spun cotton tee designed in-house.', cost: 7.5, price: 22,
+          name: 'Branded School Tees Package',
+          desc: 'Custom school apparel design and production for up to 500 students.',
+          cost: 1850, price: 10000,
+          veiBuyUrl: 'https://portal.veinternational.org/buybuttons/us0111244/btn/branded-school-tees-package-lcrtees500/',
+          image: 'https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=600&q=80',
+          offeringType: 'product', stallId: 'apparel', station: 'Custom Spirit Tees',
+          bom: [
+            { material: 'Bulk School Tees (Up to 500 Units)', qty: 1, unitCost: 1450.00 },
+            { material: 'Screens, Plastisol Ink & Packaging', qty: 1, unitCost: 400.00 }
+          ]
+        },
+        {
+          name: 'School Spirit & Custom Apparel Bundle',
+          desc: 'Cohesive spirit wear and custom-printed apparel sets designed to unite clubs, teams, and school events.',
+          cost: 1200, price: 6500,
+          veiBuyUrl: 'https://portal.veinternational.org/buybuttons/us0111244/btn/school-spirit-custom-apparel-bundle-lcrsprtbdl/',
+          image: 'https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=600&q=80',
+          offeringType: 'product', stallId: 'apparel', station: 'Custom Spirit Tees',
+          bom: [
+            { material: 'Assorted Spirit Hoodies, Tees & Merch Pack', qty: 1, unitCost: 920.00 },
+            { material: 'Custom Print Setup & Bundle Packaging', qty: 1, unitCost: 280.00 }
+          ]
+        },
+        {
+          name: 'Brand Identity & Logo Design Package',
+          desc: 'Custom logo concepts, visual styling, and brand graphics giving organizations a sharp, recognizable identity.',
+          cost: 650, price: 4000,
+          veiBuyUrl: 'https://portal.veinternational.org/buybuttons/us0111244/btn/brand-identity-logo-design-package-lcrlogopkg/',
+          image: 'https://images.unsplash.com/photo-1513364776144-60967b0f800f?auto=format&fit=crop&w=600&q=80',
+          offeringType: 'service', stallId: 'design', station: 'Logo Design Studio',
+          bom: [
+            { material: 'Primary/Secondary Logo Vector & Brand Guide', qty: 1, unitCost: 420.00 },
+            { material: 'Merch Mockups, Print Proofs & Asset Kit', qty: 1, unitCost: 230.00 }
+          ]
+        },
+        {
+          name: 'Custom School Spirit Tee', desc: 'Screen-printed 100% ring-spun cotton tee designed in-house.', cost: 7.5, price: 220,
           image: 'https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=600&q=80',
           offeringType: 'product', stallId: 'apparel', station: 'Custom Spirit Tees',
           bom: [
@@ -2074,7 +2038,7 @@ function renderBuyButton(offering) {
           ]
         },
         {
-          name: 'Screen-Printed Varsity Hoodie', desc: 'Heavyweight fleece pullover with custom puff-ink chest emblem.', cost: 14.5, price: 38,
+          name: 'Screen-Printed Varsity Hoodie', desc: 'Heavyweight fleece pullover with custom puff-ink chest emblem.', cost: 14.5, price: 380,
           image: 'https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=600&q=80',
           offeringType: 'product', stallId: 'apparel', station: 'Custom Spirit Tees',
           bom: [
@@ -2083,7 +2047,7 @@ function renderBuyButton(offering) {
           ]
         },
         {
-          name: 'Holographic Sticker Bundle', desc: 'Set of 6 die-cut UV-laminated vinyl stickers by student artists.', cost: 2.4, price: 10,
+          name: 'Holographic Sticker Bundle', desc: 'Set of 6 die-cut UV-laminated vinyl stickers by student artists.', cost: 2.4, price: 100,
           image: 'https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=600&q=80',
           offeringType: 'product', stallId: 'prints', station: 'Sticker & Poster Bar',
           bom: [
@@ -2092,7 +2056,7 @@ function renderBuyButton(offering) {
           ]
         },
         {
-          name: 'Custom Logo Design Service', desc: 'Personalized vector graphic badge & brand kit for your club or business.', cost: 5.0, price: 28,
+          name: 'Custom Logo Design Service', desc: 'Personalized vector graphic badge & brand kit for your club or business.', cost: 5.0, price: 280,
           image: 'https://images.unsplash.com/photo-1513364776144-60967b0f800f?auto=format&fit=crop&w=600&q=80',
           offeringType: 'service', stallId: 'design', station: 'Logo Design Studio',
           bom: [
@@ -2101,7 +2065,7 @@ function renderBuyButton(offering) {
           ]
         },
         {
-          name: 'Hand-Tufted Mini Rug & Crafts Kit', desc: 'Artisan hand-tufted desk coaster rug woven in our SoHo craft atelier.', cost: 6.8, price: 24,
+          name: 'Hand-Tufted Mini Rug & Crafts Kit', desc: 'Artisan hand-tufted desk coaster rug woven in our SoHo craft atelier.', cost: 6.8, price: 240,
           image: 'https://images.unsplash.com/photo-1452860606245-08befc0ff44b?auto=format&fit=crop&w=600&q=80',
           offeringType: 'product', stallId: 'crafts', station: 'Handmade Crafts Stall',
           bom: [
@@ -2112,7 +2076,43 @@ function renderBuyButton(offering) {
       ],
       4: [
         {
-          name: 'Promo Video Spot (30s)', desc: 'Filmed and color-graded 4K promotional commercial clip for your store.', cost: 8.0, price: 35,
+          name: 'Full-Season Media & Content Retainer',
+          desc: 'Ongoing video, audio, and promotional asset production supporting recurring school or brand events across the term.',
+          cost: 1150, price: 7500,
+          veiBuyUrl: 'https://portal.veinternational.org/buybuttons/us0111244/btn/full-season-media-content-retainer-lmmseasret/',
+          image: 'https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=600&q=80',
+          offeringType: 'service', stallId: 'editing', station: 'Photo & Sound Editing',
+          bom: [
+            { material: 'Multi-Session Camera, Audio & Lighting Production', qty: 1, unitCost: 700.00 },
+            { material: 'Seasonal Edit Reels, Captions & Cloud Archive', qty: 1, unitCost: 450.00 }
+          ]
+        },
+        {
+          name: 'School Event Coverage Package',
+          desc: 'Full event media coverage package including capture and polished highlight deliverables for school events and showcases.',
+          cost: 780, price: 5000,
+          veiBuyUrl: 'https://portal.veinternational.org/buybuttons/us0111244/btn/school-event-coverage-package-lmmevntpkg/',
+          image: 'https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=600&q=80',
+          offeringType: 'service', stallId: 'video', station: 'Promo Video Booth',
+          bom: [
+            { material: 'Event Camera Rig, Audio Capture & Media Cards', qty: 1, unitCost: 460.00 },
+            { material: 'Event Highlight Cut, Color Grade & Delivery', qty: 1, unitCost: 320.00 }
+          ]
+        },
+        {
+          name: 'Multi-Camera Event & Highlight Reel Package',
+          desc: 'Complete event filming, audio capture, and edited highlight reels built for school ceremonies, showcases, and milestones.',
+          cost: 820, price: 5000,
+          veiBuyUrl: 'https://portal.veinternational.org/buybuttons/us0111244/btn/multi-camera-event-highlight-reel-package-lmmreelpkg/',
+          image: 'https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?auto=format&fit=crop&w=600&q=80',
+          offeringType: 'service', stallId: 'video', station: 'Promo Video Booth',
+          bom: [
+            { material: 'Multi-Cam Cinema Setup, Mics & Synced Audio', qty: 1, unitCost: 490.00 },
+            { material: 'Highlight Reel Edit, Sound Mix & Export Suite', qty: 1, unitCost: 330.00 }
+          ]
+        },
+        {
+          name: 'Promo Video Spot (30s)', desc: 'Filmed and color-graded 4K promotional commercial clip for your store.', cost: 8.0, price: 350,
           image: 'https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=600&q=80',
           offeringType: 'service', stallId: 'video', station: 'Promo Video Booth',
           bom: [
@@ -2121,7 +2121,7 @@ function renderBuyButton(offering) {
           ]
         },
         {
-          name: '4K Multi-Cam Creator Lighting Kit', desc: 'Bi-color LED key light panel, tabletop tripod & wireless lavalier mic.', cost: 19.0, price: 48,
+          name: '4K Multi-Cam Creator Lighting Kit', desc: 'Bi-color LED key light panel, tabletop tripod & wireless lavalier mic.', cost: 19.0, price: 480,
           image: 'https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=600&q=80',
           offeringType: 'product', stallId: 'video', station: 'Promo Video Booth',
           bom: [
@@ -2130,7 +2130,7 @@ function renderBuyButton(offering) {
           ]
         },
         {
-          name: 'Studio Headphones Pro', desc: 'Closed-back 40mm neodymium monitoring headphones for crisp studio audio.', cost: 18.0, price: 42,
+          name: 'Studio Headphones Pro', desc: 'Closed-back 40mm neodymium monitoring headphones for crisp studio audio.', cost: 18.0, price: 420,
           image: 'https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=600&q=80',
           offeringType: 'product', stallId: 'audio', station: 'Headphones & Audio',
           bom: [
@@ -2139,7 +2139,7 @@ function renderBuyButton(offering) {
           ]
         },
         {
-          name: 'Podcast Mic & Stand Bundle', desc: 'Cardioid USB condenser microphone with desktop boom arm & pop filter.', cost: 16.0, price: 38,
+          name: 'Podcast Mic & Stand Bundle', desc: 'Cardioid USB condenser microphone with desktop boom arm & pop filter.', cost: 16.0, price: 380,
           image: 'https://images.unsplash.com/photo-1590602847861-f357a9332bbc?auto=format&fit=crop&w=600&q=80',
           offeringType: 'product', stallId: 'podcast', station: 'Podcast Recording',
           bom: [
@@ -2148,7 +2148,7 @@ function renderBuyButton(offering) {
           ]
         },
         {
-          name: 'Dolby Atmos Spatial Mix Session', desc: '3D surround mastering & custom podcast intro jingle production.', cost: 7.5, price: 30,
+          name: 'Dolby Atmos Spatial Mix Session', desc: '3D surround mastering & custom podcast intro jingle production.', cost: 7.5, price: 300,
           image: 'https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?auto=format&fit=crop&w=600&q=80',
           offeringType: 'service', stallId: 'editing', station: 'Photo & Sound Editing',
           bom: [
@@ -2159,7 +2159,31 @@ function renderBuyButton(offering) {
       ],
       5: [
         {
-          name: 'Famous Classic Banana Pudding Cup', desc: 'Layers of vanilla wafers, fresh bananas & creamy vanilla bean pudding.', cost: 1.85, price: 6.50,
+          name: 'Cupcake Box Package',
+          desc: 'Bulk assortments of signature cupcakes packaged for meetings, assemblies, and celebration tables.',
+          cost: 950, price: 5000,
+          veiBuyUrl: 'https://portal.veinternational.org/buybuttons/us0111244/btn/cupcake-box-package-lpbcupcro/',
+          image: 'https://images.unsplash.com/photo-1486427944299-d1955d23e34d?auto=format&fit=crop&w=600&q=80',
+          offeringType: 'product', stallId: 'pastry', station: 'Pastel Bakery & Cupcakes',
+          bom: [
+            { material: 'Assorted Cupcake Batches, Frosting & Liners', qty: 1, unitCost: 720.00 },
+            { material: 'Bakery Display Boxes, Ribbons & Labels', qty: 1, unitCost: 230.00 }
+          ]
+        },
+        {
+          name: 'All-Day Hospitality & Sweet Bar Package',
+          desc: 'Full-service pastry, croissant, cupcake, and specialty drink setup delivering seamless refreshments for a 100 people.',
+          cost: 1650, price: 8000,
+          veiBuyUrl: 'https://portal.veinternational.org/buybuttons/us0111244/btn/all-day-hospitality-sweet-bar-package-lpbcate100/',
+          image: 'https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=600&q=80',
+          offeringType: 'service', stallId: 'reception', station: 'Café Register & POS',
+          bom: [
+            { material: 'Pastries, Croissants, Cupcakes & Drinks (100 Guests)', qty: 1, unitCost: 1250.00 },
+            { material: 'Serving Trays, Cups, Napkins & Sweet Bar Setup', qty: 1, unitCost: 400.00 }
+          ]
+        },
+        {
+          name: 'Famous Classic Banana Pudding Cup', desc: 'Layers of vanilla wafers, fresh bananas & creamy vanilla bean pudding.', cost: 1.85, price: 65,
           image: 'https://images.unsplash.com/photo-1551024601-bec78aea704b?auto=format&fit=crop&w=600&q=80',
           offeringType: 'product', stallId: 'pastry', station: 'Pastel Bakery & Cupcakes',
           bom: [
@@ -2168,7 +2192,7 @@ function renderBuyButton(offering) {
           ]
         },
         {
-          name: 'Pastel Vanilla & Rosewater Buttercream Cupcake', desc: 'Fluffy Madagascar vanilla bean cake crowned with pastel swirl buttercream.', cost: 1.30, price: 4.75,
+          name: 'Pastel Vanilla & Rosewater Buttercream Cupcake', desc: 'Fluffy Madagascar vanilla bean cake crowned with pastel swirl buttercream.', cost: 1.30, price: 47.5,
           image: 'https://images.unsplash.com/photo-1486427944299-d1955d23e34d?auto=format&fit=crop&w=600&q=80',
           offeringType: 'product', stallId: 'pastry', station: 'Pastel Bakery & Cupcakes',
           bom: [
@@ -2177,7 +2201,7 @@ function renderBuyButton(offering) {
           ]
         },
         {
-          name: 'Red Velvet Cream Cheese Swirl Cupcake', desc: 'Velvety cocoa sponge topped with whipped vanilla cream cheese frosting.', cost: 1.40, price: 5.00,
+          name: 'Red Velvet Cream Cheese Swirl Cupcake', desc: 'Velvety cocoa sponge topped with whipped vanilla cream cheese frosting.', cost: 1.40, price: 50,
           image: 'https://images.unsplash.com/photo-1614707267537-b85aaf00c4b7?auto=format&fit=crop&w=600&q=80',
           offeringType: 'product', stallId: 'pastry', station: 'Pastel Bakery & Cupcakes',
           bom: [
@@ -2186,7 +2210,7 @@ function renderBuyButton(offering) {
           ]
         },
         {
-          name: 'Warm Laminated Parisian Butter Croissant', desc: 'Flaky 27-layer golden French butter pastry baked fresh each morning.', cost: 1.20, price: 4.25,
+          name: 'Warm Laminated Parisian Butter Croissant', desc: 'Flaky 27-layer golden French butter pastry baked fresh each morning.', cost: 1.20, price: 42.5,
           image: 'https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=600&q=80',
           offeringType: 'product', stallId: 'snacks', station: 'Croissants & Tartines',
           bom: [
@@ -2195,7 +2219,7 @@ function renderBuyButton(offering) {
           ]
         },
         {
-          name: 'Pistachio Raspberry Mille-Feuille Tart', desc: 'Crisp puff pastry layered with roasted Sicilian pistachio cream & berries.', cost: 1.95, price: 6.25,
+          name: 'Pistachio Raspberry Mille-Feuille Tart', desc: 'Crisp puff pastry layered with roasted Sicilian pistachio cream & berries.', cost: 1.95, price: 62.5,
           image: 'https://images.unsplash.com/photo-1519915028121-7d3463d20b13?auto=format&fit=crop&w=600&q=80',
           offeringType: 'product', stallId: 'snacks', station: 'Croissants & Tartines',
           bom: [
@@ -2204,7 +2228,7 @@ function renderBuyButton(offering) {
           ]
         },
         {
-          name: 'Signature Cappuccino', desc: 'Rich double-shot espresso topped with velvety steamed milk microfoam.', cost: 1.35, price: 4.50,
+          name: 'Signature Cappuccino', desc: 'Rich double-shot espresso topped with velvety steamed milk microfoam.', cost: 1.35, price: 45,
           image: 'https://images.unsplash.com/photo-1572442388796-11668a67e53d?auto=format&fit=crop&w=600&q=80',
           offeringType: 'product', stallId: 'espresso', station: 'Espresso & Matcha Bar',
           bom: [
@@ -2214,7 +2238,7 @@ function renderBuyButton(offering) {
           ]
         },
         {
-          name: 'Lavender Honey Oat Cappuccino', desc: 'Floral culinary lavender syrup, wildflower honey & creamy oat milk espresso.', cost: 1.55, price: 5.25,
+          name: 'Lavender Honey Oat Cappuccino', desc: 'Floral culinary lavender syrup, wildflower honey & creamy oat milk espresso.', cost: 1.55, price: 52.5,
           image: 'https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=600&q=80',
           offeringType: 'product', stallId: 'espresso', station: 'Espresso & Matcha Bar',
           bom: [
@@ -2223,7 +2247,7 @@ function renderBuyButton(offering) {
           ]
         },
         {
-          name: 'Ceremonial Iced Strawberry Matcha Latte', desc: 'First-harvest Uji matcha whisked over house strawberry purée & cold milk.', cost: 1.75, price: 5.75,
+          name: 'Ceremonial Iced Strawberry Matcha Latte', desc: 'First-harvest Uji matcha whisked over house strawberry purée & cold milk.', cost: 1.75, price: 57.5,
           image: 'https://images.unsplash.com/photo-1536256263959-770b48d82b0a?auto=format&fit=crop&w=600&q=80',
           offeringType: 'product', stallId: 'smoothie', station: 'Smoothies & Boba Stall',
           bom: [
@@ -2232,7 +2256,7 @@ function renderBuyButton(offering) {
           ]
         },
         {
-          name: 'Mango Berry Smoothie', desc: 'Chilled tropical mango & mixed berry fruit smoothie blended fresh to order.', cost: 1.85, price: 5.75,
+          name: 'Mango Berry Smoothie', desc: 'Chilled tropical mango & mixed berry fruit smoothie blended fresh to order.', cost: 1.85, price: 57.5,
           image: 'https://images.unsplash.com/photo-1572442388796-11668a67e53d?auto=format&fit=crop&w=600&q=80',
           offeringType: 'product', stallId: 'smoothie', station: 'Smoothies & Boba Stall',
           bom: [
@@ -2241,7 +2265,7 @@ function renderBuyButton(offering) {
           ]
         },
         {
-          name: 'Warm Brie, Fig & Prosciutto Brioche Tartine', desc: 'Toasted butter brioche layered with melted triple-cream brie & black mission fig.', cost: 2.65, price: 8.50,
+          name: 'Warm Brie, Fig & Prosciutto Brioche Tartine', desc: 'Toasted butter brioche layered with melted triple-cream brie & black mission fig.', cost: 2.65, price: 85,
           image: 'https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=600&q=80',
           offeringType: 'product', stallId: 'snacks', station: 'Croissants & Tartines',
           bom: [
@@ -2250,7 +2274,7 @@ function renderBuyButton(offering) {
           ]
         },
         {
-          name: 'Custom Celebration Cake Design Tasting', desc: 'Private tasting flight of 4 signature sponge & buttercream flavors for events.', cost: 4.50, price: 18.00,
+          name: 'Custom Celebration Cake Design Tasting', desc: 'Private tasting flight of 4 signature sponge & buttercream flavors for events.', cost: 4.50, price: 180,
           image: 'https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=600&q=80',
           offeringType: 'service', stallId: 'reception', station: 'Café Register & POS',
           bom: [
@@ -2261,7 +2285,7 @@ function renderBuyButton(offering) {
       ],
       6: [
         {
-          name: "Turnkey Online Marketplace",
+          name: 'Turnkey Online Marketplace',
           desc: 'Interactive 360° multi-storefront marketplace with live customer service chat, team roles, BOM costing & POS.',
           cost: 45.00,
           price: 8000.00,
@@ -2274,7 +2298,7 @@ function renderBuyButton(offering) {
           bom: [
             { material: '360° Multi-Storefront WebGL Architecture', qty: 1, unitCost: 20.00 },
             { material: 'Two-Way Customer Service Chat & POS Engine', qty: 1, unitCost: 15.00 },
-            { material: 'Leon\'s Bank Clearing & Cloud Hosting Setup', qty: 1, unitCost: 10.00 }
+            { material: "Leon's Bank Clearing & Cloud Hosting Setup", qty: 1, unitCost: 10.00 }
           ]
         },
         {
@@ -2282,6 +2306,7 @@ function renderBuyButton(offering) {
           desc: 'Brand storytelling, promotional showreel video production, digital campaigns & storefront lookbook design.',
           cost: 28.00,
           price: 3000.00,
+          veiBuyUrl: 'https://portal.veinternational.org/buybuttons/us0111244/btn/marketing-services-package-lbmktgpkg/',
           image: 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=700&q=80',
           offeringType: 'service',
           stallId: 'marketing',
@@ -2291,6 +2316,22 @@ function renderBuyButton(offering) {
             { material: 'Animated Showreel & Promo Reel Production', qty: 1, unitCost: 12.00 },
             { material: '3D Wall Lookbook Gallery Artwork Suite', qty: 1, unitCost: 10.00 },
             { material: 'Campaign Copywriting & Storefront Launch Kit', qty: 1, unitCost: 6.00 }
+          ]
+        },
+        {
+          name: 'Educational Games Package',
+          desc: 'Engaging, curriculum-friendly educational games designed to make complex concepts hands-on and memorable.',
+          cost: 35.00,
+          price: 4000.00,
+          veiBuyUrl: 'https://portal.veinternational.org/buybuttons/us0111244/btn/educational-games-package-lbedupkg/',
+          image: 'https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=700&q=80',
+          offeringType: 'product',
+          stallId: 'games',
+          station: 'Games & Simulations',
+          portfolioId: 'games',
+          bom: [
+            { material: 'Interactive Game Modules & Scoreboard Engine', qty: 1, unitCost: 20.00 },
+            { material: 'Curriculum Lesson Prompts & Educator Guide', qty: 1, unitCost: 15.00 }
           ]
         },
         {
@@ -3080,47 +3121,91 @@ const DEFAULT_STORE_SHOWCASE_VIDEOS = {
     /* =========================================================================
        LANDING PAGE — LEON'S BITS & BYTES PORTFOLIO & ONLINE MARKETPLACE DEMO
        ========================================================================= */
-    function renderLanding() {
+function renderLanding() {
+      const lionsManeHighlights = [
+        {
+          icon: '🦁',
+          badge: 'MISSION · L.E.A.D.',
+          active: true,
+          title: 'Who We Are & L.E.A.D.',
+          desc: 'Student-operated salon at The Bronx School for Continuous Learners (District 75)—built on Leadership, Everyone is welcome, Authentic work & Determination.',
+          action: () => window.__app.visitSalonDirect()
+        },
+        {
+          icon: '✂️',
+          badge: 'STORE #1 · 360° SALON',
+          active: false,
+          title: 'The Mane Attraction',
+          desc: 'Hairstyling, cuts, coloring, nails, skincare & event packages delivered by student stylists with real-world hospitality.',
+          action: () => window.__app.visitSalonDirect()
+        },
+        {
+          icon: '🧼',
+          badge: 'NYS & OSHA',
+          active: false,
+          title: 'Safety, Sanitation & DEI',
+          desc: 'Strict NYS cosmetology sanitation & OSHA standards, 4-step draping & station setup, accessible checklists, and a welcoming Pride culture.',
+          action: () => window.__app.visitSalonDirect()
+        },
+        {
+          icon: '📈',
+          badge: 'PRIDE SCALE · BENEFITS',
+          active: false,
+          title: 'Growth, Pay & Future Fund',
+          desc: 'Scored across 5 categories (up to 25 pts) from Cub in Training to Pride Star, with VE paychecks, paid clinics, Pride Days & Future Fund savings.',
+          action: () => window.__app.visitSalonDirect()
+        },
+        {
+          icon: '🏆',
+          badge: 'RECOGNITION · 469X',
+          active: false,
+          title: 'Awards & Pride Gives Back',
+          desc: 'Celebrating teammates with Mane Attraction Star, Pride Points, The Golden Comb Award & Shout-Out Board alongside Pride of 469X community care.',
+          action: () => window.__app.visitSalonDirect()
+        }
+      ];
+      window.__lionsManeHighlights = lionsManeHighlights;
+
       return `
         <div class="hero-bg">
           <div class="container" style="text-align:center;">
             <div class="flex-wrap" style="justify-content:center;margin-bottom:14px;">
-              <span class="badge badge-amber" style="font-size:0.78rem;padding:6px 14px;">LEON'S BITS & BYTES · PORTFOLIO SHOWCASE</span>
+              <span class="badge badge-amber" style="font-size:0.78rem;padding:6px 14px;">THE LION'S MANE · BSCL DISTRICT 75 · SY 2026–2027</span>
               <button class="btn btn-bank" style="padding:6px 14px;font-size:0.78rem;" onclick="window.__app.openLeonsBankModal()">
                 🏦 Leon's Bank Central Ledger (${bankTransactions.length} Tx)
               </button>
             </div>
 
             <div class="brand-lockup">
-              <img class="brand-avatar" src="${BRAND_MASCOT_URL}" alt="Leon's Mascot">
+              <img class="brand-avatar" src="${BRAND_MASCOT_URL}" alt="The Lion's Mane">
               <div style="text-align:left;">
-                <h1 class="brand-title">Leon's Bits & Bytes</h1>
-                <p class="brand-sub">business of businesses · products & services portfolio</p>
+                <h1 class="brand-title">The Lion's Mane — "The Mane Attraction"</h1>
+                <p class="brand-sub">A Cut Above the Competition! · The Bronx School for Continuous Learners · Pride of 469X</p>
               </div>
             </div>
 
-            <p style="font-size:1.05rem;max-width:860px;margin:0 auto 22px;opacity:0.95;">
-              Explore <strong>Leon's Online Marketplace</strong>—now upgraded so all 6 storefronts feature bespoke <strong>360° Photographic Store Interiors</strong>, interactive A/B/C room consoles, live 3D animations (orbiting quadcopters & pastel bakery displays), and Leon's Bank POS!
+            <p style="font-size:1.05rem;max-width:880px;margin:0 auto 22px;opacity:0.95;">
+              Welcome to the Pride! Operated by students at <strong>The Bronx School for Continuous Learners</strong> (Facilitators: Ms. Onwualu, Ms. Davis &amp; Ms. Cooper) inside <strong>Leon's Bits &amp; Bytes Virtual Mall</strong>—featuring 360° storefronts, live rep chat, and Leon's Bank POS.
             </p>
 
             <div style="background:rgba(255,255,255,0.12);border-radius:20px;padding:18px;margin-bottom:24px;border:1px solid rgba(255,255,255,0.24);">
               <div class="flex-between" style="margin-bottom:12px;">
                 <span style="font-size:0.78rem;font-weight:800;letter-spacing:0.12em;color:#fde68a;">
-                  LEON'S BITS & BYTES — PORTFOLIO OF PRODUCTS & SERVICES (FEATURED INSIDE STORE #6)
+                  THE LION'S MANE — FEATURED PRIDE SHOWCASE (HANDBOOK HIGHLIGHTS)
                 </span>
                 <div class="flex-wrap">
-                  <button class="btn btn-light" style="padding:5px 12px;font-size:0.75rem;" onclick="window.__app.visitSalonDirect()">
-                    💇‍♀️ Preview The Lion's Mane 360° Salon (Store #1)
+                  <button class="btn btn-amber" style="padding:6px 14px;font-size:0.78rem;" onclick="window.__app.visitSalonDirect()">
+                    💇‍♀️ Enter The Lion's Mane 360° Salon (Store #1) →
                   </button>
-                  <button class="btn btn-amber" style="padding:5px 12px;font-size:0.75rem;" onclick="window.__app.visitPortfolioStore()">
-                    🏬 Step Inside Store #6 →
+                  <button class="btn btn-light" style="padding:6px 12px;font-size:0.75rem;" onclick="window.__app.go('customer-name')">
+                    🏬 All 6 Marketplace Stores →
                   </button>
                 </div>
               </div>
               <div class="grid-5">
-                ${PORTFOLIO_OFFERINGS.map(item => `
+                ${lionsManeHighlights.map((item, idx) => `
                   <div class="portfolio-card ${item.active ? 'active-demo' : ''}" style="cursor:pointer;"
-                    onclick="window.__app.openPortfolioDemoModal('${item.id}')">
+                    onclick="window.__lionsManeHighlights[${idx}].action()">
                     <div class="flex-between" style="margin-bottom:6px;">
                       <span style="font-size:1.55rem;">${item.icon}</span>
                       <span class="badge ${item.active ? 'badge-indigo' : 'badge-amber'}">${item.badge}</span>
@@ -3134,13 +3219,13 @@ const DEFAULT_STORE_SHOWCASE_VIDEOS = {
 
             <div style="background:rgba(255,255,255,0.12);border-radius:20px;padding:18px;margin-bottom:28px;border:1px solid rgba(255,255,255,0.22);">
               <div style="font-size:0.76rem;font-weight:800;letter-spacing:0.12em;color:#fde68a;margin-bottom:12px;">
-                INSIDE LEON'S ONLINE MARKETPLACE · 6 BESPOKE 360° STORES, LIVE REP CHAT & DIVERSE TEAM ROSTERS
+                INSIDE LEON'S ONLINE MARKETPLACE · 6 BESPOKE 360° STORES, LIVE REP CHAT &amp; DIVERSE TEAM ROSTERS
               </div>
               <div class="grid-6">
                 ${STORE_CATEGORIES.map(s => {
                   const roster = getStoreStaff(s.id);
                   return `
-                    <div style="background:#fff;color:#0f172a;border-radius:14px;padding:10px;text-align:center;${s.isPortfolioFlagship || s.isSalon ? 'outline:2px solid #facc15;' : ''}">
+                    <div style="background:#fff;color:#0f172a;border-radius:14px;padding:10px;text-align:center;${s.isSalon ? 'outline:2px solid #facc15;' : ''}">
                       <div style="height:58px;display:flex;align-items:center;justify-content:center;margin-bottom:6px;">
                         <img src="${s.storeImage}" alt="${s.name}" style="max-height:100%;max-width:100%;object-fit:contain;">
                       </div>
@@ -3160,11 +3245,11 @@ const DEFAULT_STORE_SHOWCASE_VIDEOS = {
                   <span class="badge badge-indigo">FRONT-END MARKETPLACE</span>
                 </div>
                 <h2 style="margin:0 0 6px;font-size:1.5rem;">Customer Experience</h2>
-                <p style="color:#475569;margin:0 0 14px;font-size:0.9rem;">Explore all 6 bespoke 360° photographic stores, fly quadcopters, visit the patisserie & chat with reps</p>
+                <p style="color:#475569;margin:0 0 14px;font-size:0.9rem;">Explore all 6 bespoke 360° photographic stores, fly quadcopters, visit the patisserie &amp; chat with reps</p>
                 <div style="background:#f8fafc;padding:12px 14px;border-radius:12px;font-size:0.83rem;color:#334155;">
-                  <div>✓ $1,000.00 Leon's Bank Card & POS Register Checkout</div>
+                  <div>✓ $1,000.00 Leon's Bank Card &amp; POS Register Checkout</div>
                   <div>✓ 30 Bespoke 360° Photographic Rooms Across All 6 Stores</div>
-                  <div>✓ Live 3D Quadcopters, Pastel Bakery Cases & Rep Chat</div>
+                  <div>✓ Live 3D Quadcopters, Pastel Bakery Cases &amp; Rep Chat</div>
                 </div>
                 <button class="btn btn-primary btn-full" style="margin-top:16px;padding:12px;">Enter Leon's Online Marketplace →</button>
               </div>
@@ -3174,14 +3259,14 @@ const DEFAULT_STORE_SHOWCASE_VIDEOS = {
                   <span style="font-size:2.7rem;">🏪</span>
                   <span class="badge badge-pink">BACKEND ROLE-SPECIFIC PORTAL</span>
                 </div>
-                <h2 style="margin:0 0 6px;font-size:1.5rem;">Team & Customer Service Portal</h2>
-                <p style="color:#475569;margin:0 0 14px;font-size:0.9rem;">Sign in as Receptionist/POS Rep, Manager, or Specialist to answer chats & run P&L</p>
+                <h2 style="margin:0 0 6px;font-size:1.5rem;">Team &amp; Customer Service Portal</h2>
+                <p style="color:#475569;margin:0 0 14px;font-size:0.9rem;">Sign in as Receptionist/POS Rep, Manager, or Specialist to answer chats &amp; run P&amp;L</p>
                 <div style="background:#f8fafc;padding:12px 14px;border-radius:12px;font-size:0.83rem;color:#334155;">
                   <div>✓ <strong>Customer Service Rep Console:</strong> Answer front-end chat questions live</div>
-                  <div>✓ <strong>Custom Staff & Avatars:</strong> Assign names, 64 diverse emojis & wages</div>
-                  <div>✓ <strong>Full P&L & BOM:</strong> Itemized salaries & raw material costs</div>
+                  <div>✓ <strong>Custom Staff &amp; Avatars:</strong> Assign names, 64 diverse emojis &amp; wages</div>
+                  <div>✓ <strong>Full P&amp;L &amp; BOM:</strong> Itemized salaries &amp; raw material costs</div>
                 </div>
-                <button class="btn btn-primary btn-full" style="margin-top:16px;padding:12px;">Select Business & Team Role →</button>
+                <button class="btn btn-primary btn-full" style="margin-top:16px;padding:12px;">Select Business &amp; Team Role →</button>
               </div>
             </div>
           </div>
@@ -3341,46 +3426,94 @@ const DEFAULT_STORE_SHOWCASE_VIDEOS = {
     }
 
     function ensureStoreInventory(storeId) {
-      let existing = allData.filter(d => d.type === 'inventory' && d.category === String(storeId));
-      if (storeId === 6 && existing.some(i => i.name === 'Phone Case Premium')) {
+      const sid = Number(storeId);
+      const starters = STARTER_PRODUCTS[sid] || [];
+      let existing = allData.filter(d => d.type === 'inventory' && String(d.category) === String(sid));
+
+      if (sid === 6 && existing.some(i => i.name === 'Phone Case Premium')) {
         existing.forEach(oldItem => dbDelete(oldItem));
-        existing = [];
+        existing = allData.filter(d => d.type === 'inventory' && String(d.category) === String(sid));
       }
+
       if (existing.length > 0) {
-        if (storeId === 1) {
-          existing.forEach(it => {
-            if (it.name === 'Beauty Consultation' && it.imageUrl !== BEAUTY_CONSULTATION_PHOTO_URL) {
-              dbUpdate({ ...it, imageUrl: BEAUTY_CONSULTATION_PHOTO_URL });
-            }
-          });
-        }
-        if (storeId === 6) {
-          const starters6 = STARTER_PRODUCTS[6] || [];
-          existing.forEach(it => {
-            const match = starters6.find(s => s.name === it.name);
-            if (match && (
-              Number(it.retailPrice) !== Number(match.price) ||
-              (it.veiBuyUrl || '') !== (match.veiBuyUrl || '') ||
-              it.stallId !== (match.stallId || 'reception')
-            )) {
+        existing.forEach(it => {
+          const match = starters.find(s => s.name === it.name);
+          const nextImageUrl =
+            sid === 1 && it.name === 'Beauty Consultation'
+              ? BEAUTY_CONSULTATION_PHOTO_URL
+              : (match && match.image ? match.image : it.imageUrl);
+
+          if (match) {
+            const nextRetail = Number(match.price);
+            const nextCost = Number(match.cost);
+            const nextBuyUrl = match.veiBuyUrl || '';
+            const nextStallId = match.stallId || it.stallId || 'reception';
+            const nextStation = match.station || it.station || '';
+            const nextCategoryGroup = match.categoryGroup || it.categoryGroup || '';
+            const nextPriceDisplay = match.priceDisplay || it.priceDisplay || '';
+            const nextPortfolioId = match.portfolioId || it.portfolioId || '';
+
+            if (
+              Number(it.retailPrice) !== nextRetail ||
+              Number(it.costPrice) !== nextCost ||
+              (it.veiBuyUrl || '') !== nextBuyUrl ||
+              (it.stallId || 'reception') !== nextStallId ||
+              (it.station || '') !== nextStation ||
+              (it.categoryGroup || '') !== nextCategoryGroup ||
+              (it.priceDisplay || '') !== nextPriceDisplay ||
+              (it.portfolioId || '') !== nextPortfolioId ||
+              (it.imageUrl || '') !== (nextImageUrl || '')
+            ) {
               dbUpdate({
                 ...it,
-                retailPrice: Number(match.price),
-                costPrice: Number(match.cost),
-                stallId: match.stallId || 'reception',
-                station: match.station || '',
-                veiBuyUrl: match.veiBuyUrl || ''
+                imageUrl: nextImageUrl,
+                retailPrice: nextRetail,
+                costPrice: nextCost,
+                priceDisplay: nextPriceDisplay,
+                categoryGroup: nextCategoryGroup,
+                stallId: nextStallId,
+                station: nextStation,
+                portfolioId: nextPortfolioId,
+                veiBuyUrl: nextBuyUrl
               });
             }
-          });
-        }
+          } else if (sid === 1 && it.name === 'Beauty Consultation' && it.imageUrl !== BEAUTY_CONSULTATION_PHOTO_URL) {
+            dbUpdate({ ...it, imageUrl: BEAUTY_CONSULTATION_PHOTO_URL });
+          }
+        });
+
+        // Ensure any starter items (e.g., newly added trade-show packages) are present
+        starters.forEach(p => {
+          const alreadyExists = existing.some(it => it.name === p.name);
+          if (!alreadyExists) {
+            dbCreate({
+              type: 'inventory',
+              category: String(sid),
+              name: p.name,
+              description: p.desc,
+              imageUrl: p.image,
+              offeringType: p.offeringType || 'product',
+              categoryGroup: p.categoryGroup || '',
+              priceDisplay: p.priceDisplay || '',
+              stallId: p.stallId || 'reception',
+              station: p.station || '',
+              portfolioId: p.portfolioId || '',
+              veiBuyUrl: p.veiBuyUrl || '',
+              costPrice: p.cost,
+              retailPrice: p.price,
+              bom: p.bom ? JSON.parse(JSON.stringify(p.bom)) : [{ material: 'Standard Supply Kit', qty: 1, unitCost: p.cost }],
+              unitsSold: 0
+            });
+          }
+        });
+
         return;
       }
-      const starters = STARTER_PRODUCTS[storeId] || [];
+
       starters.forEach(p => {
         dbCreate({
           type: 'inventory',
-          category: String(storeId),
+          category: String(sid),
           name: p.name,
           description: p.desc,
           imageUrl: p.image,
@@ -3683,10 +3816,11 @@ const DEFAULT_STORE_SHOWCASE_VIDEOS = {
       `;
     }
 
-    function renderStoreMenuSection() {
+   function renderStoreMenuSection() {
       const store = STORE_CATEGORIES.find(s => s.id === currentStoreId);
       const roster = getStoreStaff(currentStoreId);
-      let items = allData.filter(d => d.type === 'inventory' && d.category === String(currentStoreId));
+      const allStoreItems = allData.filter(d => d.type === 'inventory' && String(d.category) === String(currentStoreId));
+      let items = [...allStoreItems];
 
       if (store.isSalon) {
         if (storeMenuFilter === 'Hair Services' || storeMenuFilter === 'Nail Services' || storeMenuFilter === 'Beauty Services') {
@@ -3706,6 +3840,10 @@ const DEFAULT_STORE_SHOWCASE_VIDEOS = {
         );
       }
 
+      const hairCount = allStoreItems.filter(i => i.categoryGroup === 'Hair Services').length;
+      const nailCount = allStoreItems.filter(i => i.categoryGroup === 'Nail Services').length;
+      const beautyCount = allStoreItems.filter(i => i.categoryGroup === 'Beauty Services').length;
+
       return `
         <div style="padding:14px 16px;background:#f8fafc;border-bottom:1px solid #e2e8f0;">
           <div class="flex-between" style="margin-bottom:8px;">
@@ -3717,9 +3855,9 @@ const DEFAULT_STORE_SHOWCASE_VIDEOS = {
                     ? "🌟 Leon's Bits & Bytes Portfolio Catalog"
                     : `📋 ${store.name} Catalog`)} (${items.length})
               </h3>
-              ${store.isSalon ? `<div style="font-size:0.71rem;color:#64748b;">Student Salon Services Providing Hands-On Experience for Future Beauty Professionals</div>` : ''}
+              ${store.isSalon ? `<div style="font-size:0.71rem;color:#64748b;">Student Salon Services & Trade-Show Packages Providing Hands-On Experience</div>` : ''}
             </div>
-${isStaffAuthenticated ? `
+            ${isStaffAuthenticated ? `
               <button class="btn btn-light" style="padding:5px 10px;font-size:0.74rem;" onclick="window.__app.openStudio('menu')">
                 ✏️ Edit Menu
               </button>
@@ -3730,12 +3868,12 @@ ${isStaffAuthenticated ? `
             <input class="input" style="flex:1;min-width:120px;padding:6px 10px;font-size:0.8rem;" type="text" value="${escapeHtml(storeMenuSearch)}" placeholder="Search offerings or rooms..."
               oninput="window.__app.setMenuSearch(this.value)">
             ${store.isSalon ? `
-              <button class="btn ${storeMenuFilter==='all'?'btn-primary':'btn-light'}" style="padding:5px 9px;font-size:0.72rem;" onclick="window.__app.setMenuFilter('all')">All (13)</button>
-              <button class="btn ${storeMenuFilter==='Hair Services'?'btn-primary':'btn-light'}" style="padding:5px 9px;font-size:0.72rem;" onclick="window.__app.setMenuFilter('Hair Services')">💇‍♀️ Hair (7)</button>
-              <button class="btn ${storeMenuFilter==='Nail Services'?'btn-primary':'btn-light'}" style="padding:5px 9px;font-size:0.72rem;" onclick="window.__app.setMenuFilter('Nail Services')">💅 Nails (3)</button>
-              <button class="btn ${storeMenuFilter==='Beauty Services'?'btn-primary':'btn-light'}" style="padding:5px 9px;font-size:0.72rem;" onclick="window.__app.setMenuFilter('Beauty Services')">💄 Beauty (3)</button>
+              <button class="btn ${storeMenuFilter==='all'?'btn-primary':'btn-light'}" style="padding:5px 9px;font-size:0.72rem;" onclick="window.__app.setMenuFilter('all')">All (${allStoreItems.length})</button>
+              <button class="btn ${storeMenuFilter==='Hair Services'?'btn-primary':'btn-light'}" style="padding:5px 9px;font-size:0.72rem;" onclick="window.__app.setMenuFilter('Hair Services')">💇‍♀️ Hair (${hairCount})</button>
+              <button class="btn ${storeMenuFilter==='Nail Services'?'btn-primary':'btn-light'}" style="padding:5px 9px;font-size:0.72rem;" onclick="window.__app.setMenuFilter('Nail Services')">💅 Nails (${nailCount})</button>
+              <button class="btn ${storeMenuFilter==='Beauty Services'?'btn-primary':'btn-light'}" style="padding:5px 9px;font-size:0.72rem;" onclick="window.__app.setMenuFilter('Beauty Services')">💄 Beauty (${beautyCount})</button>
             ` : `
-              <button class="btn ${storeMenuFilter==='all'?'btn-primary':'btn-light'}" style="padding:6px 10px;font-size:0.74rem;" onclick="window.__app.setMenuFilter('all')">All</button>
+              <button class="btn ${storeMenuFilter==='all'?'btn-primary':'btn-light'}" style="padding:6px 10px;font-size:0.74rem;" onclick="window.__app.setMenuFilter('all')">All (${allStoreItems.length})</button>
               <button class="btn ${storeMenuFilter==='service'?'btn-primary':'btn-light'}" style="padding:6px 10px;font-size:0.74rem;" onclick="window.__app.setMenuFilter('service')">Services</button>
               <button class="btn ${storeMenuFilter==='product'?'btn-primary':'btn-light'}" style="padding:6px 10px;font-size:0.74rem;" onclick="window.__app.setMenuFilter('product')">Products</button>
             `}
@@ -3752,7 +3890,7 @@ ${isStaffAuthenticated ? `
               : (p.categoryGroup === 'Nail Services'
                 ? 'badge-pink'
                 : (p.categoryGroup === 'Beauty Services' ? 'badge-amber' : (isSvc ? 'badge-pink' : 'badge-indigo')));
-            const starterMatch = (STARTER_PRODUCTS[currentStoreId] || []).find(s => s.name === p.name);
+            const starterMatch = (STARTER_PRODUCTS[Number(currentStoreId)] || []).find(s => s.name === p.name);
             const buyUrl = p.veiBuyUrl || (starterMatch ? starterMatch.veiBuyUrl : '');
             return `
               <div class="card card-hover" style="display:flex;flex-direction:column;justify-content:space-between;">
@@ -3772,7 +3910,7 @@ ${isStaffAuthenticated ? `
                     <div style="font-weight:800;font-size:0.9rem;margin-bottom:3px;">${escapeHtml(p.name)}</div>
                     <p style="margin:0 0 5px;font-size:0.75rem;color:#475569;">${escapeHtml(p.description)}</p>
                     ${p.station ? `<div style="font-size:0.7rem;font-weight:700;color:#b45309;">📍 ${escapeHtml(p.station)}</div>` : ''}
-                    ${specialist ? `<div style="font-size:0.7rem;color:#334155;margin-top:2px;">${specialist.emoji} ${escapeHtml(specialist.employeeName)}</div>` : ''}
+                    ${specialist ? `<div style="font-size:0.7rem;color:#334155;margin-top:2px;">${specialist.emoji} ${escapeHtml(specialist.employeeName || specialist.title)}</div>` : ''}
                   </div>
                 </div>
                 <div style="padding:6px 12px 12px;">
@@ -6347,14 +6485,16 @@ processPosCheckout() {
           }
         }
 
-        const store = STORE_CATEGORIES.find(s => s.id === currentStoreId) || STORE_CATEGORIES[0];
+        const store = STORE_CATEGORIES.find(s => Number(s.id) === Number(currentStoreId)) || STORE_CATEGORIES[0];
+        const sid = Number(store.id);
         const routing = getStoreRouting(store);
         const summary = basketItems.map(e => `${e.product.name} (×${e.qty})`).join(', ');
 
         // Capture any Official VE Store Buy Button URLs before clearing basketItems
+        const storeStarters = STARTER_PRODUCTS[sid] || [];
         const veBuyLinks = basketItems
           .map(e => {
-            const starterMatch = (STARTER_PRODUCTS[store.id] || []).find(s => s.name === e.product.name);
+            const starterMatch = storeStarters.find(s => s.name === e.product.name);
             const url = e.product.veiBuyUrl || (starterMatch ? starterMatch.veiBuyUrl : '');
             return url ? { name: e.product.name, qty: e.qty, url } : null;
           })
@@ -6379,7 +6519,7 @@ processPosCheckout() {
         }
 
         const tx = recordBankTransaction({
-          storeId: store.id,
+          storeId: sid,
           storeName: store.name,
           customerName: buyerFirm,
           method: method === 'card' ? `Leon's Debit Card → Acct #${routing.bankAccount}` : 'POS Cash Register',
@@ -6417,7 +6557,7 @@ processPosCheckout() {
                   <a href="${escapeHtml(v.url)}" target="_blank" rel="noopener noreferrer"
                      class="btn btn-full"
                      style="background:#f59e0b;color:#0f172a;font-weight:800;text-align:center;text-decoration:none;display:block;margin-bottom:6px;">
-                    🏦 Pay for ${escapeHtml(v.name)} via Official VE Buy Button →
+                    🏦 Pay for ${escapeHtml(v.name)} (×${v.qty}) via Official VE Buy Button →
                   </a>
                 `).join('')}
               </div>
