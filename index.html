@@ -547,80 +547,96 @@
     /* =========================================================================
        BESPOKE 360° PHOTOGRAPHIC ROOMS FOR ALL 6 STORES (ZERO SHARED SALON SKINS)
        ========================================================================= */
-    const STORE_PHOTO_SKINS = {
-      1: [
-        {
-          stallId: 'reception',
-          roomBadge: 'ROOM 1 · RECEPTION & POS HUB',
-          label: '🛎️ Reception & POS Desk',
-          nextLabel: '➔ ENTER SHAMPOO & WASH BAY',
-          nextIdx: 1,
-          themeStyle: 'salon',
-          prompt: "Front Reception Desk & POS Checkout Hub: Start with a Beauty Consultation ($10), pick a salon room below, or check out at POS!",
-          photoUrl: RECEPTION_POS_PHOTO_URL,
-          fallbackUrl: BEAUTY_CONSULTATION_PHOTO_URL,
-          serviceNames: ['Beauty Consultation'],
-          roomJumpOptions: [
-            { title: 'Go to Shampoo & Wash Bay (Hair Wash)', desc: 'Shampoo & Condition ($10) — Cleanse & scalp care', targetIdx: 1, icon: '🚿' },
-            { title: 'Go to Hair Styling Floor (All 6 Hair Styles)', desc: 'Blow-Dry, Braiding, Twists, Roller Set, Hairstyling & Wig Care', targetIdx: 2, icon: '💇‍♀️' }
-          ]
-        },
-        {
-          stallId: 'shampoo',
-          roomBadge: 'ROOM 2 · SHAMPOO & WASH BAY',
-          label: '🚿 Shampoo & Wash Bay',
-          nextLabel: '➔ PROCEED TO HAIR STYLING FLOOR',
-          nextIdx: 2,
-          themeStyle: 'salon',
-          prompt: "Shampoo & Wash Bay: Dedicated hair cleansing, conditioning, and basic scalp care before moving to the styling floor.",
-          photoUrl: 'https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=1600&q=85',
-          fallbackUrl: 'https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=1600&q=85',
-          serviceNames: ['Shampoo & Condition'],
-          roomJumpOptions: [
-            { title: 'Continue to Hair Styling Floor', desc: 'Blow-Dry, Braiding, Twists, Roller Set & Wig Care', targetIdx: 2, icon: '💇‍♀️' },
-            { title: 'Return to Reception & POS Checkout', desc: 'Complete your order at the front desk POS register', targetIdx: 0, icon: '🖥️' }
-          ]
-        },
-        {
-          stallId: 'styling',
-          roomBadge: 'ROOM 3 · HAIR STYLING FLOOR',
-          label: '💇‍♀️ Hair Styling Floor',
-          nextLabel: '➔ PROCEED TO NAIL SERVICES STUDIO',
-          nextIdx: 3,
-          themeStyle: 'salon',
-          prompt: "Hair Styling Floor (All 6 Menu Card Styling Services): Select any hair service below or switch pages to view all 6!",
-          photoUrl: 'https://images.unsplash.com/photo-1562322140-8baeececf3df?auto=format&fit=crop&w=1600&q=85',
-          fallbackUrl: 'https://images.unsplash.com/photo-1605497788044-5a32c7078486?auto=format&fit=crop&w=1600&q=85',
-          serviceNames: ['Blow-Dry Service', 'Braiding', 'Twists', 'Roller Set', 'Basic Hairstyling', 'Wig Care & Styling'],
-          roomJumpOptions: []
-        },
-        {
-          stallId: 'nail',
-          roomBadge: 'ROOM 4 · NAIL SERVICES STUDIO',
-          label: '💅 Nail Services Studio',
-          nextLabel: '➔ PROCEED TO BEAUTY & SKINCARE SUITE',
-          nextIdx: 4,
-          themeStyle: 'salon',
-          prompt: "Nail Services Studio: Select Basic Manicure ($10), Polish Change ($8), or custom Nail Art ($12+) from our menu card.",
-          photoUrl: 'https://images.unsplash.com/photo-1610992015732-2449b76344bc?auto=format&fit=crop&w=1600&q=85',
-          fallbackUrl: 'https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&fit=crop&w=1600&q=85',
-          serviceNames: ['Basic Manicure', 'Polish Change', 'Nail Art'],
-          roomJumpOptions: []
-        },
-        {
-          stallId: 'vanity',
-          roomBadge: 'ROOM 5 · BEAUTY & SKINCARE SUITE',
-          label: '💄 Beauty & Skincare Suite',
-          nextLabel: '➔ RETURN TO RECEPTION & POS CHECKOUT',
-          nextIdx: 0,
-          themeStyle: 'salon',
-          prompt: "Beauty & Skincare Suite: Book a Beauty Consultation ($10), Basic Makeup Application ($15), or Skin Care Mini Service ($15)!",
-          photoUrl: 'https://images.unsplash.com/photo-1487412912498-0447578fcca8?auto=format&fit=crop&w=1600&q=85',
-          fallbackUrl: 'https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=1600&q=85',
-          serviceNames: ['Basic Makeup Application', 'Skin Care Mini Service', 'Beauty Consultation'],
-          roomJumpOptions: []
-        }
+const STORE_PHOTO_SKINS = {
+  1: [
+    {
+      stallId: 'reception',
+      roomBadge: 'ROOM 1 · RECEPTION & POS HUB',
+      label: '🛎️ Reception & POS Desk',
+      nextLabel: '➔ ENTER SHAMPOO & WASH BAY',
+      nextIdx: 1,
+      themeStyle: 'salon',
+      prompt: "Welcome to The Lion's Mane Salon Reception & POS Hub: Explore our 5 VE Trade Show Brochure Packages ($1,000–$5,000), add directly to your order, or tour the Shampoo, Hair, Nail & Beauty bays.",
+      photoUrl: RECEPTION_POS_PHOTO_URL,
+      fallbackUrl: BEAUTY_CONSULTATION_PHOTO_URL,
+      serviceNames: [
+        'Mane Essentials Package',
+        'Signature Mane Package',
+        'Royal Mane Package',
+        'Elite Mane Package',
+        "Lion's Mane VIP Experience",
+        'Beauty Consultation'
       ],
+      roomJumpOptions: [
+        { title: '1. Go to Shampoo & Wash Bay (Hair Wash)', desc: 'Shampoo & Condition ($10) — Cleanse & scalp prep before styling', targetIdx: 1, icon: '🚿' },
+        { title: '2. Go to Hair Styling Floor (6 Hair Styles)', desc: 'Blow-Dry, Braiding, Twists, Roller Set, Hairstyling & Wig Care', targetIdx: 2, icon: '💇‍♀️' },
+        { title: '3. Go to Nail Services Studio', desc: 'Manicure, Polish Change & Custom Nail Art', targetIdx: 3, icon: '💅' },
+        { title: '4. Go to Beauty & Skincare Suite', desc: 'Makeup Application, Skin Care Mini & Consultation', targetIdx: 4, icon: '💄' }
+      ]
+    },
+    {
+      stallId: 'shampoo',
+      roomBadge: 'ROOM 2 · SHAMPOO & WASH BAY',
+      label: '🚿 Shampoo & Wash Bay',
+      nextLabel: '➔ PROCEED TO HAIR STYLING FLOOR',
+      nextIdx: 2,
+      themeStyle: 'salon',
+      prompt: "Shampoo & Wash Bay: Dedicated hair cleansing, conditioning, and basic scalp care before moving to the styling floor.",
+      photoUrl: 'https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=1600&q=85',
+      fallbackUrl: 'https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=1600&q=85',
+      serviceNames: ['Shampoo & Condition'],
+      roomJumpOptions: [
+        { title: 'Continue to Hair Styling Floor', desc: 'Blow-Dry, Braiding, Twists, Roller Set & Wig Care', targetIdx: 2, icon: '💇‍♀️' },
+        { title: 'Return to Reception & POS Checkout', desc: 'Review VE packages & complete checkout at POS', targetIdx: 0, icon: '🖥️' }
+      ]
+    },
+    {
+      stallId: 'styling',
+      roomBadge: 'ROOM 3 · HAIR STYLING FLOOR',
+      label: '💇‍♀️ Hair Styling Floor',
+      nextLabel: '➔ PROCEED TO NAIL SERVICES STUDIO',
+      nextIdx: 3,
+      themeStyle: 'salon',
+      prompt: "Hair Styling Floor (All 6 Menu Card Styling Services): Select any hair service below or switch pages to view all 6!",
+      photoUrl: 'https://images.unsplash.com/photo-1562322140-8baeececf3df?auto=format&fit=crop&w=1600&q=85',
+      fallbackUrl: 'https://images.unsplash.com/photo-1605497788044-5a32c7078486?auto=format&fit=crop&w=1600&q=85',
+      serviceNames: ['Blow-Dry Service', 'Braiding', 'Twists', 'Roller Set', 'Basic Hairstyling', 'Wig Care & Styling'],
+      roomJumpOptions: [
+        { title: 'Return to Reception & VE Packages', desc: 'Back to Room 1 Reception & POS Desk', targetIdx: 0, icon: '🛎️' }
+      ]
+    },
+    {
+      stallId: 'nail',
+      roomBadge: 'ROOM 4 · NAIL SERVICES STUDIO',
+      label: '💅 Nail Services Studio',
+      nextLabel: '➔ PROCEED TO BEAUTY & SKINCARE SUITE',
+      nextIdx: 4,
+      themeStyle: 'salon',
+      prompt: "Nail Services Studio: Select Basic Manicure ($10), Polish Change ($8), or custom Nail Art ($12+) from our menu card.",
+      photoUrl: 'https://images.unsplash.com/photo-1610992015732-2449b76344bc?auto=format&fit=crop&w=1600&q=85',
+      fallbackUrl: 'https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&fit=crop&w=1600&q=85',
+      serviceNames: ['Basic Manicure', 'Polish Change', 'Nail Art'],
+      roomJumpOptions: [
+        { title: 'Return to Reception & VE Packages', desc: 'Back to Room 1 Reception & POS Desk', targetIdx: 0, icon: '🛎️' }
+      ]
+    },
+    {
+      stallId: 'vanity',
+      roomBadge: 'ROOM 5 · BEAUTY & SKINCARE SUITE',
+      label: '💄 Beauty & Skincare Suite',
+      nextLabel: '➔ RETURN TO RECEPTION & POS CHECKOUT',
+      nextIdx: 0,
+      themeStyle: 'salon',
+      prompt: "Beauty & Skincare Suite: Book a Beauty Consultation ($10), Basic Makeup Application ($15), or Skin Care Mini Service ($15)!",
+      photoUrl: 'https://images.unsplash.com/photo-1487412912498-0447578fcca8?auto=format&fit=crop&w=1600&q=85',
+      fallbackUrl: 'https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=1600&q=85',
+      serviceNames: ['Basic Makeup Application', 'Skin Care Mini Service', 'Beauty Consultation'],
+      roomJumpOptions: [
+        { title: 'Return to Reception & VE Packages', desc: 'Back to Room 1 Reception & POS Desk', targetIdx: 0, icon: '🛎️' }
+      ]
+    }
+  ]
+,
       2: [
         {
           stallId: 'drones',
@@ -1652,753 +1668,717 @@
     };
 
 /* =========================================================================
-       COMPLETE CATALOGS FOR ALL 6 STORES
-       ========================================================================= */
-    const STARTER_PRODUCTS = {
-      1: [
-        {
-          name: 'Complete Prom Package',
-          desc: 'Complete prom beauty package.',
-          cost: 45.00, price: 8000, priceDisplay: '$8,000',
-          veiBuyUrl: 'https://portal.veinternational.org/buybuttons/us0111242/btn/complete-prom-package-lmsprom100/',
-          categoryGroup: 'Beauty Services',
-          image: 'https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=700&q=70',
-          offeringType: 'service', stallId: 'vanity', station: 'Beauty & Skincare Suite',
-          bom: [
-            { material: 'Full Hair, Makeup & Prep Supply Kit', qty: 1, unitCost: 25.00 },
-            { material: 'Finishing Serums, Lashes & Touch-Up Kit', qty: 1, unitCost: 20.00 }
-          ]
-        },
-        {
-          name: 'Photoshoot Package',
-          desc: 'Camera-ready hair styling, touch-up support, and finishing details crafted to hold up under studio lights and look sharp in every frame.',
-          cost: 22.00, price: 4000, priceDisplay: '$4,000',
-          veiBuyUrl: 'https://portal.veinternational.org/buybuttons/us0111242/btn/photoshoot-package-lmsphotopkg/',
-          categoryGroup: 'Beauty Services',
-          image: 'https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?auto=format&fit=crop&w=700&q=70',
-          offeringType: 'service', stallId: 'styling', station: 'Hair Styling Floor',
-          bom: [
-            { material: 'High-Hold Shine & Anti-Frizz Styling Kit', qty: 1, unitCost: 12.00 },
-            { material: 'Studio Touch-Up Pins, Mist & Blotting Pack', qty: 1, unitCost: 10.00 }
-          ]
-        },
-        {
-          name: 'Makeup Package',
-          desc: 'Custom-blended complexion prep, sculpted features, and long-wear finishing tailored to your look, lighting, and occasion.',
-          cost: 20.00, price: 4000, priceDisplay: '$4,000',
-          veiBuyUrl: 'https://portal.veinternational.org/buybuttons/us0111242/btn/makeup-package-lmsmkuppkg/',
-          categoryGroup: 'Beauty Services',
-          image: 'https://images.unsplash.com/photo-1487412912498-0447578fcca8?auto=format&fit=crop&w=700&q=70',
-          offeringType: 'service', stallId: 'vanity', station: 'Beauty & Skincare Suite',
-          bom: [
-            { material: 'Complexion Prep, Sculpting & Setting Kit', qty: 1, unitCost: 12.00 },
-            { material: 'Sanitized Applicators & Lip Finishing Kit', qty: 1, unitCost: 8.00 }
-          ]
-        },
-        {
-          name: 'Nail Design Package',
-          desc: 'Precision nail shaping, clean cuticle prep, and custom polish or nail art designs finished for lasting shine and detail.',
-          cost: 18.00, price: 4000, priceDisplay: '$4,000',
-          veiBuyUrl: 'https://portal.veinternational.org/buybuttons/us0111242/btn/nail-design-package-lmsnailpkg/',
-          categoryGroup: 'Nail Services',
-          image: 'https://images.unsplash.com/photo-1632345031435-8727f6897d53?auto=format&fit=crop&w=700&q=70',
-          offeringType: 'service', stallId: 'nail', station: 'Nail Services Studio',
-          bom: [
-            { material: 'Precision Shaping, Cuticle & Base/Top Coat Kit', qty: 1, unitCost: 10.00 },
-            { material: 'Custom Nail Art Gels, Gems & Foil Set', qty: 1, unitCost: 8.00 }
-          ]
-        },
-        {
-          name: 'Skin Care Package',
-          desc: 'Restorative cleansing, hydration, and soothing prep designed to leave skin refreshed, balanced, and glowing.',
-          cost: 19.00, price: 4000, priceDisplay: '$4,000',
-          veiBuyUrl: 'https://portal.veinternational.org/buybuttons/us0111242/btn/skin-care-package-lmsskinpkg/',
-          categoryGroup: 'Beauty Services',
-          image: 'https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=700&q=70',
-          offeringType: 'service', stallId: 'vanity', station: 'Beauty & Skincare Suite',
-          bom: [
-            { material: 'Botanical Cleanser, Exfoliant & Hydration Mask', qty: 1, unitCost: 12.00 },
-            { material: 'Barrier Recovery Serum & Glow Moisturizer', qty: 1, unitCost: 7.00 }
-          ]
-        },
-        {
-          name: 'Shampoo & Condition',
-          desc: 'Hair cleansing, conditioning, and basic scalp care.',
-          cost: 3.50, price: 100, priceDisplay: '$100',
-          categoryGroup: 'Hair Services',
-          image: 'https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=700&q=70',
-          offeringType: 'service', stallId: 'shampoo', station: 'Shampoo & Wash Bay',
-          bom: [
-            { material: 'Sulfate-Free Salon Shampoo (2 oz)', qty: 1, unitCost: 1.40 },
-            { material: 'Deep Moisture Conditioner (2 oz)', qty: 1, unitCost: 1.45 },
-            { material: 'Sanitized Microfiber Towels & Cape', qty: 2, unitCost: 0.65 }
-          ]
-        },
-        {
-          name: 'Blow-Dry Service',
-          desc: 'Professional blow-drying and basic styling.',
-          cost: 4.25, price: 150, priceDisplay: '$150',
-          categoryGroup: 'Hair Services',
-          image: 'https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?auto=format&fit=crop&w=700&q=70',
-          offeringType: 'service', stallId: 'styling', station: 'Hair Styling Floor',
-          bom: [
-            { material: 'Thermal Heat-Protectant Mist', qty: 1, unitCost: 1.85 },
-            { material: 'Argan Shine Serum Drops', qty: 1, unitCost: 1.50 },
-            { material: 'Sanitized Round Brush & Clips', qty: 1, unitCost: 0.90 }
-          ]
-        },
-        {
-          name: 'Braiding',
-          desc: 'Basic braids, cornrows, and protective-style practice (styles vary).',
-          cost: 6.00, price: 200, priceDisplay: '$200',
-          categoryGroup: 'Hair Services',
-          image: 'https://images.unsplash.com/photo-1605497788044-5a32c7078486?auto=format&fit=crop&w=700&q=70',
-          offeringType: 'service', stallId: 'styling', station: 'Hair Styling Floor',
-          bom: [
-            { material: 'Pre-Stretched Braiding Hair Pack', qty: 2, unitCost: 2.00 },
-            { material: 'Edge Control & Braiding Gel', qty: 1, unitCost: 1.25 },
-            { material: 'Rat-Tail Comb & Elastic Bands', qty: 1, unitCost: 0.75 }
-          ]
-        },
-        {
-          name: 'Twists',
-          desc: 'Two-strand twists and basic twist styling (styles vary).',
-          cost: 5.50, price: 200, priceDisplay: '$200',
-          categoryGroup: 'Hair Services',
-          image: 'https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=700&q=70',
-          offeringType: 'service', stallId: 'styling', station: 'Hair Styling Floor',
-          bom: [
-            { material: 'Shea Curl Defining Cream', qty: 1, unitCost: 2.75 },
-            { material: 'Leave-In Hydration Spray', qty: 1, unitCost: 1.95 },
-            { material: 'Sectioning Clips & Satin Bonnet', qty: 1, unitCost: 0.80 }
-          ]
-        },
-        {
-          name: 'Roller Set',
-          desc: 'Roller placement, drying, and finished styling.',
-          cost: 4.75, price: 200, priceDisplay: '$200',
-          categoryGroup: 'Hair Services',
-          image: 'https://images.unsplash.com/photo-1562322140-8baeececf3df?auto=format&fit=crop&w=700&q=70',
-          offeringType: 'service', stallId: 'styling', station: 'Hair Styling Floor',
-          bom: [
-            { material: 'Setting Foam Lotion (3 pumps)', qty: 1, unitCost: 2.00 },
-            { material: 'Sanitized Magnetic Rollers Set', qty: 1, unitCost: 1.90 },
-            { material: 'End Papers & Hair Net', qty: 1, unitCost: 0.85 }
-          ]
-        },
-        {
-          name: 'Basic Hairstyling',
-          desc: 'Ponytails, buns, curls, and simple finished styles.',
-          cost: 4.00, price: 150, priceDisplay: '$150',
-          categoryGroup: 'Hair Services',
-          image: 'https://images.unsplash.com/photo-1519699047748-de8e457a634e?auto=format&fit=crop&w=700&q=70',
-          offeringType: 'service', stallId: 'styling', station: 'Hair Styling Floor',
-          bom: [
-            { material: 'Flexible Hold Styling Spritz', qty: 1, unitCost: 1.75 },
-            { material: 'Bobby Pins & Snag-Free Elastics', qty: 1, unitCost: 1.00 },
-            { material: 'Silk Shine Finishing Mist', qty: 1, unitCost: 1.25 }
-          ]
-        },
-        {
-          name: 'Wig Care & Styling',
-          desc: 'Wig cleaning, conditioning, and basic styling (bring your own wig).',
-          cost: 7.00, price: 250, priceDisplay: '$250',
-          categoryGroup: 'Hair Services',
-          image: 'https://images.unsplash.com/photo-1599351431202-1e0f0137899a?auto=format&fit=crop&w=700&q=70',
-          offeringType: 'service', stallId: 'styling', station: 'Hair Styling Floor',
-          bom: [
-            { material: 'Lace & Wig Gentle Cleanser', qty: 1, unitCost: 2.90 },
-            { material: 'Silicone Detangling Serum', qty: 1, unitCost: 2.60 },
-            { material: 'Canvas Block T-Pins & Wig Cap', qty: 1, unitCost: 1.50 }
-          ]
-        },
-        {
-          name: 'Basic Manicure',
-          desc: 'Nail shaping, cuticle care, and polish.',
-          cost: 3.00, price: 100, priceDisplay: '$100',
-          categoryGroup: 'Nail Services',
-          image: 'https://images.unsplash.com/photo-1610992015732-2449b76344bc?auto=format&fit=crop&w=700&q=70',
-          offeringType: 'service', stallId: 'nail', station: 'Nail Services Studio',
-          bom: [
-            { material: 'Disposable Nail File & Buffer Block', qty: 1, unitCost: 0.90 },
-            { material: 'Cuticle Oil & Hand Lotion', qty: 1, unitCost: 0.95 },
-            { material: 'Base Coat, Color & Top Coat', qty: 1, unitCost: 1.15 }
-          ]
-        },
-        {
-          name: 'Polish Change',
-          desc: 'Removal of old polish and application of a new color.',
-          cost: 2.20, price: 80, priceDisplay: '$80',
-          categoryGroup: 'Nail Services',
-          image: 'https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&fit=crop&w=700&q=70',
-          offeringType: 'service', stallId: 'nail', station: 'Nail Services Studio',
-          bom: [
-            { material: 'Acetone-Free Remover & Lint Pads', qty: 1, unitCost: 0.95 },
-            { material: 'Quick-Dry Lacquer Coat', qty: 1, unitCost: 1.25 }
-          ]
-        },
-        {
-          name: 'Nail Art',
-          desc: 'Simple decorative designs (price varies by design).',
-          cost: 3.60, price: 120, priceDisplay: '$120',
-          categoryGroup: 'Nail Services',
-          image: 'https://images.unsplash.com/photo-1632345031435-8727f6897d53?auto=format&fit=crop&w=700&q=70',
-          offeringType: 'service', stallId: 'nail', station: 'Nail Services Studio',
-          bom: [
-            { material: 'Fine Detail Art Gel & Striping Liner', qty: 1, unitCost: 1.80 },
-            { material: 'Gold Foil Flakes & Nail Gems', qty: 1, unitCost: 1.80 }
-          ]
-        },
-        {
-          name: 'Basic Makeup Application',
-          desc: 'Simple, age-appropriate makeup application.',
-          cost: 4.50, price: 150, priceDisplay: '$150',
-          categoryGroup: 'Beauty Services',
-          image: 'https://images.unsplash.com/photo-1487412912498-0447578fcca8?auto=format&fit=crop&w=700&q=70',
-          offeringType: 'service', stallId: 'vanity', station: 'Beauty & Skincare Suite',
-          bom: [
-            { material: 'Single-Use Mascara Wands & Sponges', qty: 1, unitCost: 1.40 },
-            { material: 'Hydrating Primer & Tinted Moisturizer', qty: 1, unitCost: 1.80 },
-            { material: 'Lip Gloss & Blush Palette Application', qty: 1, unitCost: 1.30 }
-          ]
-        },
-        {
-          name: 'Skin Care Mini Service',
-          desc: 'Cleansing, basic exfoliation, and moisturizing.',
-          cost: 4.20, price: 150, priceDisplay: '$150',
-          categoryGroup: 'Beauty Services',
-          image: 'https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=700&q=70',
-          offeringType: 'service', stallId: 'vanity', station: 'Beauty & Skincare Suite',
-          bom: [
-            { material: 'Botanical Foam Cleanser & Gentle Exfoliant', qty: 1, unitCost: 1.75 },
-            { material: 'Soothing Hydration Mask', qty: 1, unitCost: 1.50 },
-            { material: 'Daily Glow Moisturizer', qty: 1, unitCost: 0.95 }
-          ]
-        },
-        {
-          name: 'Beauty Consultation',
-          desc: 'Discuss hair, nail, skin-care, and beauty goals.',
-          cost: 1.80, price: 100, priceDisplay: '$100',
-          categoryGroup: 'Beauty Services',
-          image: BEAUTY_CONSULTATION_PHOTO_URL,
-          offeringType: 'service', stallId: 'vanity', station: 'Reception & Beauty Suite',
-          bom: [
-            { material: 'Printed Style, Nail & Care Plan Card', qty: 1, unitCost: 0.70 },
-            { material: 'Travel Sample Care Kit', qty: 1, unitCost: 1.10 }
-          ]
-        }
-      ],
-      2: [
-        {
-          name: 'School Convocation Package',
-          desc: 'Dedicated school convocation and campus flight showcase package featuring aerial capture and highlight media.',
-          cost: 320, price: 2500,
-          veiBuyUrl: 'https://portal.veinternational.org/buybuttons/us0111244/btn/school-convocation-package-lccconvpkg/',
-          image: 'https://images.unsplash.com/photo-1508614589041-895b88991e3e?auto=format&fit=crop&w=600&q=80',
-          offeringType: 'service', stallId: 'reception', station: 'Flight Desk & POS',
-          bom: [
-            { material: 'Flight Safety Perimeter & Battery Pack Set', qty: 1, unitCost: 180.00 },
-            { material: 'Convocation Aerial Highlight Reel & Delivery', qty: 1, unitCost: 140.00 }
-          ]
-        },
-        {
-          name: 'Drone Flying Course Package',
-          desc: 'Hands-on flight training sessions teaching safe piloting, controls, and practical flight maneuvers for students or groups.',
-          cost: 540, price: 5000,
-          veiBuyUrl: 'https://portal.veinternational.org/buybuttons/us0111244/btn/drone-flying-course-package-lccflytcrs/',
-          image: 'https://images.unsplash.com/photo-1527977966376-1c8408f9f108?auto=format&fit=crop&w=600&q=80',
-          offeringType: 'service', stallId: 'drones', station: 'Indoor Flyers Arena',
-          bom: [
-            { material: 'Trainer Copters, Prop Guards & LiPo Packs', qty: 1, unitCost: 340.00 },
-            { material: 'Student Pilot Checklists & Course Manuals', qty: 1, unitCost: 200.00 }
-          ]
-        },
-        {
-          name: 'Flight Simulator Lab Package',
-          desc: 'Interactive flight simulator training building muscle memory, spatial awareness, and mission skills in a controlled setup.',
-          cost: 520, price: 5000,
-          veiBuyUrl: 'https://portal.veinternational.org/buybuttons/us0111244/btn/flight-simulator-lab-package-lccsimlab/',
-          image: 'https://images.unsplash.com/photo-1473968512647-3e447244af8f?auto=format&fit=crop&w=600&q=80',
-          offeringType: 'service', stallId: 'sim', station: 'Flight Simulator Deck',
-          bom: [
-            { material: 'Simulator Stations, Controllers & Telemetry Setup', qty: 1, unitCost: 360.00 },
-            { material: 'Flight Mission Scenarios & Progress Logs', qty: 1, unitCost: 160.00 }
-          ]
-        },
-        {
-          name: 'Mini Indoor Cub Copter', desc: 'Agile gyro-stabilized mini flyer with LED navigation beacons for indoor arenas.', cost: 140.0, price: 1900,
-          image: 'https://images.unsplash.com/photo-1508614589041-895b88991e3e?auto=format&fit=crop&w=600&q=80',
-          offeringType: 'product', stallId: 'drones', station: 'Indoor Flyers Arena',
-          bom: [
-            { material: 'ABS Micro Frame & Propeller Guard', qty: 1, unitCost: 4.50 },
-            { material: '4x Coreless Motors + Gyro Board', qty: 1, unitCost: 6.50 },
-            { material: '3.7V LiPo Battery & USB Charger', qty: 1, unitCost: 3.00 }
-          ]
-        },
-        {
-          name: 'FPV Drone Racing Heat', desc: '15-minute high-speed LED gate racing heat with live telemetry goggles.', cost: 450, price: 1800,
-          image: 'https://images.unsplash.com/photo-1527977966376-1c8408f9f108?auto=format&fit=crop&w=600&q=80',
-          offeringType: 'service', stallId: 'drones', station: 'Indoor Flyers Arena',
-          bom: [
-            { material: 'FPV Headset Sanitization & Battery Swap', qty: 1, unitCost: 2.50 },
-            { material: 'Gate Timing Transponder & Lap Telemetry', qty: 1, unitCost: 2.00 }
-          ]
-        },
-        {
-          name: 'VR Sunset Skyline Simulation', desc: 'Immersive 4K VR coastal & city skyline flight simulation session.', cost: 350, price: 1500,
-          image: 'https://images.unsplash.com/photo-1473968512647-3e447244af8f?auto=format&fit=crop&w=600&q=80',
-          offeringType: 'service', stallId: 'sim', station: 'Flight Simulator Deck',
-          bom: [
-            { material: 'Sim Cockpit Telemetry & GPU Render Time', qty: 1, unitCost: 2.00 },
-            { material: 'Sanitized Dual-Stick Radio Controller', qty: 1, unitCost: 1.50 }
-          ]
-        },
-        {
-          name: 'Wedding & Engagement Aerial Cinema Package', desc: '4K stabilized drone videography & edited highlight reel for special celebrations.', cost: 560, price: 5000,
-          image: 'https://images.unsplash.com/photo-1508614589041-895b88991e3e?auto=format&fit=crop&w=600&q=80',
-          offeringType: 'service', stallId: 'reception', station: 'Flight Desk & POS',
-          bom: [
-            { material: '4K Gimbal Cinema Drone Flight Batteries (3x)', qty: 1, unitCost: 14.00 },
-            { material: 'Color-Graded Highlight Reel & Cloud Delivery', qty: 1, unitCost: 14.00 }
-          ]
-        },
-        {
-          name: 'School Graduation & Pep Rally Aerial Coverage', desc: 'Campus courtyard aerial flyover & stadium spirit footage package.', cost: 800, price: 5000,
-          image: 'https://images.unsplash.com/photo-1473968512647-3e447244af8f?auto=format&fit=crop&w=600&q=80',
-          offeringType: 'service', stallId: 'sim', station: 'Flight Simulator Deck',
-          bom: [
-            { material: 'Spotter Safety Kit & High-Visibility Launch Pad', qty: 1, unitCost: 10.00 },
-            { material: 'Multi-Angle 4K Campus Montage Edit', qty: 1, unitCost: 12.00 }
-          ]
-        },
-        {
-          name: 'SkyScout STEM Drone Kit', desc: 'Build-and-fly snap-fit carbon quadcopter kit with spare rotors.', cost: 800, price: 4500,
-          image: 'https://images.unsplash.com/photo-1527977966376-1c8408f9f108?auto=format&fit=crop&w=600&q=80',
-          offeringType: 'product', stallId: 'stem', station: 'STEM Drone Kits Lab',
-          bom: [
-            { material: 'Snap-Fit Carbon Chassis Kit', qty: 1, unitCost: 8.00 },
-            { material: 'Programmable Flight Controller', qty: 1, unitCost: 10.50 },
-            { material: '2.4GHz Dual-Stick Controller', qty: 1, unitCost: 3.50 }
-          ]
-        },
-        {
-          name: 'Autonomous Swarm & Python Coding Lab', desc: 'Hands-on workshop coding synchronized 3-drone light choreography in Python.', cost: 500, price: 3200,
-          image: 'https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=600&q=80',
-          offeringType: 'service', stallId: 'stem', station: 'STEM Drone Kits Lab',
-          bom: [
-            { material: 'Python Swarm SDK Workstation & Telemetry Dongle', qty: 1, unitCost: 5.00 },
-            { material: 'Printed Flight Waypoint Workbook', qty: 1, unitCost: 3.00 }
-          ]
-        }
-      ],
-      3: [
-        {
-          name: 'Branded School Tees Package',
-          desc: 'Custom school apparel design and production for up to 500 students.',
-          cost: 1850, price: 10000,
-          veiBuyUrl: 'https://portal.veinternational.org/buybuttons/us0111244/btn/branded-school-tees-package-lcrtees500/',
-          image: 'https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=600&q=80',
-          offeringType: 'product', stallId: 'apparel', station: 'Custom Spirit Tees',
-          bom: [
-            { material: 'Bulk School Tees (Up to 500 Units)', qty: 1, unitCost: 1450.00 },
-            { material: 'Screens, Plastisol Ink & Packaging', qty: 1, unitCost: 400.00 }
-          ]
-        },
-        {
-          name: 'School Spirit & Custom Apparel Bundle',
-          desc: 'Cohesive spirit wear and custom-printed apparel sets designed to unite clubs, teams, and school events.',
-          cost: 1200, price: 6500,
-          veiBuyUrl: 'https://portal.veinternational.org/buybuttons/us0111244/btn/school-spirit-custom-apparel-bundle-lcrsprtbdl/',
-          image: 'https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=600&q=80',
-          offeringType: 'product', stallId: 'apparel', station: 'Custom Spirit Tees',
-          bom: [
-            { material: 'Assorted Spirit Hoodies, Tees & Merch Pack', qty: 1, unitCost: 920.00 },
-            { material: 'Custom Print Setup & Bundle Packaging', qty: 1, unitCost: 280.00 }
-          ]
-        },
-        {
-          name: 'Brand Identity & Logo Design Package',
-          desc: 'Custom logo concepts, visual styling, and brand graphics giving organizations a sharp, recognizable identity.',
-          cost: 650, price: 4000,
-          veiBuyUrl: 'https://portal.veinternational.org/buybuttons/us0111244/btn/brand-identity-logo-design-package-lcrlogopkg/',
-          image: 'https://images.unsplash.com/photo-1513364776144-60967b0f800f?auto=format&fit=crop&w=600&q=80',
-          offeringType: 'service', stallId: 'design', station: 'Logo Design Studio',
-          bom: [
-            { material: 'Primary/Secondary Logo Vector & Brand Guide', qty: 1, unitCost: 420.00 },
-            { material: 'Merch Mockups, Print Proofs & Asset Kit', qty: 1, unitCost: 230.00 }
-          ]
-        },
-        {
-          name: 'Custom School Spirit Tee', desc: 'Screen-printed 100% ring-spun cotton tee designed in-house.', cost: 7.5, price: 220,
-          image: 'https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=600&q=80',
-          offeringType: 'product', stallId: 'apparel', station: 'Custom Spirit Tees',
-          bom: [
-            { material: '100% Ring-Spun Cotton Blank Tee', qty: 1, unitCost: 4.80 },
-            { material: 'Eco Plastisol Screen Ink & Transfer', qty: 1, unitCost: 2.70 }
-          ]
-        },
-        {
-          name: 'Screen-Printed Varsity Hoodie', desc: 'Heavyweight fleece pullover with custom puff-ink chest emblem.', cost: 14.5, price: 380,
-          image: 'https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=600&q=80',
-          offeringType: 'product', stallId: 'apparel', station: 'Custom Spirit Tees',
-          bom: [
-            { material: 'Heavyweight Fleece Blank Hoodie', qty: 1, unitCost: 10.50 },
-            { material: '3D Puff Screen Ink & Curing', qty: 1, unitCost: 4.00 }
-          ]
-        },
-        {
-          name: 'Holographic Sticker Bundle', desc: 'Set of 6 die-cut UV-laminated vinyl stickers by student artists.', cost: 2.4, price: 100,
-          image: 'https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=600&q=80',
-          offeringType: 'product', stallId: 'prints', station: 'Sticker & Poster Bar',
-          bom: [
-            { material: 'Holographic Vinyl Sheet & UV Laminate', qty: 1, unitCost: 1.80 },
-            { material: 'Backing Card & Protective Sleeve', qty: 1, unitCost: 0.60 }
-          ]
-        },
-        {
-          name: 'Custom Logo Design Service', desc: 'Personalized vector graphic badge & brand kit for your club or business.', cost: 5.0, price: 280,
-          image: 'https://images.unsplash.com/photo-1513364776144-60967b0f800f?auto=format&fit=crop&w=600&q=80',
-          offeringType: 'service', stallId: 'design', station: 'Logo Design Studio',
-          bom: [
-            { material: 'Vector Design Suite & Asset Export', qty: 1, unitCost: 3.00 },
-            { material: 'Proof Print Sheet on Gloss Cardstock', qty: 1, unitCost: 2.00 }
-          ]
-        },
-        {
-          name: 'Hand-Tufted Mini Rug & Crafts Kit', desc: 'Artisan hand-tufted desk coaster rug woven in our SoHo craft atelier.', cost: 6.8, price: 240,
-          image: 'https://images.unsplash.com/photo-1452860606245-08befc0ff44b?auto=format&fit=crop&w=600&q=80',
-          offeringType: 'product', stallId: 'crafts', station: 'Handmade Crafts Stall',
-          bom: [
-            { material: 'Merino Acrylic Tufting Yarn & Monk Cloth', qty: 1, unitCost: 4.80 },
-            { material: 'Non-Slip Felt Backing & Adhesive', qty: 1, unitCost: 2.00 }
-          ]
-        }
-      ],
-      4: [
-        {
-          name: 'Full-Season Media & Content Retainer',
-          desc: 'Ongoing video, audio, and promotional asset production supporting recurring school or brand events across the term.',
-          cost: 1150, price: 7500,
-          veiBuyUrl: 'https://portal.veinternational.org/buybuttons/us0111244/btn/full-season-media-content-retainer-lmmseasret/',
-          image: 'https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=600&q=80',
-          offeringType: 'service', stallId: 'editing', station: 'Photo & Sound Editing',
-          bom: [
-            { material: 'Multi-Session Camera, Audio & Lighting Production', qty: 1, unitCost: 700.00 },
-            { material: 'Seasonal Edit Reels, Captions & Cloud Archive', qty: 1, unitCost: 450.00 }
-          ]
-        },
-        {
-          name: 'School Event Coverage Package',
-          desc: 'Full event media coverage package including capture and polished highlight deliverables for school events and showcases.',
-          cost: 780, price: 5000,
-          veiBuyUrl: 'https://portal.veinternational.org/buybuttons/us0111244/btn/school-event-coverage-package-lmmevntpkg/',
-          image: 'https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=600&q=80',
-          offeringType: 'service', stallId: 'video', station: 'Promo Video Booth',
-          bom: [
-            { material: 'Event Camera Rig, Audio Capture & Media Cards', qty: 1, unitCost: 460.00 },
-            { material: 'Event Highlight Cut, Color Grade & Delivery', qty: 1, unitCost: 320.00 }
-          ]
-        },
-        {
-          name: 'Multi-Camera Event & Highlight Reel Package',
-          desc: 'Complete event filming, audio capture, and edited highlight reels built for school ceremonies, showcases, and milestones.',
-          cost: 820, price: 5000,
-          veiBuyUrl: 'https://portal.veinternational.org/buybuttons/us0111244/btn/multi-camera-event-highlight-reel-package-lmmreelpkg/',
-          image: 'https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?auto=format&fit=crop&w=600&q=80',
-          offeringType: 'service', stallId: 'video', station: 'Promo Video Booth',
-          bom: [
-            { material: 'Multi-Cam Cinema Setup, Mics & Synced Audio', qty: 1, unitCost: 490.00 },
-            { material: 'Highlight Reel Edit, Sound Mix & Export Suite', qty: 1, unitCost: 330.00 }
-          ]
-        },
-        {
-          name: 'Promo Video Spot (30s)', desc: 'Filmed and color-graded 4K promotional commercial clip for your store.', cost: 8.0, price: 350,
-          image: 'https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=600&q=80',
-          offeringType: 'service', stallId: 'video', station: 'Promo Video Booth',
-          bom: [
-            { material: '4K Camera & LED Softbox Rig Time', qty: 1, unitCost: 4.50 },
-            { material: 'Licensed Music Track & Color Grade', qty: 1, unitCost: 3.50 }
-          ]
-        },
-        {
-          name: '4K Multi-Cam Creator Lighting Kit', desc: 'Bi-color LED key light panel, tabletop tripod & wireless lavalier mic.', cost: 19.0, price: 480,
-          image: 'https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=600&q=80',
-          offeringType: 'product', stallId: 'video', station: 'Promo Video Booth',
-          bom: [
-            { material: 'Bi-Color LED Panel & Diffuser', qty: 1, unitCost: 11.50 },
-            { material: 'Wireless Clip-On Mic & Receiver', qty: 1, unitCost: 7.50 }
-          ]
-        },
-        {
-          name: 'Studio Headphones Pro', desc: 'Closed-back 40mm neodymium monitoring headphones for crisp studio audio.', cost: 18.0, price: 420,
-          image: 'https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=600&q=80',
-          offeringType: 'product', stallId: 'audio', station: 'Headphones & Audio',
-          bom: [
-            { material: '40mm Neodymium Acoustic Drivers', qty: 2, unitCost: 6.00 },
-            { material: 'Memory Foam Ear Cups & Coiled Cable', qty: 1, unitCost: 6.00 }
-          ]
-        },
-        {
-          name: 'Podcast Mic & Stand Bundle', desc: 'Cardioid USB condenser microphone with desktop boom arm & pop filter.', cost: 16.0, price: 380,
-          image: 'https://images.unsplash.com/photo-1590602847861-f357a9332bbc?auto=format&fit=crop&w=600&q=80',
-          offeringType: 'product', stallId: 'podcast', station: 'Podcast Recording',
-          bom: [
-            { material: 'Cardioid USB Condenser Capsule', qty: 1, unitCost: 11.00 },
-            { material: 'Desktop Boom Arm & Mesh Pop Filter', qty: 1, unitCost: 5.00 }
-          ]
-        },
-        {
-          name: 'Dolby Atmos Spatial Mix Session', desc: '3D surround mastering & custom podcast intro jingle production.', cost: 7.5, price: 300,
-          image: 'https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?auto=format&fit=crop&w=600&q=80',
-          offeringType: 'service', stallId: 'editing', station: 'Photo & Sound Editing',
-          bom: [
-            { material: 'Spatial Audio Mastering Suite Session', qty: 1, unitCost: 4.50 },
-            { material: 'WAV + MP3 Stem Export Package', qty: 1, unitCost: 3.00 }
-          ]
-        }
-      ],
-      5: [
-        {
-          name: 'Cupcake Box Package',
-          desc: 'Bulk assortments of signature cupcakes packaged for meetings, assemblies, and celebration tables.',
-          cost: 950, price: 5000,
-          veiBuyUrl: 'https://portal.veinternational.org/buybuttons/us0111244/btn/cupcake-box-package-lpbcupcro/',
-          image: 'https://images.unsplash.com/photo-1486427944299-d1955d23e34d?auto=format&fit=crop&w=600&q=80',
-          offeringType: 'product', stallId: 'pastry', station: 'Pastel Bakery & Cupcakes',
-          bom: [
-            { material: 'Assorted Cupcake Batches, Frosting & Liners', qty: 1, unitCost: 720.00 },
-            { material: 'Bakery Display Boxes, Ribbons & Labels', qty: 1, unitCost: 230.00 }
-          ]
-        },
-        {
-          name: 'All-Day Hospitality & Sweet Bar Package',
-          desc: 'Full-service pastry, croissant, cupcake, and specialty drink setup delivering seamless refreshments for a 100 people.',
-          cost: 1650, price: 8000,
-          veiBuyUrl: 'https://portal.veinternational.org/buybuttons/us0111244/btn/all-day-hospitality-sweet-bar-package-lpbcate100/',
-          image: 'https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=600&q=80',
-          offeringType: 'service', stallId: 'reception', station: 'Café Register & POS',
-          bom: [
-            { material: 'Pastries, Croissants, Cupcakes & Drinks (100 Guests)', qty: 1, unitCost: 1250.00 },
-            { material: 'Serving Trays, Cups, Napkins & Sweet Bar Setup', qty: 1, unitCost: 400.00 }
-          ]
-        },
-        {
-          name: 'Famous Classic Banana Pudding Cup', desc: 'Layers of vanilla wafers, fresh bananas & creamy vanilla bean pudding.', cost: 1.85, price: 65,
-          image: 'https://images.unsplash.com/photo-1551024601-bec78aea704b?auto=format&fit=crop&w=600&q=80',
-          offeringType: 'product', stallId: 'pastry', station: 'Pastel Bakery & Cupcakes',
-          bom: [
-            { material: 'Madagascar Vanilla Bean Pudding & Whipped Cream', qty: 1, unitCost: 1.15 },
-            { material: 'Nilla Wafers, Fresh Banana & Bakery Cup', qty: 1, unitCost: 0.70 }
-          ]
-        },
-        {
-          name: 'Pastel Vanilla & Rosewater Buttercream Cupcake', desc: 'Fluffy Madagascar vanilla bean cake crowned with pastel swirl buttercream.', cost: 1.30, price: 47.5,
-          image: 'https://images.unsplash.com/photo-1486427944299-d1955d23e34d?auto=format&fit=crop&w=600&q=80',
-          offeringType: 'product', stallId: 'pastry', station: 'Pastel Bakery & Cupcakes',
-          bom: [
-            { material: 'Vanilla Bean Sponge & Pastel Buttercream', qty: 1, unitCost: 1.00 },
-            { material: 'Edible Pearl Sprinkles & Pastel Liner', qty: 1, unitCost: 0.30 }
-          ]
-        },
-        {
-          name: 'Red Velvet Cream Cheese Swirl Cupcake', desc: 'Velvety cocoa sponge topped with whipped vanilla cream cheese frosting.', cost: 1.40, price: 50,
-          image: 'https://images.unsplash.com/photo-1614707267537-b85aaf00c4b7?auto=format&fit=crop&w=600&q=80',
-          offeringType: 'product', stallId: 'pastry', station: 'Pastel Bakery & Cupcakes',
-          bom: [
-            { material: 'Red Velvet Batter & Whipped Cream Cheese', qty: 1, unitCost: 1.10 },
-            { material: 'Red Velvet Crumbs & Gold Cupcake Box', qty: 1, unitCost: 0.30 }
-          ]
-        },
-        {
-          name: 'Warm Laminated Parisian Butter Croissant', desc: 'Flaky 27-layer golden French butter pastry baked fresh each morning.', cost: 1.20, price: 42.5,
-          image: 'https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=600&q=80',
-          offeringType: 'product', stallId: 'snacks', station: 'Croissants & Tartines',
-          bom: [
-            { material: 'Cultured French Butter Laminated Dough', qty: 1, unitCost: 0.95 },
-            { material: 'Waxed Patisserie Bag & Napkin', qty: 1, unitCost: 0.25 }
-          ]
-        },
-        {
-          name: 'Pistachio Raspberry Mille-Feuille Tart', desc: 'Crisp puff pastry layered with roasted Sicilian pistachio cream & berries.', cost: 1.95, price: 62.5,
-          image: 'https://images.unsplash.com/photo-1519915028121-7d3463d20b13?auto=format&fit=crop&w=600&q=80',
-          offeringType: 'product', stallId: 'snacks', station: 'Croissants & Tartines',
-          bom: [
-            { material: 'Roasted Pistachio Diplomat Cream & Pastry', qty: 1, unitCost: 1.45 },
-            { material: 'Fresh Raspberries & Gold Pastry Board', qty: 1, unitCost: 0.50 }
-          ]
-        },
-        {
-          name: 'Signature Cappuccino', desc: 'Rich double-shot espresso topped with velvety steamed milk microfoam.', cost: 1.35, price: 45,
-          image: 'https://images.unsplash.com/photo-1572442388796-11668a67e53d?auto=format&fit=crop&w=600&q=80',
-          offeringType: 'product', stallId: 'espresso', station: 'Espresso & Matcha Bar',
-          bom: [
-            { material: 'Fresh Roasted Espresso Beans (18g)', qty: 1, unitCost: 0.65 },
-            { material: 'Steamed Whole / Oat Milk (8 oz)', qty: 1, unitCost: 0.45 },
-            { material: 'Insulated Cup, Lid & Sleeve', qty: 1, unitCost: 0.25 }
-          ]
-        },
-        {
-          name: 'Lavender Honey Oat Cappuccino', desc: 'Floral culinary lavender syrup, wildflower honey & creamy oat milk espresso.', cost: 1.55, price: 52.5,
-          image: 'https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=600&q=80',
-          offeringType: 'product', stallId: 'espresso', station: 'Espresso & Matcha Bar',
-          bom: [
-            { material: 'Espresso Shot + Barista Oat Milk', qty: 1, unitCost: 0.95 },
-            { material: 'Culinary Lavender Honey Syrup & Dried Buds', qty: 1, unitCost: 0.60 }
-          ]
-        },
-        {
-          name: 'Ceremonial Iced Strawberry Matcha Latte', desc: 'First-harvest Uji matcha whisked over house strawberry purée & cold milk.', cost: 1.75, price: 57.5,
-          image: 'https://images.unsplash.com/photo-1536256263959-770b48d82b0a?auto=format&fit=crop&w=600&q=80',
-          offeringType: 'product', stallId: 'smoothie', station: 'Smoothies & Boba Stall',
-          bom: [
-            { material: 'Ceremonial Grade Uji Matcha (3g)', qty: 1, unitCost: 0.95 },
-            { material: 'Crushed Strawberry Compote & Cold Milk', qty: 1, unitCost: 0.80 }
-          ]
-        },
-        {
-          name: 'Mango Berry Smoothie', desc: 'Chilled tropical mango & mixed berry fruit smoothie blended fresh to order.', cost: 1.85, price: 57.5,
-          image: 'https://images.unsplash.com/photo-1572442388796-11668a67e53d?auto=format&fit=crop&w=600&q=80',
-          offeringType: 'product', stallId: 'smoothie', station: 'Smoothies & Boba Stall',
-          bom: [
-            { material: 'Frozen Mango & Mixed Berries (6 oz)', qty: 1, unitCost: 1.25 },
-            { material: 'Apple Juice Base & Compostable Straw', qty: 1, unitCost: 0.60 }
-          ]
-        },
-        {
-          name: 'Warm Brie, Fig & Prosciutto Brioche Tartine', desc: 'Toasted butter brioche layered with melted triple-cream brie & black mission fig.', cost: 2.65, price: 85,
-          image: 'https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=600&q=80',
-          offeringType: 'product', stallId: 'snacks', station: 'Croissants & Tartines',
-          bom: [
-            { material: 'Thick-Cut Brioche & Triple-Cream Brie', qty: 1, unitCost: 1.65 },
-            { material: 'Black Mission Fig Jam & Microgreens', qty: 1, unitCost: 1.00 }
-          ]
-        },
-        {
-          name: 'Custom Celebration Cake Design Tasting', desc: 'Private tasting flight of 4 signature sponge & buttercream flavors for events.', cost: 4.50, price: 180,
-          image: 'https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=600&q=80',
-          offeringType: 'service', stallId: 'reception', station: 'Café Register & POS',
-          bom: [
-            { material: '4 Mini Cake Tasting Slices & Frosting Palette', qty: 1, unitCost: 3.50 },
-            { material: 'Custom Tiered Cake Sketch Card', qty: 1, unitCost: 1.00 }
-          ]
-        }
-      ],
-      6: [
-        {
-          name: 'Turnkey Online Marketplace',
-          desc: 'Interactive 360° multi-storefront marketplace with live customer service chat, team roles, BOM costing & POS.',
-          cost: 45.00,
-          price: 8000.00,
-          veiBuyUrl: 'https://portal.veinternational.org/buybuttons/us0111244/btn/turnkey-online-marketplace-6-store-package-lbmkt6store/',
-          image: 'https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=700&q=80',
-          offeringType: 'product',
-          stallId: 'marketplace',
-          station: 'Online Marketplace',
-          portfolioId: 'marketplace',
-          bom: [
-            { material: '360° Multi-Storefront WebGL Architecture', qty: 1, unitCost: 20.00 },
-            { material: 'Two-Way Customer Service Chat & POS Engine', qty: 1, unitCost: 15.00 },
-            { material: "Leon's Bank Clearing & Cloud Hosting Setup", qty: 1, unitCost: 10.00 }
-          ]
-        },
-        {
-          name: 'Marketing Services Package',
-          desc: 'Brand storytelling, promotional showreel video production, digital campaigns & storefront lookbook design.',
-          cost: 28.00,
-          price: 3000.00,
-          veiBuyUrl: 'https://portal.veinternational.org/buybuttons/us0111244/btn/marketing-services-package-lbmktgpkg/',
-          image: 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=700&q=80',
-          offeringType: 'service',
-          stallId: 'marketing',
-          station: 'Marketing Services',
-          portfolioId: 'marketing',
-          bom: [
-            { material: 'Animated Showreel & Promo Reel Production', qty: 1, unitCost: 12.00 },
-            { material: '3D Wall Lookbook Gallery Artwork Suite', qty: 1, unitCost: 10.00 },
-            { material: 'Campaign Copywriting & Storefront Launch Kit', qty: 1, unitCost: 6.00 }
-          ]
-        },
-        {
-          name: 'Educational Games Package',
-          desc: 'Engaging, curriculum-friendly educational games designed to make complex concepts hands-on and memorable.',
-          cost: 35.00,
-          price: 4000.00,
-          veiBuyUrl: 'https://portal.veinternational.org/buybuttons/us0111244/btn/educational-games-package-lbedupkg/',
-          image: 'https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=700&q=80',
-          offeringType: 'product',
-          stallId: 'games',
-          station: 'Games & Simulations',
-          portfolioId: 'games',
-          bom: [
-            { material: 'Interactive Game Modules & Scoreboard Engine', qty: 1, unitCost: 20.00 },
-            { material: 'Curriculum Lesson Prompts & Educator Guide', qty: 1, unitCost: 15.00 }
-          ]
-        },
-        {
-          name: 'Custom Portal Development',
-          desc: 'Custom web portals, role-based operational dashboards, service catalogs & client engagement hubs.',
-          cost: 55.00,
-          price: 5600.00,
-          image: 'https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=700&q=80',
-          offeringType: 'service',
-          stallId: 'portal',
-          station: 'Portal Development',
-          portfolioId: 'portal',
-          bom: [
-            { material: 'Role-Based Auth & Team Permissions Module', qty: 1, unitCost: 22.00 },
-            { material: 'Custom Service Catalog & Rep Console UI', qty: 1, unitCost: 21.00 },
-            { material: 'Cross-Tab Data Sync & Deployment Package', qty: 1, unitCost: 12.00 }
-          ]
-        },
-        {
-          name: 'Educational Games Suite',
-          desc: 'Interactive gamified learning modules built to teach entrepreneurship, STEM & financial literacy.',
-          cost: 22.00,
-          price: 2800.00,
-          image: 'https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=700&q=80',
-          offeringType: 'product',
-          stallId: 'games',
-          station: 'Games & Simulations',
-          portfolioId: 'games',
-          bom: [
-            { material: 'Gamified Entrepreneurship & Budget Quests', qty: 1, unitCost: 10.00 },
-            { material: '360° Interactive Exploration & Badge System', qty: 1, unitCost: 8.00 },
-            { material: 'Educator Curriculum & Student Progress Guide', qty: 1, unitCost: 4.00 }
-          ]
-        },
-        {
-          name: 'Business Simulations Lab',
-          desc: 'Hands-on P&L, payroll, supply chain & real-time commercial decision-making simulators.',
-          cost: 32.00,
-          price: 115.00,
-          image: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=700&q=80',
-          offeringType: 'product',
-          stallId: 'games',
-          station: 'Games & Simulations',
-          portfolioId: 'simulations',
-          bom: [
-            { material: 'Real-Time P&L & Gross Margin Engine', qty: 1, unitCost: 14.00 },
-            { material: 'Dynamic Team Payroll & Shift Wage Module', qty: 1, unitCost: 10.00 },
-            { material: 'Interactive Bill of Materials (BOM) Costing Lab', qty: 1, unitCost: 8.00 }
-          ]
-        },
-        {
-          name: 'Full Portfolio Strategy Consultation',
-          desc: 'One-on-one roadmap session covering Online Marketplaces, Marketing, Portals, Games & Simulations.',
-          cost: 12.00,
-          price: 5000.00,
-          image: 'https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=700&q=80',
-          offeringType: 'service',
-          stallId: 'marketplace',
-          station: 'Online Marketplace',
-          portfolioId: 'marketplace',
-          bom: [
-            { material: 'Custom Solution Architecture Blueprint', qty: 1, unitCost: 7.00 },
-            { material: 'Interactive Sandbox Demo Credentials', qty: 1, unitCost: 5.00 }
-          ]
-        }
+   COMPLETE CATALOGS FOR ALL 6 STORES
+   ========================================================================= */
+const STARTER_PRODUCTS = {
+  1: [
+    {
+      name: 'Mane Essentials Package',
+      desc: 'Basic Glam: Professional Hairstyling, Basic Grooming, Nail Care, Photo Shoot (5 Edited Photos), Social Media Ready, Up to 10 Guests.',
+      cost: 45.00,
+      price: 1000,
+      priceDisplay: '$1,000',
+      veiBuyUrl: 'https://portal.veinternational.org/buybuttons/us0111242/btn/complete-prom-package-lmsprom100/',
+      categoryGroup: 'Salon Packages',
+      image: 'https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=700&q=70',
+      offeringType: 'service',
+      stallId: 'vanity',
+      station: 'Beauty & Styling Suite',
+      bom: [
+        { material: 'Styling, Grooming & Nail Prep Kit (Up to 10 Guests)', qty: 1, unitCost: 25.00 },
+        { material: 'Photo Shoot & Social Media Finish Kit', qty: 1, unitCost: 20.00 }
       ]
-    };
+    },
+    {
+      name: 'Signature Mane Package',
+      desc: 'Elevate Your Style: Hairstyling & Braiding, Grooming Services, Nail Care & Designs, Photo Shoot (10 Edited Photos), 30-Second Video, Up to 15 Guests.',
+      cost: 65.00,
+      price: 2000,
+      priceDisplay: '$2,000',
+      veiBuyUrl: 'https://portal.veinternational.org/buybuttons/us0111242/btn/photoshoot-package-lmsphotopkg/',
+      categoryGroup: 'Salon Packages',
+      image: 'https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?auto=format&fit=crop&w=700&q=70',
+      offeringType: 'service',
+      stallId: 'styling',
+      station: 'Hair Styling Floor',
+      bom: [
+        { material: 'Braiding, Grooming & Nail Design Kit (Up to 15 Guests)', qty: 1, unitCost: 35.00 },
+        { material: '10-Photo Shoot & 30-Second Video Production Kit', qty: 1, unitCost: 30.00 }
+      ]
+    },
+    {
+      name: 'Royal Mane Package',
+      desc: 'Experience Excellence: Professional Hairstyling, Barbering Services, Nail Care & Designs, Wellness Experience, Photo Shoot (15 Edited Photos), 1-Minute Video, Up to 20 Guests.',
+      cost: 90.00,
+      price: 3000,
+      priceDisplay: '$3,000',
+      veiBuyUrl: 'https://portal.veinternational.org/buybuttons/us0111242/btn/makeup-package-lmsmkuppkg/',
+      categoryGroup: 'Salon Packages',
+      image: 'https://images.unsplash.com/photo-1487412912498-0447578fcca8?auto=format&fit=crop&w=700&q=70',
+      offeringType: 'service',
+      stallId: 'vanity',
+      station: 'Beauty & Wellness Suite',
+      bom: [
+        { material: 'Hair, Barbering, Nail & Wellness Kit (Up to 20 Guests)', qty: 1, unitCost: 50.00 },
+        { material: '15-Photo Shoot & 1-Minute Video Media Kit', qty: 1, unitCost: 40.00 }
+      ]
+    },
+    {
+      name: 'Elite Mane Package',
+      desc: 'Luxury Redefined: Full-Service Beauty & Grooming, Hair, Barbering & Nail Services, Wellness & Self-Care, Photo Shoot (25 Edited Photos), 2 Promotional Videos, Up to 30 Guests.',
+      cost: 120.00,
+      price: 4000,
+      priceDisplay: '$4,000',
+      veiBuyUrl: 'https://portal.veinternational.org/buybuttons/us0111242/btn/nail-design-package-lmsnailpkg/',
+      categoryGroup: 'Salon Packages',
+      image: 'https://images.unsplash.com/photo-1632345031435-8727f6897d53?auto=format&fit=crop&w=700&q=70',
+      offeringType: 'service',
+      stallId: 'nail',
+      station: 'Full-Service Salon & Media Suite',
+      bom: [
+        { material: 'Full Beauty, Barbering, Nail & Self-Care Kit (Up to 30 Guests)', qty: 1, unitCost: 70.00 },
+        { material: '25-Photo Shoot & 2 Promotional Videos Kit', qty: 1, unitCost: 50.00 }
+      ]
+    },
+    {
+      name: "Lion's Mane VIP Experience",
+      desc: 'The Ultimate Experience: Exclusive Luxury Salon Experience, Premium Hairstyling, Barbering & Nails, Wellness & Self-Care, Photo Shoot (40 Edited Photos), 3 Promotional Videos + Highlight Reel, Up to 50 Guests.',
+      cost: 160.00,
+      price: 5000,
+      priceDisplay: '$5,000',
+      veiBuyUrl: 'https://portal.veinternational.org/buybuttons/us0111242/btn/skin-care-package-lmsskinpkg/',
+      categoryGroup: 'Salon Packages',
+      image: 'https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=700&q=70',
+      offeringType: 'service',
+      stallId: 'vanity',
+      station: 'VIP Salon & Showcase Suite',
+      bom: [
+        { material: 'VIP Luxury Hair, Barbering, Nails & Self-Care Kit (Up to 50 Guests)', qty: 1, unitCost: 95.00 },
+        { material: '40-Photo Shoot, 3 Promos & Highlight Reel Kit', qty: 1, unitCost: 65.00 }
+      ]
+    }
+  ],
+  2: [
+    {
+      name: 'School Convocation Package',
+      desc: 'Dedicated school convocation and campus flight showcase package featuring aerial capture and highlight media.',
+      cost: 320,
+      price: 2500,
+      veiBuyUrl: 'https://portal.veinternational.org/buybuttons/us0111244/btn/school-convocation-package-lccconvpkg/',
+      image: 'https://images.unsplash.com/photo-1508614589041-895b88991e3e?auto=format&fit=crop&w=600&q=80',
+      offeringType: 'service',
+      stallId: 'reception',
+      station: 'Flight Desk & POS',
+      bom: [
+        { material: 'Flight Safety Perimeter & Battery Pack Set', qty: 1, unitCost: 180.00 },
+        { material: 'Convocation Aerial Highlight Reel & Delivery', qty: 1, unitCost: 140.00 }
+      ]
+    },
+    {
+      name: 'Drone Flying Course Package',
+      desc: 'Hands-on flight training sessions teaching safe piloting, controls, and practical flight maneuvers for students or groups.',
+      cost: 540,
+      price: 5000,
+      veiBuyUrl: 'https://portal.veinternational.org/buybuttons/us0111244/btn/drone-flying-course-package-lccflytcrs/',
+      image: 'https://images.unsplash.com/photo-1527977966376-1c8408f9f108?auto=format&fit=crop&w=600&q=80',
+      offeringType: 'service',
+      stallId: 'drones',
+      station: 'Indoor Flyers Arena',
+      bom: [
+        { material: 'Trainer Copters, Prop Guards & LiPo Packs', qty: 1, unitCost: 340.00 },
+        { material: 'Student Pilot Checklists & Course Manuals', qty: 1, unitCost: 200.00 }
+      ]
+    },
+    {
+      name: 'Flight Simulator Lab Package',
+      desc: 'Interactive flight simulator training building muscle memory, spatial awareness, and mission skills in a controlled setup.',
+      cost: 520,
+      price: 5000,
+      veiBuyUrl: 'https://portal.veinternational.org/buybuttons/us0111244/btn/flight-simulator-lab-package-lccsimlab/',
+      image: 'https://images.unsplash.com/photo-1473968512647-3e447244af8f?auto=format&fit=crop&w=600&q=80',
+      offeringType: 'service',
+      stallId: 'sim',
+      station: 'Flight Simulator Deck',
+      bom: [
+        { material: 'Simulator Stations, Controllers & Telemetry Setup', qty: 1, unitCost: 360.00 },
+        { material: 'Flight Mission Scenarios & Progress Logs', qty: 1, unitCost: 160.00 }
+      ]
+    },
+    {
+      name: 'Mini Indoor Cub Copter',
+      desc: 'Agile gyro-stabilized mini flyer with LED navigation beacons for indoor arenas.',
+      cost: 140.0,
+      price: 1900,
+      image: 'https://images.unsplash.com/photo-1508614589041-895b88991e3e?auto=format&fit=crop&w=600&q=80',
+      offeringType: 'product',
+      stallId: 'drones',
+      station: 'Indoor Flyers Arena',
+      bom: [
+        { material: 'ABS Micro Frame & Propeller Guard', qty: 1, unitCost: 4.50 },
+        { material: '4x Coreless Motors + Gyro Board', qty: 1, unitCost: 6.50 },
+        { material: '3.7V LiPo Battery & USB Charger', qty: 1, unitCost: 3.00 }
+      ]
+    },
+    {
+      name: 'FPV Drone Racing Heat',
+      desc: '15-minute high-speed LED gate racing heat with live telemetry goggles.',
+      cost: 450,
+      price: 1800,
+      image: 'https://images.unsplash.com/photo-1527977966376-1c8408f9f108?auto=format&fit=crop&w=600&q=80',
+      offeringType: 'service',
+      stallId: 'drones',
+      station: 'Indoor Flyers Arena',
+      bom: [
+        { material: 'FPV Headset Sanitization & Battery Swap', qty: 1, unitCost: 2.50 },
+        { material: 'Gate Timing Transponder & Lap Telemetry', qty: 1, unitCost: 2.00 }
+      ]
+    },
+    {
+      name: 'VR Sunset Skyline Simulation',
+      desc: 'Immersive 4K VR coastal & city skyline flight simulation session.',
+      cost: 350,
+      price: 1500,
+      image: 'https://images.unsplash.com/photo-1473968512647-3e447244af8f?auto=format&fit=crop&w=600&q=80',
+      offeringType: 'service',
+      stallId: 'sim',
+      station: 'Flight Simulator Deck',
+      bom: [
+        { material: 'Sim Cockpit Telemetry & GPU Render Time', qty: 1, unitCost: 2.00 },
+        { material: 'Sanitized Dual-Stick Radio Controller', qty: 1, unitCost: 1.50 }
+      ]
+    },
+    {
+      name: 'Wedding & Engagement Aerial Cinema Package',
+      desc: '4K stabilized drone videography & edited highlight reel for special celebrations.',
+      cost: 560,
+      price: 5000,
+      image: 'https://images.unsplash.com/photo-1508614589041-895b88991e3e?auto=format&fit=crop&w=600&q=80',
+      offeringType: 'service',
+      stallId: 'reception',
+      station: 'Flight Desk & POS',
+      bom: [
+        { material: '4K Gimbal Cinema Drone Flight Batteries (3x)', qty: 1, unitCost: 14.00 },
+        { material: 'Color-Graded Highlight Reel & Cloud Delivery', qty: 1, unitCost: 14.00 }
+      ]
+    },
+    {
+      name: 'School Graduation & Pep Rally Aerial Coverage',
+      desc: 'Campus courtyard aerial flyover & stadium spirit footage package.',
+      cost: 800,
+      price: 5000,
+      image: 'https://images.unsplash.com/photo-1473968512647-3e447244af8f?auto=format&fit=crop&w=600&q=80',
+      offeringType: 'service',
+      stallId: 'sim',
+      station: 'Flight Simulator Deck',
+      bom: [
+        { material: 'Spotter Safety Kit & High-Visibility Launch Pad', qty: 1, unitCost: 10.00 },
+        { material: 'Multi-Angle 4K Campus Montage Edit', qty: 1, unitCost: 12.00 }
+      ]
+    },
+    {
+      name: 'SkyScout STEM Drone Kit',
+      desc: 'Build-and-fly snap-fit carbon quadcopter kit with spare rotors.',
+      cost: 800,
+      price: 4500,
+      image: 'https://images.unsplash.com/photo-1527977966376-1c8408f9f108?auto=format&fit=crop&w=600&q=80',
+      offeringType: 'product',
+      stallId: 'stem',
+      station: 'STEM Drone Kits Lab',
+      bom: [
+        { material: 'Snap-Fit Carbon Chassis Kit', qty: 1, unitCost: 8.00 },
+        { material: 'Programmable Flight Controller', qty: 1, unitCost: 10.50 },
+        { material: '2.4GHz Dual-Stick Controller', qty: 1, unitCost: 3.50 }
+      ]
+    },
+    {
+      name: 'Autonomous Swarm & Python Coding Lab',
+      desc: 'Hands-on workshop coding synchronized 3-drone light choreography in Python.',
+      cost: 500,
+      price: 3200,
+      image: 'https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=600&q=80',
+      offeringType: 'service',
+      stallId: 'stem',
+      station: 'STEM Drone Kits Lab',
+      bom: [
+        { material: 'Python Swarm SDK Workstation & Telemetry Dongle', qty: 1, unitCost: 5.00 },
+        { material: 'Printed Flight Waypoint Workbook', qty: 1, unitCost: 3.00 }
+      ]
+    }
+  ],
+  3: [
+    {
+      name: 'Branded School Tees Package',
+      desc: 'Custom school apparel design and production for up to 500 students.',
+      cost: 1850,
+      price: 10000,
+      veiBuyUrl: 'https://portal.veinternational.org/buybuttons/us0111244/btn/branded-school-tees-package-lcrtees500/',
+      image: 'https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=600&q=80',
+      offeringType: 'product',
+      stallId: 'apparel',
+      station: 'Custom Spirit Tees',
+      bom: [
+        { material: 'Bulk School Tees (Up to 500 Units)', qty: 1, unitCost: 1450.00 },
+        { material: 'Screens, Plastisol Ink & Packaging', qty: 1, unitCost: 400.00 }
+      ]
+    },
+    {
+      name: 'School Spirit & Custom Apparel Bundle',
+      desc: 'Cohesive spirit wear and custom-printed apparel sets designed to unite clubs, teams, and school events.',
+      cost: 1200,
+      price: 6500,
+      veiBuyUrl: 'https://portal.veinternational.org/buybuttons/us0111244/btn/school-spirit-custom-apparel-bundle-lcrsprtbdl/',
+      image: 'https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=600&q=80',
+      offeringType: 'product',
+      stallId: 'apparel',
+      station: 'Custom Spirit Tees',
+      bom: [
+        { material: 'Assorted Spirit Hoodies, Tees & Merch Pack', qty: 1, unitCost: 920.00 },
+        { material: 'Custom Print Setup & Bundle Packaging', qty: 1, unitCost: 280.00 }
+      ]
+    },
+    {
+      name: 'Brand Identity & Logo Design Package',
+      desc: 'Custom logo concepts, visual styling, and brand graphics giving organizations a sharp, recognizable identity.',
+      cost: 650,
+      price: 4000,
+      veiBuyUrl: 'https://portal.veinternational.org/buybuttons/us0111244/btn/brand-identity-logo-design-package-lcrlogopkg/',
+      image: 'https://images.unsplash.com/photo-1513364776144-60967b0f800f?auto=format&fit=crop&w=600&q=80',
+      offeringType: 'service',
+      stallId: 'design',
+      station: 'Logo Design Studio',
+      bom: [
+        { material: 'Primary/Secondary Logo Vector & Brand Guide', qty: 1, unitCost: 420.00 },
+        { material: 'Merch Mockups, Print Proofs & Asset Kit', qty: 1, unitCost: 230.00 }
+      ]
+    },
+    {
+      name: 'Custom School Spirit Tee',
+      desc: 'Screen-printed 100% ring-spun cotton tee designed in-house.',
+      cost: 7.5,
+      price: 220,
+      image: 'https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=600&q=80',
+      offeringType: 'product',
+      stallId: 'apparel',
+      station: 'Custom Spirit Tees',
+      bom: [
+        { material: '100% Ring-Spun Cotton Blank Tee', qty: 1, unitCost: 4.80 },
+        { material: 'Eco Plastisol Screen Ink & Transfer', qty: 1, unitCost: 2.70 }
+      ]
+    },
+    {
+      name: 'Screen-Printed Varsity Hoodie',
+      desc: 'Heavyweight fleece pullover with custom puff-ink chest emblem.',
+      cost: 14.5,
+      price: 380,
+      image: 'https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=600&q=80',
+      offeringType: 'product',
+      stallId: 'apparel',
+      station: 'Custom Spirit Tees',
+      bom: [
+        { material: 'Heavyweight Fleece Blank Hoodie', qty: 1, unitCost: 10.50 },
+        { material: '3D Puff Screen Ink & Curing', qty: 1, unitCost: 4.00 }
+      ]
+    },
+    {
+      name: 'Holographic Sticker Bundle',
+      desc: 'Set of 6 die-cut UV-laminated vinyl stickers by student artists.',
+      cost: 2.4,
+      price: 100,
+      image: 'https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=600&q=80',
+      offeringType: 'product',
+      stallId: 'prints',
+      station: 'Sticker & Poster Bar',
+      bom: [
+        { material: 'Holographic Vinyl Sheet & UV Laminate', qty: 1, unitCost: 1.80 },
+        { material: 'Backing Card & Protective Sleeve', qty: 1, unitCost: 0.60 }
+      ]
+    },
+    {
+      name: 'Custom Logo Design Service',
+      desc: 'Personalized vector graphic badge & brand kit for your club or business.',
+      cost: 5.0,
+      price: 280,
+      image: 'https://images.unsplash.com/photo-1513364776144-60967b0f800f?auto=format&fit=crop&w=600&q=80',
+      offeringType: 'service',
+      stallId: 'design',
+      station: 'Logo Design Studio',
+      bom: [
+        { material: 'Vector Design Suite & Asset Export', qty: 1, unitCost: 3.00 },
+        { material: 'Proof Print Sheet on Gloss Cardstock', qty: 1, unitCost: 2.00 }
+      ]
+    },
+    {
+      name: 'Hand-Tufted Mini Rug & Crafts Kit',
+      desc: 'Artisan hand-tufted desk coaster rug woven in our SoHo craft atelier.',
+      cost: 6.8,
+      price: 240,
+      image: 'https://images.unsplash.com/photo-1452860606245-08befc0ff44b?auto=format&fit=crop&w=600&q=80',
+      offeringType: 'product',
+      stallId: 'crafts',
+      station: 'Handmade Crafts Stall',
+      bom: [
+        { material: 'Merino Acrylic Tufting Yarn & Monk Cloth', qty: 1, unitCost: 4.80 },
+        { material: 'Non-Slip Felt Backing & Adhesive', qty: 1, unitCost: 2.00 }
+      ]
+    }
+  ],
+  4: [
+    {
+      name: 'Full-Season Media & Content Retainer',
+      desc: 'Ongoing video, audio, and promotional asset production supporting recurring school or brand events across the term.',
+      cost: 1150,
+      price: 7500,
+      veiBuyUrl: 'https://portal.veinternational.org/buybuttons/us0111244/btn/full-season-media-content-retainer-lmmseasret/',
+      image: 'https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=600&q=80',
+      offeringType: 'service',
+      stallId: 'editing',
+      station: 'Photo & Sound Editing',
+      bom: [
+        { material: 'Multi-Session Camera, Audio & Lighting Production', qty: 1, unitCost: 700.00 },
+        { material: 'Seasonal Edit Reels, Captions & Cloud Archive', qty: 1, unitCost: 450.00 }
+      ]
+    },
+    {
+      name: 'School Event Coverage Package',
+      desc: 'Full event media coverage package including capture and polished highlight deliverables for school events and showcases.',
+      cost: 780,
+      price: 5000,
+      veiBuyUrl: 'https://portal.veinternational.org/buybuttons/us0111244/btn/school-event-coverage-package-lmmevntpkg/',
+      image: 'https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=600&q=80',
+      offeringType: 'service',
+      stallId: 'video',
+      station: 'Promo Video Booth',
+      bom: [
+        { material: 'Event Camera Rig, Audio Capture & Media Cards', qty: 1, unitCost: 460.00 },
+        { material: 'Event Highlight Cut, Color Grade & Delivery', qty: 1, unitCost: 320.00 }
+      ]
+    },
+    {
+      name: 'Multi-Camera Event & Highlight Reel Package',
+      desc: 'Complete event filming, audio capture, and edited highlight reels built for school ceremonies, showcases, and milestones.',
+      cost: 820,
+      price: 5000,
+      veiBuyUrl: 'https://portal.veinternational.org/buybuttons/us0111244/btn/multi-camera-event-highlight-reel-package-lmmreelpkg/',
+      image: 'https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?auto=format&fit=crop&w=600&q=80',
+      offeringType: 'service',
+      stallId: 'video',
+      station: 'Promo Video Booth',
+      bom: [
+        { material: 'Multi-Cam Cinema Setup, Mics & Synced Audio', qty: 1, unitCost: 490.00 },
+        { material: 'Highlight Reel Edit, Sound Mix & Export Suite', qty: 1, unitCost: 330.00 }
+      ]
+    },
+    {
+      name: 'Promo Video Spot (30s)',
+      desc: 'Filmed and color-graded 4K promotional commercial clip for your store.',
+      cost: 8.0,
+      price: 350,
+      image: 'https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=600&q=80',
+      offeringType: 'service',
+      stallId: 'video',
+      station: 'Promo Video Booth',
+      bom: [
+        { material: '4K Camera & LED Softbox Rig Time', qty: 1, unitCost: 4.50 },
+        { material: 'Licensed Music Track & Color Grade', qty: 1, unitCost: 3.50 }
+      ]
+    },
+    {
+      name: '4K Multi-Cam Creator Lighting Kit',
+      desc: 'Bi-color LED key light panel, tabletop tripod & wireless lavalier mic.',
+      cost: 19.0,
+      price: 480,
+      image: 'https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=600&q=80',
+      offeringType: 'product',
+      stallId: 'video',
+      station: 'Promo Video Booth',
+      bom: [
+        { material: 'Bi-Color LED Panel & Diffuser', qty: 1, unitCost: 11.50 },
+        { material: 'Wireless Clip-On Mic & Receiver', qty: 1, unitCost: 7.50 }
+      ]
+    },
+    {
+      name: 'Studio Headphones Pro',
+      desc: 'Closed-back 40mm neodymium monitoring headphones for crisp studio audio.',
+      cost: 18.0,
+      price: 420,
+      image: 'https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=600&q=80',
+      offeringType: 'product',
+      stallId: 'audio',
+      station: 'Headphones & Audio',
+      bom: [
+        { material: '40mm Neodymium Acoustic Drivers', qty: 2, unitCost: 6.00 },
+        { material: 'Memory Foam Ear Cups & Coiled Cable', qty: 1, unitCost: 6.00 }
+      ]
+    },
+    {
+      name: 'Podcast Mic & Stand Bundle',
+      desc: 'Cardioid USB condenser microphone with desktop boom arm & pop filter.',
+      cost: 16.0,
+      price: 380,
+      image: 'https://images.unsplash.com/photo-1590602847861-f357a9332bbc?auto=format&fit=crop&w=600&q=80',
+      offeringType: 'product',
+      stallId: 'podcast',
+      station: 'Podcast Recording',
+      bom: [
+        { material: 'Cardioid USB Condenser Capsule', qty: 1, unitCost: 11.00 },
+        { material: 'Desktop Boom Arm & Mesh Pop Filter', qty: 1, unitCost: 5.00 }
+      ]
+    },
+    {
+      name: 'Dolby Atmos Spatial Mix Session',
+      desc: '3D surround mastering & custom podcast intro jingle production.',
+      cost: 7.5,
+      price: 300,
+      image: 'https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?auto=format&fit=crop&w=600&q=80',
+      offeringType: 'service',
+      stallId: 'editing',
+      station: 'Photo & Sound Editing',
+      bom: [
+        { material: 'Spatial Audio Mastering Suite Session', qty: 1, unitCost: 4.50 },
+        { material: 'WAV + MP3 Stem Export Package', qty: 1, unitCost: 3.00 }
+      ]
+    }
+  ],
+  5: [
+    {
+      name: 'Cupcake Box Package',
+      desc: 'Bulk assortments of signature cupcakes packaged for meetings, assemblies, and celebration tables.',
+      cost: 950,
+      price: 5000,
+      veiBuyUrl: 'https://portal.veinternational.org/buybuttons/us0111244/btn/cupcake-box-package-lpbcupcro/',
+      image: 'https://images.unsplash.com/photo-1486427944299-d1955d23e34d?auto=format&fit=crop&w=600&q=80',
+      offeringType: 'product',
+      stallId: 'pastry',
+      station: 'Pastel Bakery & Cupcakes',
+      bom: [
+        { material: 'Assorted Cupcake Batches, Frosting & Liners', qty: 1, unitCost: 720.00 },
+        { material: 'Bakery Display Boxes, Ribbons & Labels', qty: 1, unitCost: 230.00 }
+      ]
+    },
+    {
+      name: 'All-Day Hospitality & Sweet Bar Package',
+      desc: 'Full-service pastry, croissant, cupcake, and specialty drink setup delivering seamless refreshments for a 100 people.',
+      cost: 1650,
+      price: 8000,
+      veiBuyUrl: 'https://portal.veinternational.org/buybuttons/us0111244/btn/all-day-hospitality-sweet-bar-package-lpbcate100/',
+      image: 'https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=600&q=80',
+      offeringType: 'service',
+      stallId: 'reception',
+      station: 'Café Register & POS',
+      bom: [
+        { material: 'Pastries, Croissants, Cupcakes & Drinks (100 Guests)', qty: 1, unitCost: 1250.00 },
+        { material: 'Serving Trays, Cups, Napkins & Sweet Bar Setup', qty: 1, unitCost: 400.00 }
+      ]
+    },
+    {
+      name: 'Famous Classic Banana Pudding Cup',
+      desc: 'Layers of vanilla wafers, fresh bananas & creamy vanilla bean pudding.',
+      cost: 1.85,
+      price: 65,
+      image: 'https://images.unsplash.com/photo-1551024601-bec78aea704b?auto=format&fit=crop&w=600&q=80',
+      offeringType: 'product',
+      stallId: 'pastry',
+      station: 'Pastel Bakery & Cupcakes',
+      bom: [
+        { material: 'Madagascar Vanilla Bean Pudding & Whipped Cream', qty: 1, unitCost: 1.15 },
+        { material: 'Nilla Wafers, Fresh Banana & Bakery Cup', qty: 1, unitCost: 0.70 }
+      ]
+    },
+    {
+      name: 'Pastel Vanilla & Rosewater Buttercream Cupcake',
+      desc: 'Fluffy Madagascar vanilla bean cake crowned with pastel swirl buttercream.',
+      cost: 1.30,
+      price: 47.5,
+      image: 'https://images.unsplash.com/photo-1486427944299-d1955d23e34d?auto=format&fit=crop&w=600&q=80',
+      offeringType: 'product',
+      stallId: 'pastry',
+      station: 'Pastel Bakery & Cupcakes',
+      bom: [
+        { material: 'Vanilla Bean Sponge & Pastel Buttercream', qty: 1, unitCost: 1.00 },
+        { material: 'Edible Pearl Sprinkles & Pastel Liner', qty: 1, unitCost: 0.30 }
+      ]
+    },
+    {
+      name: 'Red Velvet Cream Cheese Swirl Cupcake',
+      desc: 'Velvety cocoa sponge topped with whipped vanilla cream cheese frosting.',
+      cost: 1.40,
+      price: 50,
+      image: 'https://images.unsplash.com/photo-1614707267537-b85aaf00c4b7?auto=format&fit=crop&w=600&q=80',
+      offeringType: 'product',
+      stallId: 'pastry',
+      station: 'Pastel Bakery & Cupcakes',
+      bom: [
+        { material: 'Red Velvet Batter & Whipped Cream Cheese', qty: 1, unitCost: 1.10 },
+        { material: 'Red Velvet Crumbs & Gold Cupcake Box', qty: 1, unitCost: 0.30 }
+      ]
+    },
+    {
+      name: 'Warm Laminated Parisian Butter Croissant',
+      desc: 'Flaky 27-layer golden French butter pastry baked fresh each morning.',
+      cost: 1.20,
+      price: 42.5,
+      image: 'https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=600&q=80',
+      offeringType: 'product',
+      stallId: 'snacks',
+      station: 'Croissants & Tartines',
+      bom: [
+        { material: 'Cultured French Butter Laminated Dough', qty: 1, unitCost: 0.95 },
+        { material: 'Waxed Patisserie Bag & Napkin', qty: 1, unitCost: 0.25 }
+      ]
+    },
+    {
+      name: 'Pistachio Raspberry Mille-Feuille Tart',
+      desc: 'Crisp puff pastry layered with roasted Sicilian pistachio cream & berries.',
+      cost: 1.95,
+      price: 62.5,
+      image: 'https://images.unsplash.com/photo-1519915028121-7d3463d20b13?auto=format&fit=crop&w=600&q=80',
+      offeringType: 'product',
+      stallId: 'snacks',
+      station: 'Croissants & Tartines',
+      bom: [
+        { material: 'Roasted Pistachio Diplomat Cream & Pastry', qty: 1, unitCost: 1.45 },
+        { material: 'Fresh Raspberries & Gold Pastry Board', qty: 1, unitCost: 0.50 }
+      ]
+    },
+    {
+      name: 'Signature Cappuccino',
+      desc: 'Rich double-shot espresso topped with velvety steamed milk microfoam.',
+      cost: 1.35,
+      price: 45,
+      image: 'https://images.unsplash.com/photo-1572442388796-11668a67e53d?auto=format&fit=crop&w=600&q=80',
+      offeringType: 'product',
+      stallId: 'espresso',
+      station: 'Espresso & Matcha Bar',
+      bom: [
+        { material: 'Fresh Roasted Espresso Beans (18g)', qty: 1, unitCost: 0.65 },
+        { material: 'Steamed Whole / Oat Milk (8 oz)', qty: 1, unitCost: 0.45 },
+        { material: 'Insulated Cup, Lid & Sleeve', qty: 1, unitCost: 0.25 }
+      ]
+    },
+    {
+      name: 'Lavender Honey Oat Cappuccino',
+      desc: 'Floral culinary lavender syrup, wildflower honey & creamy oat milk espresso.',
+      cost: 1.55,
+      price: 52.5,
+      image: 'https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=600&q=80',
+      offeringType: 'product',
+      stallId: 'espresso',
+      station: 'Espresso & Matcha Bar',
+      bom: [
+        { material: 'Espresso Shot + Barista Oat Milk', qty: 1, unitCost: 0.95 },
+        { material: 'Culinary Lavender Honey Syrup & Dried Buds', qty: 1, unitCost: 0.60 }
+      ]
+    },
+    {
+      name: 'Ceremonial Iced Strawberry Matcha Latte',
+      desc: 'First-harvest Uji matcha whisked over house strawberry purée & cold milk.',
+      cost: 1.75,
+      price: 57.5,
+      image: 'https://images.unsplash.com/photo-1536256263959-770b48d82b0a?auto=format&fit=crop&w=600&q=80',
+      offeringType: 'product',
+      stallId: 'smoothie',
+      station: 'Smoothies & Boba Stall',
+      bom: [
+        { material: 'Ceremonial Grade Uji Matcha (3g)', qty: 1, unitCost: 0.95 },
+        { material: 'Crushed Strawberry Compote & Cold Milk', qty: 1, unitCost: 0.80 }
+      ]
+    },
+    {
+      name: 'Mango Berry Smoothie',
+      desc: 'Chilled tropical mango & mixed berry fruit smoothie blended fresh to order.',
+      cost: 1.85,
+      price: 57.5,
+      image: 'https://images.unsplash.com/photo-1572442388796-11668a67e53d?auto=format&fit=crop&w=600&q=80',
+      offeringType: 'product',
+      stallId: 'smoothie',
+      station: 'Smoothies & Boba Stall',
+      bom: [
+        { material: 'Frozen Mango & Mixed Berries (6 oz)', qty: 1, unitCost: 1.25 },
+        { material: 'Apple Juice Base & Compostable Straw', qty: 1, unitCost: 0.60 }
+      ]
+    },
+    {
+      name: 'Warm Brie, Fig & Prosciutto Brioche Tartine',
+      desc: 'Toasted butter brioche layered with melted triple-cream brie & black mission fig.',
+      cost: 2.65,
+      price: 85,
+      image: 'https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=600&q=80',
+      offeringType: 'product',
+      stallId: 'snacks',
+      station: 'Croissants & Tartines',
+      bom: [
+        { material: 'Thick-Cut Brioche & Triple-Cream Brie', qty: 1, unitCost: 1.65 },
+        { material: 'Black Mission Fig Jam & Microgreens', qty: 1, unitCost: 1.00 }
+      ]
+    },
+    {
+      name: 'Custom Celebration Cake Design Tasting',
+      desc: 'Private tasting flight of 4 signature sponge & buttercream flavors for events.',
+      cost: 4.50,
+      price: 180,
+      image: 'https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=600&q=80',
+      offeringType: 'service',
+      stallId: 'reception',
+      station: 'Café Register & POS',
+      bom: [
+        { material: '4 Mini Cake Tasting Slices & Frosting Palette', qty: 1, unitCost: 3.50 },
+        { material: 'Custom Tiered Cake Sketch Card', qty: 1, unitCost: 1.00 }
+      ]
+    }
+  ],
+  6: [
+    {
+      name: 'Turnkey Online Marketplace',
+      desc: 'Interactive 360° multi-storefront marketplace with live customer service chat, team roles, BOM costing & POS.',
+      cost: 45.00,
+      price: 8000.00,
+      veiBuyUrl: 'https://portal.veinternational.org/buybuttons/us0111244/btn/turnkey-online-marketplace-6-store-package-lbmkt6store/',
+      image: 'https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=700&q=80',
+      offeringType: 'product',
+      stallId: 'marketplace',
+      station: 'Online Marketplace',
+      portfolioId: 'marketplace',
+      bom: [
+        { material: '360° Multi-Storefront WebGL Architecture', qty: 1, unitCost: 20.00 },
+        { material: 'Two-Way Customer Service Chat & POS Engine', qty: 1, unitCost: 15.00 },
+        { material: "Leon's Bank Clearing & Cloud Hosting Setup", qty: 1, unitCost: 10.00 }
+      ]
+    },
+    {
+      name: 'Marketing Services Package',
+      desc: 'Brand storytelling, promotional showreel video production, digital campaigns & storefront lookbook design.',
+      cost: 28.00,
+      price: 3000.00,
+      veiBuyUrl: 'https://portal.veinternational.org/buybuttons/us0111244/btn/marketing-services-package-lbmktgpkg/',
+      image: 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=700&q=80',
+      offeringType: 'service',
+      stallId: 'marketing',
+      station: 'Marketing Services',
+      portfolioId: 'marketing',
+      bom: [
+        { material: 'Animated Showreel & Promo Reel Production', qty: 1, unitCost: 12.00 },
+        { material: '3D Wall Lookbook Gallery Artwork Suite', qty: 1, unitCost: 10.00 },
+        { material: 'Campaign Copywriting & Storefront Launch Kit', qty: 1, unitCost: 6.00 }
+      ]
+    },
+    {
+      name: 'Educational Games Package',
+      desc: 'Engaging, curriculum-friendly educational games designed to make complex concepts hands-on and memorable.',
+      cost: 35.00,
+      price: 4000.00,
+      veiBuyUrl: 'https://portal.veinternational.org/buybuttons/us0111244/btn/educational-games-package-lbedupkg/',
+      image: 'https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=700&q=80',
+      offeringType: 'service',
+      stallId: 'games',
+      station: 'Educational Games Lab',
+      portfolioId: 'games',
+      bom: [
+        { material: 'Interactive Game Modules & Curriculum Scenarios', qty: 1, unitCost: 20.00 },
+        { material: 'Classroom Launch Setup, QA & Asset Pack', qty: 1, unitCost: 15.00 }
+      ]
+    }
+  ]
+};
 
     /* State Keys (v13 — Bespoke 360° Photographic Rooms for All 6 Stores + Live 3D Props) */
     const DATA_KEY = 'leons_bits_bytes_records_v13';
@@ -2791,7 +2771,7 @@ const DEFAULT_STORE_SHOWCASE_VIDEOS = {
       6: [
         {
           name: 'Store 6 Product Showcase',
-          src: 'https://github.com/pisharoty/Leonsbitsandbytes/releases/download/V1.0/store6.mp4'
+          src: 'https://github.com/pisharoty/Leonsbitsandbytes/releases/download/V1..mp40/store6'
         }
       ]
     };
@@ -3427,91 +3407,81 @@ function renderCustomerName() {
     }
 
     function ensureStoreInventory(storeId) {
-      const sid = Number(storeId);
-      const starters = STARTER_PRODUCTS[sid] || [];
-      let existing = allData.filter(d => d.type === 'inventory' && String(d.category) === String(sid));
+  const sid = Number(storeId);
+  const starters = STARTER_PRODUCTS[sid] || [];
+  let existing = allData.filter(d => d.type === 'inventory' && String(d.category) === String(sid));
 
-      if (sid === 6 && existing.some(i => i.name === 'Phone Case Premium')) {
-        existing.forEach(oldItem => dbDelete(oldItem));
-        existing = allData.filter(d => d.type === 'inventory' && String(d.category) === String(sid));
+  if (sid === 6 && existing.some(i => i.name === 'Phone Case Premium')) {
+    existing.forEach(oldItem => dbDelete(oldItem));
+    existing = allData.filter(d => d.type === 'inventory' && String(d.category) === String(sid));
+  }
+
+  if (sid === 1) {
+    const legacySalonPackages = new Set([
+      'Complete Prom Package',
+      'Photoshoot Package',
+      'Makeup Package',
+      'Nail Design Package',
+      'Skin Care Package'
+    ]);
+    const staleSalonItems = existing.filter(i => legacySalonPackages.has((i.name || '').trim()));
+    if (staleSalonItems.length > 0) {
+      staleSalonItems.forEach(oldItem => dbDelete(oldItem));
+      existing = allData.filter(d => d.type === 'inventory' && String(d.category) === String(sid));
+    }
+  }
+
+  if (existing.length > 0) {
+    existing.forEach(it => {
+      const match = starters.find(s => s.name === it.name);
+      const nextImageUrl =
+        sid === 1 && it.name === 'Beauty Consultation'
+          ? BEAUTY_CONSULTATION_PHOTO_URL
+          : (match && match.image ? match.image : it.imageUrl);
+
+      if (match) {
+        const nextRetail = Number(match.price);
+        const nextCost = Number(match.cost);
+        const nextBuyUrl = match.veiBuyUrl || '';
+        const nextStallId = match.stallId || it.stallId || 'reception';
+        const nextStation = match.station || it.station || '';
+        const nextCategoryGroup = match.categoryGroup || it.categoryGroup || '';
+        const nextPriceDisplay = match.priceDisplay || it.priceDisplay || '';
+        const nextPortfolioId = match.portfolioId || it.portfolioId || '';
+
+        if (
+          Number(it.retailPrice) !== nextRetail ||
+          Number(it.costPrice) !== nextCost ||
+          (it.veiBuyUrl || '') !== nextBuyUrl ||
+          (it.stallId || 'reception') !== nextStallId ||
+          (it.station || '') !== nextStation ||
+          (it.categoryGroup || '') !== nextCategoryGroup ||
+          (it.priceDisplay || '') !== nextPriceDisplay ||
+          (it.portfolioId || '') !== nextPortfolioId ||
+          (it.imageUrl || '') !== (nextImageUrl || '')
+        ) {
+          dbUpdate({
+            ...it,
+            imageUrl: nextImageUrl,
+            retailPrice: nextRetail,
+            costPrice: nextCost,
+            priceDisplay: nextPriceDisplay,
+            categoryGroup: nextCategoryGroup,
+            stallId: nextStallId,
+            station: nextStation,
+            portfolioId: nextPortfolioId,
+            veiBuyUrl: nextBuyUrl
+          });
+        }
+      } else if (sid === 1 && it.name === 'Beauty Consultation' && it.imageUrl !== BEAUTY_CONSULTATION_PHOTO_URL) {
+        dbUpdate({ ...it, imageUrl: BEAUTY_CONSULTATION_PHOTO_URL });
       }
+    });
 
-      if (existing.length > 0) {
-        existing.forEach(it => {
-          const match = starters.find(s => s.name === it.name);
-          const nextImageUrl =
-            sid === 1 && it.name === 'Beauty Consultation'
-              ? BEAUTY_CONSULTATION_PHOTO_URL
-              : (match && match.image ? match.image : it.imageUrl);
-
-          if (match) {
-            const nextRetail = Number(match.price);
-            const nextCost = Number(match.cost);
-            const nextBuyUrl = match.veiBuyUrl || '';
-            const nextStallId = match.stallId || it.stallId || 'reception';
-            const nextStation = match.station || it.station || '';
-            const nextCategoryGroup = match.categoryGroup || it.categoryGroup || '';
-            const nextPriceDisplay = match.priceDisplay || it.priceDisplay || '';
-            const nextPortfolioId = match.portfolioId || it.portfolioId || '';
-
-            if (
-              Number(it.retailPrice) !== nextRetail ||
-              Number(it.costPrice) !== nextCost ||
-              (it.veiBuyUrl || '') !== nextBuyUrl ||
-              (it.stallId || 'reception') !== nextStallId ||
-              (it.station || '') !== nextStation ||
-              (it.categoryGroup || '') !== nextCategoryGroup ||
-              (it.priceDisplay || '') !== nextPriceDisplay ||
-              (it.portfolioId || '') !== nextPortfolioId ||
-              (it.imageUrl || '') !== (nextImageUrl || '')
-            ) {
-              dbUpdate({
-                ...it,
-                imageUrl: nextImageUrl,
-                retailPrice: nextRetail,
-                costPrice: nextCost,
-                priceDisplay: nextPriceDisplay,
-                categoryGroup: nextCategoryGroup,
-                stallId: nextStallId,
-                station: nextStation,
-                portfolioId: nextPortfolioId,
-                veiBuyUrl: nextBuyUrl
-              });
-            }
-          } else if (sid === 1 && it.name === 'Beauty Consultation' && it.imageUrl !== BEAUTY_CONSULTATION_PHOTO_URL) {
-            dbUpdate({ ...it, imageUrl: BEAUTY_CONSULTATION_PHOTO_URL });
-          }
-        });
-
-        // Ensure any starter items (e.g., newly added trade-show packages) are present
-        starters.forEach(p => {
-          const alreadyExists = existing.some(it => it.name === p.name);
-          if (!alreadyExists) {
-            dbCreate({
-              type: 'inventory',
-              category: String(sid),
-              name: p.name,
-              description: p.desc,
-              imageUrl: p.image,
-              offeringType: p.offeringType || 'product',
-              categoryGroup: p.categoryGroup || '',
-              priceDisplay: p.priceDisplay || '',
-              stallId: p.stallId || 'reception',
-              station: p.station || '',
-              portfolioId: p.portfolioId || '',
-              veiBuyUrl: p.veiBuyUrl || '',
-              costPrice: p.cost,
-              retailPrice: p.price,
-              bom: p.bom ? JSON.parse(JSON.stringify(p.bom)) : [{ material: 'Standard Supply Kit', qty: 1, unitCost: p.cost }],
-              unitsSold: 0
-            });
-          }
-        });
-
-        return;
-      }
-
-      starters.forEach(p => {
+    // Ensure any starter items (e.g., newly added trade-show packages) are present
+    starters.forEach(p => {
+      const alreadyExists = existing.some(it => it.name === p.name);
+      if (!alreadyExists) {
         dbCreate({
           type: 'inventory',
           category: String(sid),
@@ -3530,480 +3500,600 @@ function renderCustomerName() {
           bom: p.bom ? JSON.parse(JSON.stringify(p.bom)) : [{ material: 'Standard Supply Kit', qty: 1, unitCost: p.cost }],
           unitsSold: 0
         });
-      });
-    }
-
-   function getVeStorePackagesForStore(storeId) {
-      const sid = Number(storeId);
-      const starters = STARTER_PRODUCTS[sid] || [];
-      const storeItems = allData.filter(d => d.type === 'inventory' && Number(d.category) === sid);
-
-      const getBuyUrl = (item) => {
-        const starterMatch = starters.find(s => s.name === item.name);
-        return item.veiBuyUrl || (starterMatch ? starterMatch.veiBuyUrl : '');
-      };
-
-      const withButtons = storeItems.filter(item => Boolean(getBuyUrl(item)));
-      const pkgs = withButtons.length
-        ? withButtons
-        : storeItems.filter(i => /package|bundle|retainer/i.test(`${i.name || ''} ${i.categoryGroup || ''}`));
-
-      return [...pkgs].sort((a, b) => Number(b.retailPrice || 0) - Number(a.retailPrice || 0));
-    }
-
-    function render3dVePackageBar(storeId) {
-      const store = STORE_CATEGORIES.find(s => Number(s.id) === Number(storeId)) || STORE_CATEGORIES[0];
-      const vePackages = getVeStorePackagesForStore(store.id);
-      if (!vePackages.length) return '';
-
-      return `
-        <div id="store-3d-ve-packages"
-             style="position:relative;z-index:12;background:rgba(15,23,42,0.92);border:1px solid #f59e0b;border-radius:12px;padding:10px 12px;margin:12px 12px 0;backdrop-filter:blur(6px);">
-          <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:6px;">
-            <span style="font-size:0.7rem;font-weight:800;letter-spacing:0.08em;color:#fde68a;text-transform:uppercase;">
-              ⚡ VE Trade Show Button Packages — ${escapeHtml(store.name)} (3D Quick Select)
-            </span>
-            <span style="font-size:0.68rem;color:#cbd5e1;">
-              Tap to add to order
-            </span>
-          </div>
-          <div style="display:flex;flex-wrap:wrap;gap:6px;">
-            ${vePackages.map(pkg => {
-              const priceText = pkg.priceDisplay || ('$' + Number(pkg.retailPrice || 0).toFixed(2));
-              return `
-                <button type="button"
-                  class="btn"
-                  style="padding:6px 11px;font-size:0.74rem;background:#f59e0b;color:#0f172a;font-weight:800;border:none;border-radius:8px;cursor:pointer;"
-                  onclick="event.stopPropagation(); window.__app.addToBasket('${pkg.__backendId}')">
-                  ${escapeHtml(pkg.name)} · ${escapeHtml(priceText)} +
-                </button>
-              `;
-            }).join('')}
-          </div>
-        </div>
-      `;
-    }
-
-    /* =========================================================================
-       STORE VIEW: LOGO -> SHOWREEL PLAYER -> 360° PHOTOGRAPHIC STORE + MENU
-       ========================================================================= */
-    function renderStore() {
-      const store = STORE_CATEGORIES.find(s => s.id === currentStoreId);
-      const custom = getStoreCustomization(currentStoreId);
-      const progress = getCustomerProgress();
-      const roster = getStoreStaff(currentStoreId);
-      const storeChatCount = chatMessages.filter(m => m.storeId === currentStoreId || m.storeId === 0).length;
-      const activeClient = SALON_CLIENT_PROFILES[activeSalonClientIdx] || SALON_CLIENT_PROFILES[0];
-      const storeSkins = STORE_PHOTO_SKINS[currentStoreId] || STORE_PHOTO_SKINS[1];
-
-      const presets = salonRenderStyle === 'photo360'
-        ? storeSkins.map((sk, idx) => ({ label: sk.label, stationIdx: idx }))
-        : [
-            { label: '🚪 Entrance', pos: [0, 2.3, 8.2], target: [0, 1.7, 0] },
-            ...store.stalls.map(st => ({
-              label: `${st.icon} ${st.title.replace(' Stall', '')}`,
-              pos: st.camPos,
-              target: st.camTarget
-            }))
-          ];
-      window.__currentPresets = presets;
-
-      const useMp4 = custom.videoSourceType === 'mp4' && custom.videoUrl && custom.videoUrl.trim().length > 0;
-
-      return `
-        <div style="padding-bottom:96px;">
-          <div style="background:linear-gradient(135deg,#0f172a 0%,${store.color} 65%,${store.accent} 100%);color:#fff;padding:14px 24px;">
-            <div class="container flex-between" style="padding:0;">
-              <div class="flex-wrap">
-                <div style="width:94px;height:62px;background:#fff;border-radius:12px;padding:6px;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 16px rgba(0,0,0,0.2);">
-                  <img src="${store.storeImage}" alt="${store.name}" style="max-height:100%;max-width:100%;object-fit:contain;">
-                </div>
-                <div>
-                  <div class="flex-wrap">
-                    <h1 style="margin:0;font-size:1.55rem;">${store.name}</h1>
-                    <span class="badge" style="background:rgba(255,255,255,0.2);color:#fff;">
-                      ${store.merchantId} · ${roster.length} Staff on Duty
-                    </span>
-                    <span class="badge badge-amber">Leon's Bank Card: $${progress.budget.toFixed(2)}</span>
-                  </div>
-                  <p style="margin:2px 0 0;font-size:0.85rem;opacity:0.92;">${escapeHtml(custom.greetingHeadline)}</p>
-                </div>
-              </div>
-              <div class="flex-wrap">
-                <button class="btn btn-green" onclick="window.__app.openPosModal()">
-                  🖥️ POS Cash Register
-                </button>
-                <button class="btn btn-bank" onclick="window.__app.openLeonsBankModal()">
-                  🏦 Leon's Bank
-                </button>
-                <button class="btn btn-amber" onclick="window.__app.openStudio('staff')">
-                  👥 Team, Chat & BOM
-                </button>
-                <button class="btn btn-light" onclick="window.__app.go('mall')">← Back to Marketplace</button>
-              </div>
-            </div>
-          </div>
-
-          <div class="logo-video-bar">
-            <div class="container" style="padding:0;">
-              <div class="video-bar-grid">
-                <div class="custom-player-shell">
-                  <div class="player-stage" id="custom-video-stage">
-                    ${useMp4 ? `
-                      <video id="store-greeting-video" src="${custom.videoUrl}" playsinline muted loop preload="auto"
-                        onerror="window.__app.fallbackToShowreel()"></video>
-                    ` : ''}
-                    <canvas id="promo-reel-canvas" width="840" height="360" style="${useMp4 ? 'display:none;' : 'display:block;'}"></canvas>
-                  </div>
-                  <div class="player-controls">
-                    <button id="player-play-btn" class="btn btn-amber" style="padding:5px 12px;font-size:0.78rem;" onclick="window.__app.toggleVideoPlay()">⏸ Pause</button>
-                    <div class="player-scrubber" id="player-scrubber" onclick="window.__app.scrubVideo(event)">
-                      <div class="player-scrubber-fill" id="player-scrubber-fill"></div>
-                    </div>
-                    <span id="player-time-label" style="font-size:0.74rem;font-family:monospace;color:#cbd5e1;min-width:74px;text-align:right;">0:00 / 0:18</span>
-                    ${useMp4 ? `<button id="player-mute-btn" class="btn btn-dark" style="padding:5px 10px;font-size:0.75rem;" onclick="window.__app.toggleVideoMute()">🔇</button>` : ''}
-                    <button class="btn btn-dark" style="padding:5px 10px;font-size:0.75rem;" onclick="window.__app.fullscreenVideo()">⛶</button>
-                  </div>
-                </div>
-
-                <div style="display:flex;flex-direction:column;gap:8px;">
-                  <div class="flex-between">
-                    <span class="badge badge-amber">
-                      ${store.isSalon ? '🦁 THE BRONX SCHOOL FOR CONTINUOUS LEARNERS' : '🎬 LIVE STORE SHOWREEL & TEAM ON DUTY'}
-                    </span>
-                    <button class="btn btn-light" style="padding:5px 10px;font-size:0.75rem;" onclick="window.__app.openStudio('chat')">
-                      💬 Rep Chat Console (${storeChatCount})
-                    </button>
-                  </div>
-                  <h2 style="margin:0;font-size:1.22rem;color:#ffffff;">${escapeHtml(custom.videoTitle || custom.greetingHeadline)}</h2>
-                  <p style="margin:0;font-size:0.84rem;color:#cbd5e1;">${escapeHtml(custom.greetingMessage)}</p>
-                  ${store.isSalon ? `
-                    <div style="font-size:0.72rem;font-weight:800;letter-spacing:0.06em;color:#fde68a;">
-                      THE LION'S MANE PROMISE: PROFESSIONALISM • CLEANLINESS • CREATIVITY • CONFIDENCE • CUSTOMER CARE
-                    </div>
-                  ` : ''}
-                  <div class="flex-wrap" style="margin-top:2px;">
-                    ${roster.map(emp => `
-                      <span style="background:rgba(255,255,255,0.12);border:1px solid rgba(255,255,255,0.22);padding:4px 10px;border-radius:999px;font-size:0.75rem;">
-                        ${emp.emoji} <strong>${escapeHtml(emp.employeeName)}</strong> · <span style="color:#fde68a;">${escapeHtml(emp.title)}</span>
-                      </span>
-                    `).join('')}
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <div id="product-video-showcase-bar" style="background:#0f172a;border-top:1px solid rgba(255,255,255,0.12);border-bottom:2px solid #1e293b;padding:14px 24px;color:#fff;">
-            <div class="container" style="padding:0;">
-              <div class="flex-between" style="margin-bottom:10px;">
-                <div class="flex-wrap">
-                  <span class="badge badge-green">🔁 CONTINUOUS-LOOP PRODUCT VIDEO SHOWCASE</span>
-                  <strong id="product-showcase-active-title" style="font-size:0.94rem;color:#fde68a;">Loading Store Product Video Playlist...</strong>
-                </div>
-                <div class="flex-wrap">
-                  <button id="product-showcase-play-btn" class="btn btn-dark" style="padding:5px 10px;font-size:0.75rem;" onclick="window.__app.toggleProductShowcasePlay()">⏸ Pause</button>
-                  <button id="product-showcase-mute-btn" class="btn btn-dark" style="padding:5px 10px;font-size:0.75rem;" onclick="window.__app.toggleProductShowcaseMute()">🔇 Unmute</button>
-                  <button class="btn btn-dark" style="padding:5px 10px;font-size:0.75rem;" onclick="window.__app.fullscreenProductShowcase()">⛶</button>
-                  <button class="btn btn-amber" style="padding:5px 11px;font-size:0.75rem;" onclick="window.__app.openStudio('video')">📤 Upload / Manage Videos</button>
-                </div>
-              </div>
-
-              <div id="product-showcase-stage" style="position:relative;width:100%;max-height:340px;background:#020617;border-radius:14px;overflow:hidden;border:1px solid rgba(255,255,255,0.16);display:flex;align-items:center;justify-content:center;min-height:175px;">
-                <video id="product-showcase-video" playsinline muted autoplay style="width:100%;max-height:340px;object-fit:contain;display:none;"></video>
-                <div id="product-showcase-empty" style="padding:22px;text-align:center;color:#94a3b8;font-size:0.85rem;">
-                  No product showcase videos uploaded yet for <strong>${escapeHtml(store.name)}</strong>.
-                  Click <strong>Upload / Manage Videos</strong> to add <code>.mp4</code>, <code>.webm</code>, <code>.mov</code> files (stored in IndexedDB) or direct video URLs.
-                </div>
-              </div>
-
-              <div id="product-showcase-pills" class="flex-wrap" style="margin-top:10px;gap:6px;"></div>
-            </div>
-          </div>
-
-          <div class="container">
-            ${store.isSalon ? `
-              <div style="background:#ffffff;border:2px solid #facc15;border-radius:16px;padding:10px 14px;margin-bottom:14px;" class="flex-between">
-                <div class="flex-wrap" style="font-size:0.78rem;">
-                  <strong style="color:#1e3a8a;">👥 Diverse Client Walkthrough:</strong>
-                  ${SALON_CLIENT_PROFILES.map((cl, idx) => `
-                    <button class="btn ${activeSalonClientIdx === idx ? 'btn-primary' : 'btn-light'}" style="padding:5px 10px;font-size:0.74rem;"
-                      onclick="window.__app.setSalonClient(${idx})">
-                      ${cl.avatar} ${escapeHtml(cl.name)}
-                    </button>
-                  `).join('')}
-                </div>
-                <span class="badge badge-amber">Menu Card Aligned · 13 Services</span>
-              </div>
-            ` : ''}
-
-            ${store.isPortfolioFlagship ? `
-              <div style="background:#ffffff;border:2px solid #4f46e5;border-radius:16px;padding:12px 16px;margin-bottom:16px;" class="flex-between">
-                <div class="flex-wrap" style="font-size:0.78rem;">
-                  <strong style="color:#4f46e5;">🌟 Leon's Bits & Bytes Portfolio Showcase:</strong>
-                  ${PORTFOLIO_OFFERINGS.map(po => `
-                    <button class="btn btn-light" style="padding:4px 10px;font-size:0.73rem;"
-                      onclick="window.__app.openPortfolioDemoModal('${po.id}')">
-                      ${po.icon} ${po.title}
-                    </button>
-                  `).join('')}
-                </div>
-                <span class="badge badge-green">All 5 Portfolio Pillars Available Here</span>
-              </div>
-            ` : ''}
-
-            <div class="flex-between" style="margin-bottom:14px;">
-              <div>
-                <h2 style="margin:0;font-size:1.25rem;">
-                  📸 ${store.name} — 360° Photographic Interior & Interactive Room Console
-                </h2>
-                <span style="font-size:0.78rem;color:#64748b;">
-                  ${store.isSalon
-                    ? `Active Client: ${activeClient.avatar} ${activeClient.name} — Drag 360° around each salon space & click A/B/C console bars`
-                    : (store.id === 2
-                      ? 'Watch 5 live 3D quadcopters with spinning rotors and blinking navigation LEDs orbit inside the 360° Akihabara × DJI flight arena!'
-                      : (store.id === 5
-                        ? 'Explore our Magnolia-inspired pastel patisserie display cases & select artisan treats from the A/B/C console!'
-                        : 'Drag 360° around all 5 custom rooms & click A/B/C console bars to select offerings or enter rooms'))}
-                </span>
-              </div>
-              <div class="flex-wrap">
-                <div class="flex-wrap" style="background:#fef3c7;padding:4px;border-radius:12px;border:1px solid #f59e0b;">
-                  <button class="btn ${salonRenderStyle==='photo360'?'btn-primary':'btn-light'}" style="padding:6px 11px;font-size:0.74rem;" onclick="window.__app.setSalonStyle('photo360')">📸 360° Photo Store</button>
-                  <button class="btn ${salonRenderStyle==='booths'?'btn-primary':'btn-light'}" style="padding:6px 11px;font-size:0.74rem;" onclick="window.__app.setSalonStyle('booths')">🏛️ 3D Booths</button>
-                </div>
-                <div class="flex-wrap" style="background:#e2e8f0;padding:4px;border-radius:12px;">
-                  <button class="btn ${storeViewMode==='split'?'btn-primary':'btn-light'}" style="padding:7px 12px;font-size:0.76rem;" onclick="window.__app.setViewMode('split')">Split: 360° + Menu</button>
-                  <button class="btn ${storeViewMode==='3d-only'?'btn-primary':'btn-light'}" style="padding:7px 12px;font-size:0.76rem;" onclick="window.__app.setViewMode('3d-only')">360° Focus</button>
-                  <button class="btn ${storeViewMode==='menu-only'?'btn-primary':'btn-light'}" style="padding:7px 12px;font-size:0.76rem;" onclick="window.__app.setViewMode('menu-only')">Menu Focus</button>
-                </div>
-              </div>
-            </div>
-
-            <div class="split-stage ${storeViewMode !== 'split' ? 'single-col' : ''}">
-              ${storeViewMode !== 'menu-only' ? `
-                <div id="store-3d-wrap" class="store-3d-viewport ${storeViewMode==='3d-only'?'tall':''}">
-                  ${render3dVePackageBar(store.id)}
-                  ${renderCss3DRoom(store, custom)}
-
-                  <div class="hud-overlay" style="top:12px;left:12px;max-width:365px;">
-                    <div style="font-size:0.68rem;font-weight:800;color:#fde68a;text-transform:uppercase;">
-                      ${salonRenderStyle === 'photo360'
-                        ? `📸 ${storeSkins[salonStationIdx]?.roomBadge || '360° STORE INTERIOR'}`
-                        : `${store.stalls.length} Dedicated Stalls · ${roster.length} Specialists`}
-                    </div>
-                    <div style="font-size:0.73rem;color:#e2e8f0;margin-top:2px;">
-                      ${salonRenderStyle === 'photo360'
-                        ? 'Drag 360° to look around · Click A/B/C bars to select offerings or enter rooms'
-                        : 'Drag to look 360° · WASD/Arrows to walk · Click any stall'}
-                    </div>
-                  </div>
-
-                  ${salonRenderStyle === 'photo360' ? `
-                    <div style="position:absolute;top:12px;right:12px;z-index:10;display:flex;gap:6px;">
-                      <button class="hud-overlay" style="font-size:0.72rem;font-weight:800;color:#fde68a;cursor:pointer;"
-                        onclick="window.__app.openPosModal()">
-                        🖥️ POS Checkout
-                      </button>
-                      <button class="hud-overlay" style="font-size:0.72rem;font-weight:800;color:#2ecc71;cursor:pointer;"
-                        onclick="window.__app.recenterSalonConsole()">
-                        🎯 Center Console
-                      </button>
-                    </div>
-                  ` : ''}
-
-                  <div id="store-3d-inspector" class="inspector-box" style="display:none;"></div>
-
-                  <div style="position:absolute;bottom:12px;left:12px;right:12px;z-index:10;display:flex;flex-wrap:wrap;gap:5px;">
-                    ${presets.map((p, idx) => `
-                      <button class="hud-overlay" style="padding:6px 10px;font-size:0.72rem;font-weight:700;cursor:pointer;${salonRenderStyle==='photo360' && salonStationIdx===idx ? 'border-color:#facc15;color:#fde68a;background:rgba(30,58,138,0.92);' : ''}"
-                        onclick="window.__app.teleport(${idx})">${p.label}</button>
-                    `).join('')}
-                  </div>
-                </div>
-              ` : ''}
-
-              ${storeViewMode !== '3d-only' ? `
-                <div id="store-menu-section" class="menu-front-panel ${storeViewMode==='menu-only'?'full-height':''}">
-                  ${renderStoreMenuSection()}
-                </div>
-              ` : ''}
-            </div>
-          </div>
-
-          <button class="chat-fab" onclick="window.__app.toggleChat(${currentStoreId})">
-            💬 Ask ${escapeHtml(roster[1]?.employeeName || roster[0]?.employeeName || store.name)} (${storeChatCount})
-          </button>
-          ${chatOpen ? renderChatDrawer(store) : ''}
-          ${renderFloatingBasket()}
-        </div>
-      `;
-    }
-
-function renderStoreMenuSection() {
-      const store = STORE_CATEGORIES.find(s => Number(s.id) === Number(currentStoreId)) || STORE_CATEGORIES[0];
-      const roster = getStoreStaff(store.id);
-      const allStoreItems = allData.filter(d => d.type === 'inventory' && String(d.category) === String(store.id));
-      const storeStarters = STARTER_PRODUCTS[Number(store.id)] || [];
-      let items = [...allStoreItems];
-
-      const getBuyUrl = (item) => {
-        const starterMatch = storeStarters.find(s => s.name === item.name);
-        return item.veiBuyUrl || (starterMatch ? starterMatch.veiBuyUrl : '');
-      };
-
-      const isVePackage = (item) => {
-        const url = getBuyUrl(item);
-        return Boolean(url) || /package|bundle|retainer/i.test(`${item.name || ''} ${item.categoryGroup || ''}`);
-      };
-
-      if (store.isSalon) {
-        if (storeMenuFilter === 'Hair Services' || storeMenuFilter === 'Nail Services' || storeMenuFilter === 'Beauty Services') {
-          items = items.filter(i => i.categoryGroup === storeMenuFilter);
-        }
-      } else if (storeMenuFilter !== 'all') {
-        items = items.filter(i => (i.offeringType || 'product') === storeMenuFilter);
       }
+    });
 
-      if (typeof storeMenuSearch === 'string' && storeMenuSearch.trim()) {
-        const q = storeMenuSearch.toLowerCase();
-        items = items.filter(i =>
-          (i.name || '').toLowerCase().includes(q) ||
-          (i.description || '').toLowerCase().includes(q) ||
-          (i.station || '').toLowerCase().includes(q) ||
-          (i.categoryGroup || '').toLowerCase().includes(q)
-        );
+    return;
+  }
+
+  starters.forEach(p => {
+    dbCreate({
+      type: 'inventory',
+      category: String(sid),
+      name: p.name,
+      description: p.desc,
+      imageUrl: p.image,
+      offeringType: p.offeringType || 'product',
+      categoryGroup: p.categoryGroup || '',
+      priceDisplay: p.priceDisplay || '',
+      stallId: p.stallId || 'reception',
+      station: p.station || '',
+      portfolioId: p.portfolioId || '',
+      veiBuyUrl: p.veiBuyUrl || '',
+      costPrice: p.cost,
+      retailPrice: p.price,
+      bom: p.bom ? JSON.parse(JSON.stringify(p.bom)) : [{ material: 'Standard Supply Kit', qty: 1, unitCost: p.cost }],
+      unitsSold: 0
+    });
+  });
+}
+
+function getVeStorePackagesForStore(storeId) {
+  const sid = Number(storeId);
+  const starters = STARTER_PRODUCTS[sid] || [];
+  const storeItems = allData.filter(d => d.type === 'inventory' && Number(d.category) === sid);
+
+  const getBuyUrl = (item) => {
+    const starterMatch = starters.find(s => s.name === item.name);
+    return item.veiBuyUrl || (starterMatch ? starterMatch.veiBuyUrl : '');
+  };
+
+  // For Store 1, prioritize the exact 5 brochure starter packages when present
+  const starterNames = sid === 1 ? starters.slice(0, 5).map(s => s.name) : [];
+  const basePool = sid === 1 && storeItems.some(i => starterNames.includes(i.name))
+    ? storeItems.filter(i => {
+        const isOldPkg = /^(Complete Prom Package|Photoshoot Package|Makeup Package|Nail Design Package|Skin Care Package)$/i.test((i.name || '').trim());
+        return !isOldPkg;
+      })
+    : storeItems;
+
+  const withButtons = basePool.filter(item => Boolean(getBuyUrl(item)));
+  const pkgs = withButtons.length
+    ? withButtons
+    : basePool.filter(i => /package|bundle|retainer/i.test(`${i.name || ''} ${i.categoryGroup || ''}`));
+
+  if (sid === 1) {
+    return [...pkgs].sort((a, b) => {
+      const idxA = starterNames.indexOf(a.name);
+      const idxB = starterNames.indexOf(b.name);
+      if (idxA !== -1 || idxB !== -1) {
+        return (idxA === -1 ? 999 : idxA) - (idxB === -1 ? 999 : idxB);
       }
+      return Number(b.retailPrice || 0) - Number(a.retailPrice || 0);
+    });
+  }
 
-      items.sort((a, b) => {
-        const aHasBtn = getBuyUrl(a) ? 1 : 0;
-        const bHasBtn = getBuyUrl(b) ? 1 : 0;
-        if (aHasBtn !== bHasBtn) return bHasBtn - aHasBtn;
+  return [...pkgs].sort((a, b) => Number(b.retailPrice || 0) - Number(a.retailPrice || 0));
+}
 
-        const aPkg = isVePackage(a) ? 1 : 0;
-        const bPkg = isVePackage(b) ? 1 : 0;
-        if (aPkg !== bPkg) return bPkg - aPkg;
+function addPackageToPosAndOpen(itemKey) {
+  if (window.__app && typeof window.__app.addToBasket === 'function') {
+    window.__app.addToBasket(itemKey);
+  }
+  if (window.__app && typeof window.__app.openPosModal === 'function') {
+    window.__app.openPosModal();
+  }
+}
 
-        return Number(b.retailPrice || 0) - Number(a.retailPrice || 0);
-      });
+function escapeJsSingleQuote(str) {
+  return String(str ?? '')
+    .replace(/\\/g, '\\\\')
+    .replace(/'/g, "\\'")
+    .replace(/\r?\n/g, ' ');
+}
 
-      const featuredVePackages = allStoreItems.filter(i => Boolean(getBuyUrl(i)));
-      const hairCount = allStoreItems.filter(i => i.categoryGroup === 'Hair Services').length;
-      const nailCount = allStoreItems.filter(i => i.categoryGroup === 'Nail Services').length;
-      const beautyCount = allStoreItems.filter(i => i.categoryGroup === 'Beauty Services').length;
+function getSafeExternalUrl(url) {
+  const trimmed = String(url ?? '').trim();
+  return /^https?:\/\//i.test(trimmed) ? trimmed : '';
+}
 
-      return `
-        <div style="padding:14px 16px;background:#f8fafc;border-bottom:1px solid #e2e8f0;">
-          <div class="flex-between" style="margin-bottom:8px;">
+function renderPackagePosAndVeActions(pkg, { includePosAndOpen = true, compact = false } = {}) {
+  const rawKey = pkg.__backendId || pkg.id || pkg.name || '';
+  const jsKey = escapeHtml(escapeJsSingleQuote(rawKey));
+  const safeUrl = getSafeExternalUrl(pkg.veiBuyUrl);
+  const buyUrl = safeUrl ? escapeHtml(safeUrl) : '';
+  const pad = compact ? '5px 8px' : '7px 10px';
+  const fontSize = compact ? '0.7rem' : '0.75rem';
+
+  return `
+    <div style="display:flex;flex-direction:column;gap:5px;margin-top:6px;">
+      <button type="button"
+              class="btn btn-primary btn-full"
+              style="padding:${pad};font-size:${fontSize};font-weight:700;"
+              onclick="event.stopPropagation(); window.__app.addToBasket('${jsKey}');">
+        Select Package to POS 🛒
+      </button>
+      ${includePosAndOpen ? `
+        <button type="button"
+                class="btn btn-green btn-full"
+                style="padding:${pad};font-size:${fontSize};font-weight:700;"
+                onclick="event.stopPropagation(); window.__app.addPackageToPosAndOpen('${jsKey}');">
+          🖥️ Add &amp; Open POS Register
+        </button>
+      ` : ''}
+      ${buyUrl ? `
+        <a href="${buyUrl}"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="btn btn-full"
+           style="padding:${pad};font-size:${fontSize};background:#0f172a;color:#fde68a;border:1px solid #334155;text-align:center;text-decoration:none;display:block;font-weight:700;"
+           onclick="event.stopPropagation();">
+          🏦 Official VE Store Buy Now →
+        </a>
+      ` : ''}
+    </div>
+  `;
+}
+
+function render3dVePackageBar(storeId) {
+  const store = STORE_CATEGORIES.find(s => Number(s.id) === Number(storeId)) || STORE_CATEGORIES[0];
+  const vePackages = getVeStorePackagesForStore(store.id);
+  if (!vePackages.length) return '';
+
+  return `
+    <div id="store-3d-ve-packages"
+         style="position:relative;z-index:12;background:rgba(15,23,42,0.92);border:1px solid #f59e0b;border-radius:12px;padding:10px 12px;margin:12px 12px 0;backdrop-filter:blur(6px);">
+      <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:6px;">
+        <span style="font-size:0.7rem;font-weight:800;letter-spacing:0.08em;color:#fde68a;text-transform:uppercase;">
+          ⚡ VE Trade Show Button Packages — ${escapeHtml(store.name)} (3D Quick Select)
+        </span>
+        <span style="font-size:0.68rem;color:#cbd5e1;">
+          Tap to add to order
+        </span>
+      </div>
+      <div style="display:flex;flex-wrap:wrap;gap:6px;">
+        ${vePackages.map(pkg => {
+          const priceText = pkg.priceDisplay || ('$' + Number(pkg.retailPrice || 0).toFixed(2));
+          const basketKey = escapeHtml(pkg.__backendId || pkg.id || pkg.name);
+          return `
+            <button type="button"
+              class="btn"
+              style="padding:6px 11px;font-size:0.74rem;background:#f59e0b;color:#0f172a;font-weight:800;border:none;border-radius:8px;cursor:pointer;"
+              onclick="event.stopPropagation(); window.__app.addToBasket('${basketKey}')">
+              ${escapeHtml(pkg.name)} · ${escapeHtml(priceText)} +
+            </button>
+          `;
+        }).join('')}
+      </div>
+    </div>
+  `;
+}
+
+/* =========================================================================
+   STORE VIEW: LOGO -> SHOWREEL PLAYER -> 360° PHOTOGRAPHIC STORE + MENU
+   ========================================================================= */
+function renderStore() {
+  const store = STORE_CATEGORIES.find(s => s.id === currentStoreId);
+  const custom = getStoreCustomization(currentStoreId);
+  const progress = getCustomerProgress();
+  const roster = getStoreStaff(currentStoreId);
+  const storeChatCount = chatMessages.filter(m => m.storeId === currentStoreId || m.storeId === 0).length;
+  const activeClient = SALON_CLIENT_PROFILES[activeSalonClientIdx] || SALON_CLIENT_PROFILES[0];
+  const storeSkins = STORE_PHOTO_SKINS[currentStoreId] || STORE_PHOTO_SKINS[1];
+  const currentStoreCatalogCount = allData.filter(d => d.type === 'inventory' && String(d.category) === String(currentStoreId)).length;
+
+  const presets = salonRenderStyle === 'photo360'
+    ? storeSkins.map((sk, idx) => ({ label: sk.label, stationIdx: idx }))
+    : [
+        { label: '🚪 Entrance', pos: [0, 2.3, 8.2], target: [0, 1.7, 0] },
+        ...store.stalls.map(st => ({
+          label: `${st.icon} ${st.title.replace(' Stall', '')}`,
+          pos: st.camPos,
+          target: st.camTarget
+        }))
+      ];
+  window.__currentPresets = presets;
+
+  const useMp4 = custom.videoSourceType === 'mp4' && custom.videoUrl && custom.videoUrl.trim().length > 0;
+
+  return `
+    <div style="padding-bottom:96px;">
+      <div style="background:linear-gradient(135deg,#0f172a 0%,${store.color} 65%,${store.accent} 100%);color:#fff;padding:14px 24px;">
+        <div class="container flex-between" style="padding:0;">
+          <div class="flex-wrap">
+            <div style="width:94px;height:62px;background:#fff;border-radius:12px;padding:6px;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 16px rgba(0,0,0,0.2);">
+              <img src="${store.storeImage}" alt="${store.name}" style="max-height:100%;max-width:100%;object-fit:contain;">
+            </div>
             <div>
-              <h3 style="margin:0;font-size:1.08rem;">
-                ${store.isSalon
-                  ? "🦁 The Lion's Mane Salon Menu Card"
-                  : (store.isPortfolioFlagship
-                    ? "🌟 Leon's Bits & Bytes Portfolio Catalog"
-                    : `📋 ${escapeHtml(store.name)} Catalog`)} (${items.length})
-              </h3>
-              ${store.isSalon ? `<div style="font-size:0.71rem;color:#64748b;">Student Salon Services & Trade-Show Packages Providing Hands-On Experience</div>` : ''}
+              <div class="flex-wrap">
+                <h1 style="margin:0;font-size:1.55rem;">${store.name}</h1>
+                <span class="badge" style="background:rgba(255,255,255,0.2);color:#fff;">
+                  ${store.merchantId} · ${roster.length} Staff on Duty
+                </span>
+                <span class="badge badge-amber">Leon's Bank Card: $${progress.budget.toFixed(2)}</span>
+              </div>
+              <p style="margin:2px 0 0;font-size:0.85rem;opacity:0.92;">${escapeHtml(custom.greetingHeadline)}</p>
             </div>
-            ${typeof isStaffAuthenticated !== 'undefined' && isStaffAuthenticated ? `
-              <button class="btn btn-light" style="padding:5px 10px;font-size:0.74rem;" onclick="window.__app.openStudio('menu')">
-                ✏️ Edit Menu
-              </button>
-            ` : ''}
+          </div>
+          <div class="flex-wrap">
+            <button class="btn btn-green" onclick="window.__app.openPosModal()">
+              🖥️ POS Cash Register
+            </button>
+            <button class="btn btn-bank" onclick="window.__app.openLeonsBankModal()">
+              🏦 Leon's Bank
+            </button>
+            <button class="btn btn-amber" onclick="window.__app.openStudio('staff')">
+              👥 Team, Chat & BOM
+            </button>
+            <button class="btn btn-light" onclick="window.__app.go('mall')">← Back to Marketplace</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="logo-video-bar">
+        <div class="container" style="padding:0;">
+          <div class="video-bar-grid">
+            <div class="custom-player-shell">
+              <div class="player-stage" id="custom-video-stage">
+                ${useMp4 ? `
+                  <video id="store-greeting-video" src="${custom.videoUrl}" playsinline muted loop preload="auto"
+                    onerror="window.__app.fallbackToShowreel()"></video>
+                ` : ''}
+                <canvas id="promo-reel-canvas" width="840" height="360" style="${useMp4 ? 'display:none;' : 'display:block;'}"></canvas>
+              </div>
+              <div class="player-controls">
+                <button id="player-play-btn" class="btn btn-amber" style="padding:5px 12px;font-size:0.78rem;" onclick="window.__app.toggleVideoPlay()">⏸ Pause</button>
+                <div class="player-scrubber" id="player-scrubber" onclick="window.__app.scrubVideo(event)">
+                  <div class="player-scrubber-fill" id="player-scrubber-fill"></div>
+                </div>
+                <span id="player-time-label" style="font-size:0.74rem;font-family:monospace;color:#cbd5e1;min-width:74px;text-align:right;">0:00 / 0:18</span>
+                ${useMp4 ? `<button id="player-mute-btn" class="btn btn-dark" style="padding:5px 10px;font-size:0.75rem;" onclick="window.__app.toggleVideoMute()">🔇</button>` : ''}
+                <button class="btn btn-dark" style="padding:5px 10px;font-size:0.75rem;" onclick="window.__app.fullscreenVideo()">⛶</button>
+              </div>
+            </div>
+
+            <div style="display:flex;flex-direction:column;gap:8px;">
+              <div class="flex-between">
+                <span class="badge badge-amber">
+                  ${store.isSalon ? '🦁 THE BRONX SCHOOL FOR CONTINUOUS LEARNERS' : '🎬 LIVE STORE SHOWREEL & TEAM ON DUTY'}
+                </span>
+                <button class="btn btn-light" style="padding:5px 10px;font-size:0.75rem;" onclick="window.__app.openStudio('chat')">
+                  💬 Rep Chat Console (${storeChatCount})
+                </button>
+              </div>
+              <h2 style="margin:0;font-size:1.22rem;color:#ffffff;">${escapeHtml(custom.videoTitle || custom.greetingHeadline)}</h2>
+              <p style="margin:0;font-size:0.84rem;color:#cbd5e1;">${escapeHtml(custom.greetingMessage)}</p>
+              ${store.isSalon ? `
+                <div style="font-size:0.72rem;font-weight:800;letter-spacing:0.06em;color:#fde68a;">
+                  THE LION'S MANE PROMISE: PROFESSIONALISM • CLEANLINESS • CREATIVITY • CONFIDENCE • CUSTOMER CARE
+                </div>
+              ` : ''}
+              <div class="flex-wrap" style="margin-top:2px;">
+                ${roster.map(emp => `
+                  <span style="background:rgba(255,255,255,0.12);border:1px solid rgba(255,255,255,0.22);padding:4px 10px;border-radius:999px;font-size:0.75rem;">
+                    ${emp.emoji} <strong>${escapeHtml(emp.employeeName)}</strong> · <span style="color:#fde68a;">${escapeHtml(emp.title)}</span>
+                  </span>
+                `).join('')}
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div id="product-video-showcase-bar" style="background:#0f172a;border-top:1px solid rgba(255,255,255,0.12);border-bottom:2px solid #1e293b;padding:14px 24px;color:#fff;">
+        <div class="container" style="padding:0;">
+          <div class="flex-between" style="margin-bottom:10px;">
+            <div class="flex-wrap">
+              <span class="badge badge-green">🔁 CONTINUOUS-LOOP PRODUCT VIDEO SHOWCASE</span>
+              <strong id="product-showcase-active-title" style="font-size:0.94rem;color:#fde68a;">Loading Store Product Video Playlist...</strong>
+            </div>
+            <div class="flex-wrap">
+              <button id="product-showcase-play-btn" class="btn btn-dark" style="padding:5px 10px;font-size:0.75rem;" onclick="window.__app.toggleProductShowcasePlay()">⏸ Pause</button>
+              <button id="product-showcase-mute-btn" class="btn btn-dark" style="padding:5px 10px;font-size:0.75rem;" onclick="window.__app.toggleProductShowcaseMute()">🔇 Unmute</button>
+              <button class="btn btn-dark" style="padding:5px 10px;font-size:0.75rem;" onclick="window.__app.fullscreenProductShowcase()">⛶</button>
+              <button class="btn btn-amber" style="padding:5px 11px;font-size:0.75rem;" onclick="window.__app.openStudio('video')">📤 Upload / Manage Videos</button>
+            </div>
           </div>
 
-          ${featuredVePackages.length ? `
-            <div style="background:#0f172a;color:#f8fafc;border:1px solid #f59e0b;border-radius:12px;padding:10px 12px;margin-bottom:10px;">
-              <div style="font-size:0.68rem;font-weight:800;letter-spacing:0.08em;color:#fde68a;text-transform:uppercase;margin-bottom:6px;">
-                ⚡ VE Trade Show Button Packages — ${escapeHtml(store.name)}
+          <div id="product-showcase-stage" style="position:relative;width:100%;max-height:340px;background:#020617;border-radius:14px;overflow:hidden;border:1px solid rgba(255,255,255,0.16);display:flex;align-items:center;justify-content:center;min-height:175px;">
+            <video id="product-showcase-video" playsinline muted autoplay style="width:100%;max-height:340px;object-fit:contain;display:none;"></video>
+            <div id="product-showcase-empty" style="padding:22px;text-align:center;color:#94a3b8;font-size:0.85rem;">
+              No product showcase videos uploaded yet for <strong>${escapeHtml(store.name)}</strong>.
+              Click <strong>Upload / Manage Videos</strong> to add <code>.mp4</code>, <code>.webm</code>, <code>.mov</code> files (stored in IndexedDB) or direct video URLs.
+            </div>
+          </div>
+
+          <div id="product-showcase-pills" class="flex-wrap" style="margin-top:10px;gap:6px;"></div>
+        </div>
+      </div>
+
+      <div class="container">
+        ${store.isSalon ? `
+          <div style="background:#ffffff;border:2px solid #facc15;border-radius:16px;padding:10px 14px;margin-bottom:14px;" class="flex-between">
+            <div class="flex-wrap" style="font-size:0.78rem;">
+              <strong style="color:#1e3a8a;">👥 Diverse Client Walkthrough:</strong>
+              ${SALON_CLIENT_PROFILES.map((cl, idx) => `
+                <button class="btn ${activeSalonClientIdx === idx ? 'btn-primary' : 'btn-light'}" style="padding:5px 10px;font-size:0.74rem;"
+                  onclick="window.__app.setSalonClient(${idx})">
+                  ${cl.avatar} ${escapeHtml(cl.name)}
+                </button>
+              `).join('')}
+            </div>
+            <span class="badge badge-amber">Menu Card Aligned · ${currentStoreCatalogCount} Offerings</span>
+          </div>
+        ` : ''}
+
+        ${store.isPortfolioFlagship ? `
+          <div style="background:#ffffff;border:2px solid #4f46e5;border-radius:16px;padding:12px 16px;margin-bottom:16px;" class="flex-between">
+            <div class="flex-wrap" style="font-size:0.78rem;">
+              <strong style="color:#4f46e5;">🌟 Leon's Bits & Bytes Portfolio Showcase:</strong>
+              ${PORTFOLIO_OFFERINGS.map(po => `
+                <button class="btn btn-light" style="padding:4px 10px;font-size:0.73rem;"
+                  onclick="window.__app.openPortfolioDemoModal('${po.id}')">
+                  ${po.icon} ${po.title}
+                </button>
+              `).join('')}
+            </div>
+            <span class="badge badge-green">All 5 Portfolio Pillars Available Here</span>
+          </div>
+        ` : ''}
+
+        <div class="flex-between" style="margin-bottom:14px;">
+          <div>
+            <h2 style="margin:0;font-size:1.25rem;">
+              📸 ${store.name} — 360° Photographic Interior & Interactive Room Console
+            </h2>
+            <span style="font-size:0.78rem;color:#64748b;">
+              ${store.isSalon
+                ? `Active Client: ${activeClient.avatar} ${activeClient.name} — Drag 360° around each salon space & click A/B/C console bars`
+                : (store.id === 2
+                  ? 'Watch 5 live 3D quadcopters with spinning rotors and blinking navigation LEDs orbit inside the 360° Akihabara × DJI flight arena!'
+                  : (store.id === 5
+                    ? 'Explore our Magnolia-inspired pastel patisserie display cases & select artisan treats from the A/B/C console!'
+                    : 'Drag 360° around all 5 custom rooms & click A/B/C console bars to select offerings or enter rooms'))}
+            </span>
+          </div>
+          <div class="flex-wrap">
+            <div class="flex-wrap" style="background:#fef3c7;padding:4px;border-radius:12px;border:1px solid #f59e0b;">
+              <button class="btn ${salonRenderStyle==='photo360'?'btn-primary':'btn-light'}" style="padding:6px 11px;font-size:0.74rem;" onclick="window.__app.setSalonStyle('photo360')">📸 360° Photo Store</button>
+              <button class="btn ${salonRenderStyle==='booths'?'btn-primary':'btn-light'}" style="padding:6px 11px;font-size:0.74rem;" onclick="window.__app.setSalonStyle('booths')">🏛️ 3D Booths</button>
+            </div>
+            <div class="flex-wrap" style="background:#e2e8f0;padding:4px;border-radius:12px;">
+              <button class="btn ${storeViewMode==='split'?'btn-primary':'btn-light'}" style="padding:7px 12px;font-size:0.76rem;" onclick="window.__app.setViewMode('split')">Split: 360° + Menu</button>
+              <button class="btn ${storeViewMode==='3d-only'?'btn-primary':'btn-light'}" style="padding:7px 12px;font-size:0.76rem;" onclick="window.__app.setViewMode('3d-only')">360° Focus</button>
+              <button class="btn ${storeViewMode==='menu-only'?'btn-primary':'btn-light'}" style="padding:7px 12px;font-size:0.76rem;" onclick="window.__app.setViewMode('menu-only')">Menu Focus</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="split-stage ${storeViewMode !== 'split' ? 'single-col' : ''}">
+          ${storeViewMode !== 'menu-only' ? `
+            <div id="store-3d-wrap" class="store-3d-viewport ${storeViewMode==='3d-only'?'tall':''}">
+              ${render3dVePackageBar(store.id)}
+              ${renderCss3DRoom(store, custom)}
+
+              <div class="hud-overlay" style="top:12px;left:12px;max-width:365px;">
+                <div style="font-size:0.68rem;font-weight:800;color:#fde68a;text-transform:uppercase;">
+                  ${salonRenderStyle === 'photo360'
+                    ? `📸 ${storeSkins[salonStationIdx]?.roomBadge || '360° STORE INTERIOR'}`
+                    : `${store.stalls.length} Dedicated Stalls · ${roster.length} Specialists`}
+                </div>
+                <div style="font-size:0.73rem;color:#e2e8f0;margin-top:2px;">
+                  ${salonRenderStyle === 'photo360'
+                    ? 'Drag 360° to look around · Click A/B/C bars to select offerings or enter rooms'
+                    : 'Drag to look 360° · WASD/Arrows to walk · Click any stall'}
+                </div>
               </div>
-              <div class="flex-wrap" style="gap:6px;">
-                ${featuredVePackages.map(pkg => `
-                  <button class="btn" style="padding:5px 10px;font-size:0.72rem;background:#f59e0b;color:#0f172a;font-weight:800;border:none;"
-                    onclick="window.__app.addToBasket('${pkg.__backendId}')">
-                    ${escapeHtml(pkg.name)} · ${escapeHtml(pkg.priceDisplay || ('$' + Number(pkg.retailPrice || 0).toFixed(2)))} +
+
+              ${salonRenderStyle === 'photo360' ? `
+                <div style="position:absolute;top:12px;right:12px;z-index:10;display:flex;gap:6px;">
+                  <button class="hud-overlay" style="font-size:0.72rem;font-weight:800;color:#fde68a;cursor:pointer;"
+                    onclick="window.__app.openPosModal()">
+                    🖥️ POS Checkout
                   </button>
+                  <button class="hud-overlay" style="font-size:0.72rem;font-weight:800;color:#2ecc71;cursor:pointer;"
+                    onclick="window.__app.recenterSalonConsole()">
+                    🎯 Center Console
+                  </button>
+                </div>
+              ` : ''}
+
+              <div id="store-3d-inspector" class="inspector-box" style="display:none;"></div>
+
+              <div style="position:absolute;bottom:12px;left:12px;right:12px;z-index:10;display:flex;flex-wrap:wrap;gap:5px;">
+                ${presets.map((p, idx) => `
+                  <button class="hud-overlay" style="padding:6px 10px;font-size:0.72rem;font-weight:700;cursor:pointer;${salonRenderStyle==='photo360' && salonStationIdx===idx ? 'border-color:#facc15;color:#fde68a;background:rgba(30,58,138,0.92);' : ''}"
+                    onclick="window.__app.teleport(${idx})">${p.label}</button>
                 `).join('')}
               </div>
             </div>
           ` : ''}
 
-          <div class="flex-wrap">
-            <input class="input" style="flex:1;min-width:120px;padding:6px 10px;font-size:0.8rem;" type="text" value="${escapeHtml(storeMenuSearch || '')}" placeholder="Search offerings or rooms..."
-              oninput="window.__app.setMenuSearch(this.value)">
-            ${store.isSalon ? `
-              <button class="btn ${storeMenuFilter==='all'?'btn-primary':'btn-light'}" style="padding:5px 9px;font-size:0.72rem;" onclick="window.__app.setMenuFilter('all')">All (${allStoreItems.length})</button>
-              <button class="btn ${storeMenuFilter==='Hair Services'?'btn-primary':'btn-light'}" style="padding:5px 9px;font-size:0.72rem;" onclick="window.__app.setMenuFilter('Hair Services')">💇‍♀️ Hair (${hairCount})</button>
-              <button class="btn ${storeMenuFilter==='Nail Services'?'btn-primary':'btn-light'}" style="padding:5px 9px;font-size:0.72rem;" onclick="window.__app.setMenuFilter('Nail Services')">💅 Nails (${nailCount})</button>
-              <button class="btn ${storeMenuFilter==='Beauty Services'?'btn-primary':'btn-light'}" style="padding:5px 9px;font-size:0.72rem;" onclick="window.__app.setMenuFilter('Beauty Services')">💄 Beauty (${beautyCount})</button>
-            ` : `
-              <button class="btn ${storeMenuFilter==='all'?'btn-primary':'btn-light'}" style="padding:6px 10px;font-size:0.74rem;" onclick="window.__app.setMenuFilter('all')">All (${allStoreItems.length})</button>
-              <button class="btn ${storeMenuFilter==='service'?'btn-primary':'btn-light'}" style="padding:6px 10px;font-size:0.74rem;" onclick="window.__app.setMenuFilter('service')">Services</button>
-              <button class="btn ${storeMenuFilter==='product'?'btn-primary':'btn-light'}" style="padding:6px 10px;font-size:0.74rem;" onclick="window.__app.setMenuFilter('product')">Products</button>
-            `}
+          ${storeViewMode !== '3d-only' ? `
+            <div id="store-menu-section" class="menu-front-panel ${storeViewMode==='menu-only'?'full-height':''}">
+              ${renderStoreMenuSection()}
+            </div>
+          ` : ''}
+        </div>
+      </div>
+
+      <button class="chat-fab" onclick="window.__app.toggleChat(${currentStoreId})">
+        💬 Ask ${escapeHtml(roster[1]?.employeeName || roster[0]?.employeeName || store.name)} (${storeChatCount})
+      </button>
+      ${chatOpen ? renderChatDrawer(store) : ''}
+      ${renderFloatingBasket()}
+    </div>
+  `;
+}
+
+function renderStoreMenuSection() {
+  const store = STORE_CATEGORIES.find(s => Number(s.id) === Number(currentStoreId)) || STORE_CATEGORIES[0];
+  const roster = getStoreStaff(store.id);
+  const allStoreItems = allData.filter(d => d.type === 'inventory' && String(d.category) === String(store.id));
+  const storeStarters = STARTER_PRODUCTS[Number(store.id)] || [];
+  let items = [...allStoreItems];
+
+  const getBuyUrl = (item) => {
+    const starterMatch = storeStarters.find(s => s.name === item.name);
+    return item.veiBuyUrl || (starterMatch ? starterMatch.veiBuyUrl : '');
+  };
+
+  const isVePackage = (item) => {
+    const url = getBuyUrl(item);
+    return Boolean(url) || /package|bundle|retainer/i.test(`${item.name || ''} ${item.categoryGroup || ''}`);
+  };
+
+  if (store.isSalon) {
+    if (storeMenuFilter === 'Hair Services' || storeMenuFilter === 'Nail Services' || storeMenuFilter === 'Beauty Services') {
+      items = items.filter(i => i.categoryGroup === storeMenuFilter);
+    }
+  } else if (storeMenuFilter !== 'all') {
+    items = items.filter(i => (i.offeringType || 'product') === storeMenuFilter);
+  }
+
+  if (typeof storeMenuSearch === 'string' && storeMenuSearch.trim()) {
+    const q = storeMenuSearch.toLowerCase();
+    items = items.filter(i =>
+      (i.name || '').toLowerCase().includes(q) ||
+      (i.description || '').toLowerCase().includes(q) ||
+      (i.station || '').toLowerCase().includes(q) ||
+      (i.categoryGroup || '').toLowerCase().includes(q)
+    );
+  }
+
+  const starterNames = Number(store.id) === 1 ? storeStarters.slice(0, 5).map(s => s.name) : [];
+
+  items.sort((a, b) => {
+    const aHasBtn = getBuyUrl(a) ? 1 : 0;
+    const bHasBtn = getBuyUrl(b) ? 1 : 0;
+    if (aHasBtn !== bHasBtn) return bHasBtn - aHasBtn;
+
+    const aPkg = isVePackage(a) ? 1 : 0;
+    const bPkg = isVePackage(b) ? 1 : 0;
+    if (aPkg !== bPkg) return bPkg - aPkg;
+
+    if (Number(store.id) === 1) {
+      const idxA = starterNames.indexOf(a.name);
+      const idxB = starterNames.indexOf(b.name);
+      if (idxA !== -1 || idxB !== -1) {
+        return (idxA === -1 ? 999 : idxA) - (idxB === -1 ? 999 : idxB);
+      }
+    }
+
+    return Number(b.retailPrice || 0) - Number(a.retailPrice || 0);
+  });
+
+  const featuredVePackages = getVeStorePackagesForStore(store.id);
+  const hairCount = allStoreItems.filter(i => i.categoryGroup === 'Hair Services').length;
+  const nailCount = allStoreItems.filter(i => i.categoryGroup === 'Nail Services').length;
+  const beautyCount = allStoreItems.filter(i => i.categoryGroup === 'Beauty Services').length;
+
+  return `
+    <div style="padding:14px 16px;background:#f8fafc;border-bottom:1px solid #e2e8f0;">
+      <div class="flex-between" style="margin-bottom:8px;">
+        <div>
+          <h3 style="margin:0;font-size:1.08rem;">
+            ${store.isSalon
+              ? "🦁 The Lion's Mane Salon Menu Card"
+              : (store.isPortfolioFlagship
+                ? "🌟 Leon's Bits & Bytes Portfolio Catalog"
+                : `📋 ${escapeHtml(store.name)} Catalog`)} (${items.length})
+          </h3>
+          ${store.isSalon ? `<div style="font-size:0.71rem;color:#64748b;">Student Salon Services & Trade-Show Packages Providing Hands-On Experience</div>` : ''}
+        </div>
+        ${typeof isStaffAuthenticated !== 'undefined' && isStaffAuthenticated ? `
+          <button class="btn btn-light" style="padding:5px 10px;font-size:0.74rem;" onclick="window.__app.openStudio('menu')">
+            ✏️ Edit Menu
+          </button>
+        ` : ''}
+      </div>
+
+      ${featuredVePackages.length ? `
+        <div style="background:#0f172a;color:#f8fafc;border:1px solid #f59e0b;border-radius:12px;padding:10px 12px;margin-bottom:10px;">
+          <div style="font-size:0.68rem;font-weight:800;letter-spacing:0.08em;color:#fde68a;text-transform:uppercase;margin-bottom:6px;">
+            ⚡ VE Trade Show Button Packages — ${escapeHtml(store.name)}
+          </div>
+          <div class="flex-wrap" style="gap:6px;">
+            ${featuredVePackages.map(pkg => {
+              const basketKey = escapeHtml(pkg.__backendId || pkg.id || pkg.name);
+              return `
+                <button class="btn" style="padding:5px 10px;font-size:0.72rem;background:#f59e0b;color:#0f172a;font-weight:800;border:none;"
+                  onclick="window.__app.addToBasket('${basketKey}')">
+                  ${escapeHtml(pkg.name)} · ${escapeHtml(pkg.priceDisplay || ('$' + Number(pkg.retailPrice || 0).toFixed(2)))} +
+                </button>
+              `;
+            }).join('')}
           </div>
         </div>
+      ` : ''}
 
-        <div class="menu-scroll-list" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px;padding:12px;">
-          ${items.map(p => {
-            const isSvc = (p.offeringType || 'product') === 'service';
-            const specialist = roster.find(r => r.stallId === p.stallId) || roster[0];
-            const catBadge = p.categoryGroup || (isSvc ? 'Service' : 'Product');
-            const badgeCls = p.categoryGroup === 'Hair Services'
-              ? 'badge-indigo'
-              : (p.categoryGroup === 'Nail Services'
-                ? 'badge-pink'
-                : (p.categoryGroup === 'Beauty Services' ? 'badge-amber' : (isSvc ? 'badge-pink' : 'badge-indigo')));
-            const buyUrl = getBuyUrl(p);
-            const hasVeBtn = Boolean(buyUrl);
-            const imgSrc = escapeHtml(p.imageUrl || store.storeImage || '');
-            return `
-              <div class="card card-hover" style="display:flex;flex-direction:column;justify-content:space-between;min-height:245px;${hasVeBtn ? 'border:2px solid #f59e0b;' : ''}">
-                <div>
-                  <div style="height:105px;background:#e2e8f0;position:relative;overflow:hidden;">
-                    <img src="${imgSrc}" alt="${escapeHtml(p.name)}" style="width:100%;height:100%;object-fit:cover;display:block;"
-                      onerror="this.onerror=null;this.src='${escapeHtml(store.storeImage || '')}';this.style.objectFit='contain';this.style.padding='8px';this.style.background='#fff';">
-                    <span class="badge ${badgeCls}" style="position:absolute;top:6px;left:6px;">
-                      ${escapeHtml(catBadge)}
-                    </span>
-                    ${hasVeBtn ? `
-                      <span class="badge badge-amber" style="position:absolute;top:6px;right:6px;">⚡ VE Package</span>
-                    ` : (p.portfolioId ? `
-                      <button class="badge badge-amber" style="position:absolute;top:6px;right:6px;border:none;cursor:pointer;"
-                        onclick="window.__app.openPortfolioDemoModal('${p.portfolioId}')">🔍 Specs</button>
-                    ` : '')}
-                  </div>
-                  <div style="padding:10px 12px 6px;">
-                    <div style="font-weight:800;font-size:0.9rem;margin-bottom:3px;color:#0f172a;">${escapeHtml(p.name)}</div>
-                    <p style="margin:0 0 5px;font-size:0.75rem;color:#475569;">${escapeHtml(p.description || '')}</p>
-                    ${p.station ? `<div style="font-size:0.7rem;font-weight:700;color:#b45309;">📍 ${escapeHtml(p.station)}</div>` : ''}
-                    ${specialist ? `<div style="font-size:0.7rem;color:#334155;margin-top:2px;">${specialist.emoji || ''} ${escapeHtml(specialist.employeeName || specialist.title || '')}</div>` : ''}
-                  </div>
-                </div>
-                <div style="padding:6px 12px 12px;">
-                  <div class="flex-between" style="margin-bottom:6px;">
-                    <strong style="font-size:1.08rem;color:#1e3a8a;">${escapeHtml(p.priceDisplay || ('$' + Number(p.retailPrice || 0).toFixed(2)))}</strong>
-                    <button class="btn btn-light" style="padding:3px 7px;font-size:0.68rem;" onclick="window.__app.focusStall('${p.stallId || ''}', '${escapeHtml(p.station || '').replace(/'/g, '')}', '${p.__backendId}')">👁️ Go to Room</button>
-                  </div>
-                  <button class="btn btn-primary btn-full" style="padding:7px 10px;font-size:0.78rem;" onclick="window.__app.addToBasket('${p.__backendId}')">
-                    ${isSvc ? 'Select Service 🛒' : 'Select Product 🛒'}
-                  </button>
-                  ${buyUrl ? `
-                    <a href="${escapeHtml(buyUrl)}" target="_blank" rel="noopener noreferrer"
-                       class="btn btn-full"
-                       style="margin-top:6px;padding:7px 10px;font-size:0.76rem;background:#0f172a;color:#fde68a;border:1px solid #334155;text-align:center;text-decoration:none;display:block;font-weight:700;"
-                       onclick="event.stopPropagation();">
-                      🏦 Official VE Store Buy Now →
-                    </a>
-                  ` : ''}
-                </div>
+      <div class="flex-wrap">
+        <input class="input" style="flex:1;min-width:120px;padding:6px 10px;font-size:0.8rem;" type="text" value="${escapeHtml(storeMenuSearch || '')}" placeholder="Search offerings or rooms..."
+          oninput="window.__app.setMenuSearch(this.value)">
+        ${store.isSalon ? `
+          <button class="btn ${storeMenuFilter==='all'?'btn-primary':'btn-light'}" style="padding:5px 9px;font-size:0.72rem;" onclick="window.__app.setMenuFilter('all')">All (${allStoreItems.length})</button>
+          <button class="btn ${storeMenuFilter==='Hair Services'?'btn-primary':'btn-light'}" style="padding:5px 9px;font-size:0.72rem;" onclick="window.__app.setMenuFilter('Hair Services')">💇‍♀️ Hair (${hairCount})</button>
+          <button class="btn ${storeMenuFilter==='Nail Services'?'btn-primary':'btn-light'}" style="padding:5px 9px;font-size:0.72rem;" onclick="window.__app.setMenuFilter('Nail Services')">💅 Nails (${nailCount})</button>
+          <button class="btn ${storeMenuFilter==='Beauty Services'?'btn-primary':'btn-light'}" style="padding:5px 9px;font-size:0.72rem;" onclick="window.__app.setMenuFilter('Beauty Services')">💄 Beauty (${beautyCount})</button>
+        ` : `
+          <button class="btn ${storeMenuFilter==='all'?'btn-primary':'btn-light'}" style="padding:6px 10px;font-size:0.74rem;" onclick="window.__app.setMenuFilter('all')">All (${allStoreItems.length})</button>
+          <button class="btn ${storeMenuFilter==='service'?'btn-primary':'btn-light'}" style="padding:6px 10px;font-size:0.74rem;" onclick="window.__app.setMenuFilter('service')">Services</button>
+          <button class="btn ${storeMenuFilter==='product'?'btn-primary':'btn-light'}" style="padding:6px 10px;font-size:0.74rem;" onclick="window.__app.setMenuFilter('product')">Products</button>
+        `}
+      </div>
+    </div>
+
+    <div class="menu-scroll-list" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px;padding:12px;">
+      ${items.map(p => {
+        const isSvc = (p.offeringType || 'product') === 'service';
+        const specialist = roster.find(r => r.stallId === p.stallId) || roster[0];
+        const catBadge = p.categoryGroup || (isSvc ? 'Service' : 'Product');
+        const badgeCls = p.categoryGroup === 'Hair Services'
+          ? 'badge-indigo'
+          : (p.categoryGroup === 'Nail Services'
+            ? 'badge-pink'
+            : (p.categoryGroup === 'Beauty Services' ? 'badge-amber' : (isSvc ? 'badge-pink' : 'badge-indigo')));
+        const buyUrl = getBuyUrl(p);
+        const hasVeBtn = Boolean(buyUrl);
+        const imgSrc = escapeHtml(p.imageUrl || store.storeImage || '');
+        const basketKey = escapeHtml(p.__backendId || p.id || p.name);
+        return `
+          <div class="card card-hover" style="display:flex;flex-direction:column;justify-content:space-between;min-height:245px;${hasVeBtn ? 'border:2px solid #f59e0b;' : ''}">
+            <div>
+              <div style="height:105px;background:#e2e8f0;position:relative;overflow:hidden;">
+                <img src="${imgSrc}" alt="${escapeHtml(p.name)}" style="width:100%;height:100%;object-fit:cover;display:block;"
+                  onerror="this.onerror=null;this.src='${escapeHtml(store.storeImage || '')}';this.style.objectFit='contain';this.style.padding='8px';this.style.background='#fff';">
+                <span class="badge ${badgeCls}" style="position:absolute;top:6px;left:6px;">
+                  ${escapeHtml(catBadge)}
+                </span>
+                ${hasVeBtn ? `
+                  <span class="badge badge-amber" style="position:absolute;top:6px;right:6px;">⚡ VE Package</span>
+                ` : (p.portfolioId ? `
+                  <button class="badge badge-amber" style="position:absolute;top:6px;right:6px;border:none;cursor:pointer;"
+                    onclick="window.__app.openPortfolioDemoModal('${p.portfolioId}')">🔍 Specs</button>
+                ` : '')}
               </div>
-            `;
-          }).join('')}
-        </div>
-      `;
-    }
-        
+              <div style="padding:10px 12px 6px;">
+                <div style="font-weight:800;font-size:0.9rem;margin-bottom:3px;color:#0f172a;">${escapeHtml(p.name)}</div>
+                <p style="margin:0 0 5px;font-size:0.75rem;color:#475569;">${escapeHtml(p.description || '')}</p>
+                ${p.station ? `<div style="font-size:0.7rem;font-weight:700;color:#b45309;">📍 ${escapeHtml(p.station)}</div>` : ''}
+                ${specialist ? `<div style="font-size:0.7rem;color:#334155;margin-top:2px;">${specialist.emoji || ''} ${escapeHtml(specialist.employeeName || specialist.title || '')}</div>` : ''}
+              </div>
+            </div>
+            <div style="padding:6px 12px 12px;">
+              <div class="flex-between" style="margin-bottom:6px;">
+                <strong style="font-size:1.08rem;color:#1e3a8a;">${escapeHtml(p.priceDisplay || ('$' + Number(p.retailPrice || 0).toFixed(2)))}</strong>
+                <button class="btn btn-light" style="padding:3px 7px;font-size:0.68rem;" onclick="window.__app.focusStall('${p.stallId || ''}', '${escapeHtml(p.station || '').replace(/'/g, '')}', '${basketKey}')">👁️ Go to Room</button>
+              </div>
+              <button class="btn btn-primary btn-full" style="padding:7px 10px;font-size:0.78rem;" onclick="window.__app.addToBasket('${basketKey}')">
+                ${isSvc ? 'Select Service 🛒' : 'Select Product 🛒'}
+              </button>
+              ${buyUrl ? `
+                <a href="${escapeHtml(buyUrl)}" target="_blank" rel="noopener noreferrer"
+                   class="btn btn-full"
+                   style="margin-top:6px;padding:7px 10px;font-size:0.76rem;background:#0f172a;color:#fde68a;border:1px solid #334155;text-align:center;text-decoration:none;display:block;font-weight:700;"
+                   onclick="event.stopPropagation();">
+                  🏦 Official VE Store Buy Now →
+                </a>
+              ` : ''}
+            </div>
+          </div>
+        `;
+      }).join('')}
+    </div>
+  `;
+}
+
     function renderCss3DRoom(store, custom) {
       const rawItems = allData.filter(d => d.type === 'inventory' && d.category === String(store.id));
       const vePackages = getVeStorePackagesForStore(store.id);
@@ -4636,27 +4726,41 @@ function renderStoreMenuSection() {
       }
 
       function getRoomMatchedServices(skin) {
-        const allStoreItems = allData.filter(d => d.type === 'inventory' && d.category === String(storeId));
-        const starterNames = new Set(skin.serviceNames || []);
-        const customAdded = allStoreItems
-          .filter(it => it.stallId === skin.stallId && (it.isCustomAdded || !starterNames.has(it.name)))
-          .reverse(); // Most recently added appears first on Slot A
+  const allStoreItems = allData.filter(d => d.type === 'inventory' && String(d.category) === String(storeId));
+  const vePackages = getVeStorePackagesForStore(storeId);
+  const veNames = new Set(vePackages.map(p => p.name));
+  const starterNames = new Set(skin.serviceNames || []);
+  const isReception = skin.stallId === 'reception';
 
-        const matchedServices = [...customAdded];
+  const customAdded = allStoreItems
+    .filter(it =>
+      it.stallId === skin.stallId &&
+      !veNames.has(it.name) &&
+      (it.isCustomAdded || !starterNames.has(it.name))
+    )
+    .reverse();
 
-        (skin.serviceNames || []).forEach(nm => {
-          const found = allStoreItems.find(it => it.name === nm);
-          if (found && !matchedServices.includes(found)) matchedServices.push(found);
-        });
+  const matchedServices = [...customAdded];
 
-        allStoreItems.forEach(it => {
-          if (it.stallId === skin.stallId && !matchedServices.includes(it)) {
-            matchedServices.push(it);
-          }
-        });
+  if (isReception) {
+    vePackages.forEach(pkg => {
+      if (!matchedServices.includes(pkg)) matchedServices.push(pkg);
+    });
+  }
 
-        return matchedServices;
-      }
+  (skin.serviceNames || []).forEach(nm => {
+    const found = allStoreItems.find(it => it.name === nm);
+    if (found && !matchedServices.includes(found)) matchedServices.push(found);
+  });
+
+  allStoreItems.forEach(it => {
+    if (it.stallId === skin.stallId && !veNames.has(it.name) && !matchedServices.includes(it)) {
+      matchedServices.push(it);
+    }
+  });
+
+  return matchedServices;
+}
 
       function buildRoomSlots(skin) {
         const matchedServices = getRoomMatchedServices(skin);
